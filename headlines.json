@@ -1,68 +1,121 @@
 {
-  "date": "2026-12-05",
-  "updated": "2026-12-05T08:39:14.411+05:30",
+  "date": "2026-12-06",
+  "updated": "2026-12-06T09:01:54.325+05:30",
   "stories": [
     {
       "rank": 1,
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "source": "",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "title": "Ora raises $75M to help AI agents finish website tasks",
+      "source": "Quasa.io",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLWNVVWlkV2tCQnYxaVNNbUNnUzl0Vk1RYVVoMTFOVTlESmhZX000OUw1dkJmX3Q5Ym9aemwtVkRpZkpnX083SlNWMFpJQVRoeTNEZ2xvbE5xLTRwZDgzazNlSG5BbXpSXzdvSjRzZjd4N0J4WmpoZi1BRS0wUEUwOEpRRjQ5X1hZ?oc=5",
       "score": 10,
-      "summary": "Nvidia is delaying its quarterly report due to material weaknesses in internal controls.",
+      "summary": "Ora raised $75M to help AI agents finish website tasks.",
       "topics": [
-        "big-tech",
-        "stocks-investing",
-        "chips-hardware"
+        "startups-funding",
+        "ai-models"
       ]
     },
     {
       "rank": 2,
-      "title": "India, UK discuss cooperation in Artificial Intelligence and upcoming G20 Presidency",
-      "source": "News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjFLRUtVLW9TaFdRbll3UXRhaldfWlpORVNKUFFKUzlYSENpeTJlbUtWSm11U0MwLXd4RWl5MXlLcmNpMVBjU2d4eXllTWFkZjljOHNVdDlQODRsTURYbU5LcFhqaGJOUXBoem5zQlZQNVZ5VU9qTnQ2NEJWTHNld0s3Y2kzRWJsdC0zVFVSOUVPYU1seHEzWkZPZlU5N3hGT0RfS0hJUnZIQW5ROGc?oc=5",
+      "title": "Google CEO Sundar Pichai reports Gemini 4 Neon crosses 100 trillion tokens",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNajRRUWN6N3hDR0J2NGE2c25QTnR4V1lpTm83WlRUcXZoekpPbHZydTYweUhMODBOQmIxWmVIdlNPNUJnR0JyT25fUEgzWlE0QTBTMmpqMFEyRzFMN05hakxtSjVTNnp5QnNpMkR2MWRkTGJZcGcyVW0tT0dLU1pCbnZ1c0pLdTZmV0VIN3JfdlhXdWNta1MzUWJ0S0NlTmxsSjlTckNkT2dNdElzRVVPN1RyOXQ1X0dWMUE4eFBEX3dCaFVGLWszZzZVLVV1Zk1oa3FGVTZnVkhVcWpaS3J2cWNwZ284WTDSAbcBQVVfeXFMTzlnMkk2eU9KYWs1cDVoeE9yTmZ3V1QzRktQZFY1TnhlTFB5Ql9JeEhfajBCRkgxR01RLUJvSXFSd0xYcDl3SHhQZnd6WmpqYm1TaEtoc1NzeU1xMlNGb0Y1aE9nNTh4aTRhNGtndmF1bEo3eUVnd05hOUI1WnlwYXdOa3hIMFZrMzN1UExCMmlZbndDRkM4RmxmNGZNMzhBc1RYUmhqUzlldV9Vc3d3ck40VnZNVWtv?oc=5",
       "score": 9,
-      "summary": "India and the UK discussed cooperation in Artificial Intelligence and the upcoming G20 Presidency.",
+      "summary": "Sundar Pichai reported that Gemini 4 Neon has crossed 100 trillion tokens.",
       "topics": [
+        "ai-models",
+        "big-tech"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Anthropic, OpenAI find cryptography 'weaknesses' but rule out immediate threat",
+      "source": "Daily Sun",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamJFai13VnVEY09xQ2N5ekthWlNtWWtxcjdIaE92anNHVGxtUUtEUkwwaG43YzFBcDVybDJJQ1dCNGZlQ2o5eEo0azRkMDV3RFlkV1B4UmRIbFA3dVRoMWpneHJiLXJRcWhManA3cmpUV3huTXEwNzlNQlI1SjYzQzdOOUt1NGpIdnVhUUxLVFg4R3l3VXZlWFRsRlJlai1YdDRoajVoREwyS0d3eVZJaEl0TFk?oc=5",
+      "score": 8,
+      "summary": "Anthropic and OpenAI identified cryptography weaknesses but ruled out an immediate threat.",
+      "topics": [
+        "ai-models",
+        "security",
+        "research"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOGlJbG54OVotOGtXLWdoYWhtMTZkSHZRYjkxX09JblBSaHk4V0tLY0FOYWFYMnZLVnVEcUNfcDZmVDJobHBjWThZNXhzeXpOTWV4cC1uTjYyLVctUFNoYlVPVFRScnR3WEFkV0J0ME5LRWdGRVRHTGJGNF9Fd1g3N2tPSzVOcHotUFptWkNNY0xqX3VxdzlCYnZET2lKZXRTU0F6ZU8zZWNvbnc5ZXRvNXp0WTBVbXhfdDFvVUtFLUM2U0NOTEVsVVhTOGF4ZGJMcDl4MWx5WU5pZGVmODJBbk1CdzV3QWRIaGstZXJLZkgxNHhnMWxsbVppc9IBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
+      "score": 8,
+      "summary": "Nvidia partner VSTECS is linked to the Chinese military and blacklisted entities.",
+      "topics": [
+        "chips-hardware",
+        "big-tech",
+        "policy-regulation"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "AWS introduces Greenlight monitoring tool and Ergo open model for AI agents",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUstQlhxejBCNDdBSHMtMXc2MnJ2QVBmMFhuRmF3WE5ud09tTjBFUVJ4UG5hVmlOMjNHMFhzalBuMTNXbk4yQzZueFJEWVlzRmNtLUwtWHF3TUpwWUpiczZWYVo0clBYVlBkSHlvc3BYX09qeTVKVk9xaDdRellQcS00REg5amRzTE9IT19rd1NOeGotU1hHR2lIb000S0NEMTJGZzhwbW9uRzF5QjlVV09hTdIBuAFBVV95cUxOT2hGQ2tDenZqdTBxNTFkTm84SDNWOWdJLVRUOFZtYTlJMFl1TWQyNHYzQTJPdVl0NzM1ZUd5Q19PS2YyQ3BBTmlneVFxbC1pQmNVUllGRjN1akpxWDJ3RERsRTJUUFJsdExrcE5ucmJpZGp0V1J5UGdVRFdxbzFWanphS19oekRUMWdhUXhRQld1czRkYW5neWo1SVZkdkFWSjBWbl9HUHpfWlVydU4tei1talczU2Zp?oc=5",
+      "score": 8,
+      "summary": "AWS introduced the Greenlight monitoring tool and Ergo open model for AI agents.",
+      "topics": [
+        "big-tech",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "DoorDash notifies users of data breach after automated AI cyberattack",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONVRlSGhZa1VrR0tjUDhGbWtocjJDX2ZnQXpZN042eFYxRVhUc0FkNEdfQWVEVHl5OFFsWU12YW9pRm9mZGtUNEdXX2JrT1R2cFRiVjZ5eTBkMzZ3dU12NUliTDdRYVMwemZQNTQyOURkQ2hHdWx3aVdLU3lfWTBodERjNWkxV1RiYU1XMVp2RmR3SjRtblBxQ0lKc3JtYnU2cVp4b3JxRmo0SHpJMzNrMnJuUnRwdThNbkw5cEtBNVBNdW1yVXNxd0xkdTB1ZU1kZGVnaUFGbzFEdmk5N0NpM3VtYTRpNm1CaTNvbkhfM2FPOTJES1HSAb8BQVVfeXFMT2lieGVCS2l6R0NXWnd5UjNVa1BMcUlyLXNBdXhVUnI0X2xIVDFJek5qdHZyOExyYVRKR0dLd3NwSk41aTFNNThFYzNhc2VfNU5GeFY0MGIyVzM5REFYNFVfYkVJN1NvaVhXQkhyaXhMVlhEallvZUI3MG5VNm5SUi1SbERKWTNTdWNfWjJMZVNjbmpWV0R6TjkxUDFIMTF3ZTBsT1BicnBZQmVoekpRMV8yeDJEOGg1VENFMkVlN28?oc=5",
+      "score": 8,
+      "summary": "DoorDash notified users of a data breach following an automated AI cyberattack.",
+      "topics": [
+        "security",
+        "big-tech",
+        "markets-business"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "AI-powered RTI 2.0 to offer instant replies",
+      "source": "The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX0NDVUk0RWtuSXhRRHZHNEtPblJQYkpUMEVEaUcxM3puZHNKaUFJbmRiVjgyR2c5N09pSE1QSEFXUnkzYU5Wc0syQ3BlZ1FuN19oWFRiUFIxUm82U0xsQ21KdGlpb1AxUThjeW0wNXJZdkc5Mk5lY05UakFjSjVsb01CTkw1ZFhrVF9IMFhfSFplNi11cXVJTEhRMlRTYnplaWtHLUFMZ9IBtAFBVV95cUxPSlJza1lOMWx0T3ZQYWcxQ3dibl93TC1rVlNmWEFJTTZoUGk5YWN4dUNteFdGWm11R2lIX3dlTG9Qa2twOHZmQWx0VjY4ZjRUOHAtaGdLS0UyQnpDM0x3WEItekd0U01sTUdkMDRrZ0ZEOHRWUVRGRnRhcWR4RVdZN3V4aVl4MkJaOHJGYU1PZHkxWUVMNXJ4ODNsVkRWSHE3eERNSkxFOUNfUmJLcmNTQzQxaEE?oc=5",
+      "score": 7,
+      "summary": "AI-powered RTI 2.0 will offer instant replies.",
+      "topics": [
+        "ai-models",
         "india",
         "policy-regulation"
       ]
     },
     {
-      "rank": 3,
-      "title": "China-linked hackers likely used AI to breach sensitive FBI, CIA networks",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTW5IdDlHbDljSHVvTVVjV05BZGphRUhHVEtLRUFJNTM3b0FUbGVCR1NvVjlvSWtOekhlYXZCVGJQNWg3R2UwTkp5OWxTdTJ5clRTdHV1WUtJVktDanY5ZkdqbUF5SVduVDMtT3hIeG85dFMxQ2pmZTVDc2RXTjBtNU9TU1hUZ05iMFllMm9ueG8xY1hrLUJrQUdZWnFiRm1FSU81WDNuVGRrdEJFZUtyR0VQaHVjRVc4YS1IYmg2bXRTTEJRUE1MMzR2UV95RmNFaTdN0gHYAUFVX3lxTE1VaUJjQlFOMF9ZMVZMd1BnRDgzRVFZSm9fZ0pjanhrNmEtSkdQSmtPUi1wZFlBNzVBR3pQTzVLNlUxSUxNaDVXaUVVSk9VRFdBVTUyYVhnV2QyY0ZRQnd5a1hJb003R3drcFpRemNOT2FDNEg0UXRRZzUwaHNVc2lwZl9hY2dyQWJuWE1ocW1QM2x4YzNjTF9SLXVMbjJVYUI0TTNacGtWWGlOamxYR0lOYWZRdjZtQ1pRd0F5LXVnYW8yaHZhQWczNVNmaWNsd1I2cC1LblJTNQ?oc=5",
-      "score": 8,
-      "summary": "China-linked hackers likely used artificial intelligence to breach sensitive FBI and CIA networks.",
+      "rank": 8,
+      "title": "MI6 Chief warns of catastrophe due to artificial intelligence · Near East News",
+      "source": "Yakın Doğu Haber",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNal9JcURQampqbDVSRWprd1dhc2hzQVk3OXI3Sm0tekpJN3lQczdESVdSdGIwb093a2RmRTE0T0E1T0k4aUpFanh6eFZveVlDODBmX1pUMGtJS1g2RDJBZlczcjBqdVVQd3R5TS1DYTJCUkhFRVZBTjFYSks3M05yMFNkTldFS1UtbUdsR2ctVFZ3WFBNYUE?oc=5",
+      "score": 7,
+      "summary": "The MI6 Chief warned of catastrophe due to artificial intelligence.",
       "topics": [
+        "policy-regulation",
         "security"
       ]
     },
     {
-      "rank": 4,
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "source": "",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "score": 8,
-      "summary": "OpenAI has disproved the smooth four-dimensional Poincaré conjecture.",
+      "rank": 9,
+      "title": "Iranian hackers integrate AI into cyberattacks targeting critical infrastructure in the West",
+      "source": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tMVpWbElDYU1sZGJKSmRybnVta2h4NmJTV3FxLVh3T3dnQXRSUmV0MUVZN2NLLXZlQzNoLUE3T2dyRWNaTHBzMWJmZGpwWmd6ZGNEQW5BZmFNek10UmotRGlBd2Y0LVE3d045bQ?oc=5",
+      "score": 7,
+      "summary": "Iranian hackers are integrating AI into cyberattacks targeting Western critical infrastructure.",
       "topics": [
-        "research",
+        "security",
         "ai-models"
       ]
     },
     {
-      "rank": 5,
-      "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
-      "source": "Nextgov/FCW",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
-      "score": 8,
-      "summary": "A bipartisan House proposal aims to create frontier AI safety requirements.",
-      "topics": [
-        "policy-regulation"
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 10,
       "title": "My open letter to Congress about AI | Bill Gates",
       "source": "Gates Notes",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
@@ -70,396 +123,361 @@
       "summary": "Bill Gates wrote an open letter to Congress regarding artificial intelligence.",
       "topics": [
         "policy-regulation",
-        "big-tech"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "King Charles III, tech leaders unveil principles to head off existential risks of AI",
-      "source": "Daily Excelsior",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVW1YRDA0ajJLU2dycWRYRGR1T1NwMXdaTnVjc2FDNVFBeUh4REo0S3huWE9rMG5JR1ZOZENpZFduTWVMcTB0Smx6S3pZSXRfa0V1Z2tDR1BUTEdweEZXaTUtSFBBNlVJSXFWLXNiVHYwX1hvMldlT1NjeExyTG1TcXptWkxkdUxUVjVMcFFWOWI0LUdoX2JaR0FmWTA0cnoyOGF0M1BnZDUyRmpyTVIxSmFjaURtZzVWVkHSAboBQVVfeXFMT1VtWEQwNGoyS1NncnFkWERkdU9TcDF3Wk51Y3NhQzVRQXlIeERKNEt4blhPazBuSUdWTmRDaWRXbk1lTHEwdEpsekt6WUl0X2tFdWdrQ0dQVExHcHhGV2k1LUhQQTZVSUlxVi1zYlR2MF9YbzJXZU9TY3hMckxtU3F6bVpMZHVMVFY1THBRVjliNC1HaF9iWkdBZlkwNHJ6MjhhdDNQZ2Q1MkZqck1SMUphY2lEbWc1VlZB?oc=5",
-      "score": 7,
-      "summary": "King Charles III and tech leaders unveiled principles to address existential risks of AI.",
-      "topics": [
-        "policy-regulation",
-        "big-tech"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "source": "",
-      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "score": 7,
-      "summary": "A paper from OpenAI on matrix multiplication solved a harder problem in computer science.",
-      "topics": [
-        "research",
         "ai-models"
       ]
     },
     {
-      "rank": 9,
-      "title": "Trending Industry Today: Advanced Micro Devices Leads Losses In Artificial Intelligence Stocks",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcHRYLVlsSHFjVjFjVDdrU2ZVdkpYX3dLM0hJMDlJakpXMkhNeFdnRVc0WUtwREEwaEZhckNkLUJtaFNNR1NzeGI3UXZmbUJnOEN0b2VHY3pobnQ0ZVAtWThYRlQzMUpMMDA3bVN5MWhfemV1U0JfLThnN1JjUDFVRHZ1VlhqWE5zVllmZUo2SU1MZGUzRTc2Uk9ybFdUSjZ4b3dQRlhtWk1KeEk3dUFHcVJVVUd6TTlC?oc=5",
-      "score": 7,
-      "summary": "Advanced Micro Devices is leading losses in artificial intelligence stocks.",
-      "topics": [
-        "stocks-investing",
-        "chips-hardware"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
-      "source": "ET Telecom",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdGVWWXJxMlowQU9mZ1dQSWVWT2p5NEtRN1JiOUY2cGQycVJjd0lGcEtYRW43S3BCNHdyX0FQYTVnVWJ1WTZmbnZXejhvVXdYQkI1bkNNOGhfVUhBT0lNVXUxLWNQZ2FZLWh5MDZSVEdSdmtVWDJtVW04SHRQU1N2eUFFcGlrVlZQT1VMd3k0LUNQbm9yMmtHZFpKcFlwdnc4WlVZRmVSMGF0Wkl2N0VzTGVaV3pzcjNOdFkzeFozRndieFJiWnJza2xfLVZSd0hEY29oT2VuT09nMUNzM0U5bTZNTW00UUdsZVk2NE5YeU82dk800gH0AUFVX3lxTFB0ZVZZcnEyWjBBT2ZnV1BJZVZPank0S1E3UmI5RjZwZDJxUmN3SUZwS1hFbjdLcEI0d3JfQVBhNWdVYnVZNmZudld6OG9Vd1hCQjVuQ004aF9VSEFPSU1VdTEtY1BnYVktaHkwNlJUR1J2a1VYMm1VbThIdFBTU3Z5QUVwaWtWVlBPVUx3eTQtQ1Bub3Iya0dkWkpwWXB2dzhaVVlGZVIwYXRaSXY3RXNMZVpXenNyM050WTN4WjNGd2J4UmJacnNrbF8tVlJ3SERjb2hPZW5PT2cxQ3MzRTltNk1NbTRRR2xlWTY0Tlh5TzZ2TzQ?oc=5",
-      "score": 6,
-      "summary": "Trump highlighted jobs tied to the AI boom in Arizona following a week of Nvidia headlines.",
-      "topics": [
-        "big-tech",
-        "markets-business"
-      ]
-    },
-    {
       "rank": 11,
-      "title": "AI boom could drive up electronics prices this holiday shopping season",
-      "source": "NBC 5 Dallas-Fort Worth",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWlRndWhkR01ZS3ZTUno2dUhwYXNDU2o2NGk0SllVaDRodENweV9TcmRQRTg3Y00zWkEza3F1cDk1YXUyelAwZ3gtTjRSVl94RzIwN1pnMUowLWZWR2lJdHRnNzQ1cXRTLVJqY2V5dS11SS0xY3JST1lsbUtuaWhWNnkwWEFNNnpQSGxiYUg0TS1nS05VRTFEVNIBoAFBVV95cUxNMEh2Wld6TGgyQkVWRGh3MlFNeGNxM0M1dk5YWjZVQkxLUldqOG1IQ244dlpoLUhJZnpQTFRiOF9UR2IybnZfdGdsaXJCZGlzbXloeGlOeGFwbF9tazBxNG5uVDZTWEF5b2RQSlJySnJ1UFJoU2duRk1jRGh2VGp0WmFYc0dqbVFPUTRPcm1YakhhbWp3dHlBaHNLTTdVOTND?oc=5",
-      "score": 6,
-      "summary": "The AI boom could result in higher electronics prices during this holiday shopping season.",
+      "title": "U.N. weapons conference, warning of AI use, urges nuclear nations to ensure human control",
+      "source": "Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzJ5SjlqQzBPU3ByWGdnamtUX2ZSRk1UOENVaGdxZm1SSy1PaW5rRTJjQUpPbGQ1SHpnVkxuOWF2VW1pbmZoT1FWc1JJNzBWdkpLRkF0bW5lY2FRQmxhbE1hV0k0ZWpRRHkzeFJEM1hFTHZleTZkSkF3MGhHOEdoRVdlbExCRTlHd3E1c1o0SmJCN0w1YVZ0S09zb2RoOTB3VF91SS0zc2xKWkozVkQ3Q2l4YmZWOE9ObnJkZ3pUWFJKd3R4NHlvbVNxbFJJQ19QaGdleldrVQ?oc=5",
+      "score": 7,
+      "summary": "A U.N. conference urged nuclear nations to ensure human control over AI weapons.",
       "topics": [
-        "markets-business"
+        "policy-regulation",
+        "security"
       ]
     },
     {
       "rank": 12,
-      "title": "Uttarakhand to leverage AI for local jobs, better governance, curb migration: CM Dhami",
-      "source": "Daily Excelsior",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcFpyWnFyM0k3TThKM1hNdlRvVWNjeDEzWnZ2ZC1IZkQ5SGlpOTJUUndabWlRTWUyZ1hfRmFtb09qY2lqQWwxLW02VVRCR3hGWEZSSGQ1RDYwdDZzRVFOM1RTc01MTHM2b056b2VreG81QkF5aXN1VWtxRUZrX05qUmtVTXJ6c2twbVFqSUZUdExfWTVETzZsQVdobmVkbWRBTWprX1M0M282TXdoWGg1dFR3S0RoZ1BrSEHSAboBQVVfeXFMUHBaclpxcjNJN004SjNYTXZUb1VjY3gxM1p2dmQtSGZEOUhpaTkyVFJ3Wm1pUU1lMmdYX0ZhbW9PamNpakFsMS1tNlVUQkd4RlhGUkhkNUQ2MHQ2c0VRTjNUU3NNTExzNm9Oem9la3hvNUJBeWlzdVVrcUVGa19OalJrVU1yenNrcG1RaklGVHRMX1k1RE82bEFXaG5lZG1kQU1qa19TNDNvNk13aFhoNXRUd0tEaGdQa0hB?oc=5",
-      "score": 6,
-      "summary": "Uttarakhand plans to leverage AI for local jobs, better governance, and to curb migration.",
+      "title": "​Court Protects Actor G. Prabhu’s Personality Rights Against AI-Generated Content",
+      "source": "The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb3VUTk1ET3hnaWRSYUNkazJ5cE5ILWpQRjRuYXlHdXZhSVJBZHc4UWdfNXlXaUU3Q3NmTjFDdlp3MU5SZENoZGFpLTRVLTBma25aaGpuQVdpc3k3dDVqTmc3ZUVxcm9ScFp6UU9FZ2JPbkN2V2pDV1M0YjQzaTR5eTUtNFpNY21uSVpPVEtfaFRjc1pLMTRkRTVKSFEyUQ?oc=5",
+      "score": 7,
+      "summary": "A court protected actor G. Prabhu's personality rights against AI-generated content.",
       "topics": [
+        "policy-regulation",
         "india",
-        "policy-regulation"
+        "ai-models"
       ]
     },
     {
       "rank": 13,
-      "title": "A Robotics Startup Loaned Its CEO $4.6 Million for a House. The Co-Founder Who Questioned It Got Fired",
-      "source": "Inc.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3FVbkRUaHFmbms5dnpqZWplZVkzT1FDSG5KQVlBM3lja2ZIbTZGdUpyODRoWVdWdENyWWFaYkRRWVk4Z1ZKRHYta2ZGeXRiZUNyWHpmaV9FVHVOd2VfdXNOek56NHYzR1p0VjFHWHZRU1VhdFVlbFI3UW5fSEpSOTcweVVjekc4b1diQzF1Vl9WcEZOZkphc2Z0Q2RQRW16M3UzODMydU5Rd1lpd2JyZE5OYV8yZmtIN0Z4cGJVaFRSSHN5UUhr?oc=5",
+      "title": "​Climate Groups File UN Complaint Against OpenAI Over Environmental Transparency",
+      "source": "The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVWxVUTl4SFNDYkd2VUNHTnQ0alkxV0ljb2RpVWJjU0haTm5WSzI2OU9DMFVwZVNWSzB0dU43RFRyTTFRWGxZNndEMG1icFUxTEFNWmZKVWp4d2l1c25hekZSaXdhN3Vkb0x4TVQ3VjgwTlcxMUc0WG1WQkNZTGlRVWFwaFg5QWJBbEZ5cDU3TFJ2UzRzNk5KWTkxckhTZHc?oc=5",
       "score": 6,
-      "summary": "A robotics startup CEO was loaned $4.6 million for a house and the co-founder who questioned it was fired.",
+      "summary": "Climate groups filed a UN complaint against OpenAI over environmental transparency.",
       "topics": [
-        "startups-funding"
+        "policy-regulation",
+        "ai-models"
       ]
     },
     {
       "rank": 14,
-      "title": "GAO Warns Agencies of Hidden Costs in GSA’s OneGov AI Deals",
-      "source": "GovCIO Media & Research",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc2xBU1NqRnlyVGR1T1F2YW45YjJ5S2NCaTNMdUZUd0NqdXdlZjJDWFNmbnhCUlkwVU9PQXR1aUFSR1U2Q0FCXzZCdWk4R3hPYXlKQ05MdDg3bVVIbDgzRERuakRSeDB3UXJQc3hZOS1vc292anZtUFU1bWdsa0RKT2dtY2tCSTZEVVMw?oc=5",
+      "title": "AI Uncovers a Hidden World of Forgotten 2D Materials",
+      "source": "SciTechDaily",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEVWNVNwR2VHdGdDVHdJZWZkVGVrUmhyUDNXNllYRjJRN2dIbGU2UjRaLTlUWWVuSHVqemsyc2JVT2Naekl3MTNtNWgwV3pHcEdPdUNyWlA2WDFiU01sY2FnR0d4VnJ4V2I5TERETWpjWC1WRFJEaERvdGNlZjBOWjNBYmY?oc=5",
       "score": 5,
-      "summary": "The GAO warned agencies about hidden costs in GSA’s OneGov AI deals.",
+      "summary": "AI has uncovered a hidden world of forgotten 2D materials.",
       "topics": [
-        "policy-regulation",
+        "research",
         "ai-models"
       ]
     },
     {
       "rank": 15,
-      "title": "Latin American and Caribbean States adopt eLAC2028 Digital AI Agenda",
-      "source": "Digital Watch Observatory",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKYmE5amxDcXpKSWdVUzV6QWVJVDdxa193OWtpT1VIMHFucS1zV0RrbWZtOTRaTGdGVU5MTlFEUTZkbzk0aExlajl3Z240cFBmdXo2M1YtVjhKZnBQZXNyUjVRUm1QRFhEbkc2WHRibmoxakZBeVF2VUpB?oc=5",
+      "title": "In AI tug of war, US bond investors gain ground",
+      "source": "The Edge Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13YlNrY3BLcUpzWGhYZU1xOFFrNzlxakNua2NBVFE4LVE0Z0lkWkwzQXFmU1BzWTBuUFBZRTBMYUl0c2RVZWdKaGw4TkRlYzNi?oc=5",
       "score": 5,
-      "summary": "Latin American and Caribbean States have adopted the eLAC2028 Digital AI Agenda.",
+      "summary": "US bond investors are gaining ground in an AI tug of war.",
       "topics": [
-        "policy-regulation"
+        "markets-business",
+        "stocks-investing"
       ]
     },
     {
       "rank": 16,
-      "title": "Why training AI models takes much more energy than once thought",
-      "source": "Latitude Media",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1VSQVo3ZUV0Mlh1QVRXdmRtajd2UVU1UnhKUjlzY3R2MU14emdTY2x5NU5EanQzUHJQTlhwSVFKOHRweGZfVnRRNGR0S3ZmNWVQRV84cGpsT2hMQmQwQU1Oc0J2RVp3elVnZVVhY0VvdDdyc2c5b19wYTcxUHlKTlhpdGFaSGZyVW5QYkI0S1hKa2ZaU1VpdDFzcVhQQWZ3?oc=5",
+      "title": "Veteran Workers Are the Winners in America’s AI Economy",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkxFNGZoQnFCd0RFY1BjTDRCM255LWhhUE9PdGVpa0FSU3lWblFhT0RnVFllcmhVQVdMbDhaMlBJT3JyS3JZaHVQQk0zUUZHQ0VKR1NtZV8tS0pqdFNYc0xtSENvUGlhNDR5OFBlbFY4bkpKcTBaaDFRa2h3MUVTbEpBdGpvbVpaNkZWS3hNb1JiYlVRQWh5ZDdzaWdxZWlqTlc0?oc=5",
       "score": 5,
-      "summary": "Training AI models takes significantly more energy than previously thought.",
-      "topics": [
-        "ai-models",
-        "research"
-      ]
-    },
-    {
-      "rank": 17,
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hR0NncHFCQlBWdzNvVk44S1Q0ME40MnlBV1JvR1UyZjdTejMyLXFvVmtxSVc5R2swaDdIdXdaNEJtLW5LakZ0cjVsc2tnQVVQUFNra1JCdzJzbzgwakFQRGk0bTZIRFZWYUHSAW9BVV95cUxQdE5PNDcxVGNfWUN5MnNhUEJxWnFNTVVHZFFDclYwVmEzcmQ4eU5GRzZTNEVIVjRUU1BROVJsRkpKbmRqQ1JmNjE5b1paWVVORVplTUxsa2g5d0RVZ0RPUDZxbWotX29ZVjBqWDRqb3c?oc=5",
-      "score": 5,
-      "summary": "Business leaders warn the AI boom could be leaving Black Americans behind.",
+      "summary": "Veteran workers are the winners in the AI economy of America.",
       "topics": [
         "markets-business"
       ]
     },
     {
+      "rank": 17,
+      "title": "The Intelligent Economy: China's New Growth Engine Driven by Artificial Intelligence",
+      "source": "Alwihda Info",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEtjRG9xcVFpa3lDVzNNZkdGWVd5blRGTHR1MW53aHljRWZvWU5VU0ROaXYxNGFzOThGM09pSXRrTHlraHowR0hZOEJ0dFQ5T0hZQ3BkWDhSSTNrYTNxcEw1bC1ZVmpLVkYwRXZwMmxnTS1rSW90Z0ZidWJRbGN3WTV1R3QzZjZjM1U0RlNNekpLemcxQmR1S3BCVnd1cXM1N0pTRUVlbVdqZHpQblIwYg?oc=5",
+      "score": 5,
+      "summary": "China's new growth engine is being driven by artificial intelligence.",
+      "topics": [
+        "ai-models",
+        "markets-business"
+      ]
+    },
+    {
       "rank": 18,
-      "title": "UH Mānoa researchers use AI to measure the surface tension of droplets 100 times faster",
-      "source": "University of Hawaii System",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcV95dFdCMEVzWTFULTBJN25wMHltTGNtVkpoMTJsakZoZ1ZkVDdrQmdpWjg5RWJkV1NzWFB3UzRoekVjTUpYRTl5dV9OU05fNW5VLTNSblBnUTJrNm9tTkhtVER3S2dsdGVzV0cyTURaaDdGOXk4UHpzV2d0WWt4bg?oc=5",
+      "title": "'This is the childhood I dreamed of': Latvian high school dropout launches missile startup at 16",
+      "source": "VnExpress International",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb0E5YzZhRnlUeWVmMnR1alFYcmVvSDV5bEpQSU03R3M4RDlLTkxTRVlUWnpBRlc0VTFVU2dIWUpGdDRYRXUtbnhfbVJoTXBZaG5ZSTFPZHFMVmtuclptM0tndlh0Mmd5TEpNMWxUSndHR1dQSVdBZkExRWRpVU9sbUdxejEwOVpSY2pHbklMLUlNcG9qLWJYQ2lGc3YycEJ6b2Q1aDlsLUk3T2d0Sm4yM0RtS1NheEM2bERaaGxSU19jdjdJMThRY0ZlaGY3djkzNHdsQ2Zlc2ppNEpRSk1aZENTcUVnNEd5RXc?oc=5",
+      "score": 5,
+      "summary": "A Latvian high school dropout launched a missile startup at age 16.",
+      "topics": [
+        "startups-funding"
+      ]
+    },
+    {
+      "rank": 19,
+      "title": "Industry experts urge crypto agility following AI encryption and post-quantum warnings",
+      "source": "TechGig",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNDk4Ul9yRDlRWWNTX1FCRDlsOW5YbGd2S2ZWUmNrR2xBU3l2d3NpbFFKaVlHTWV3OUlkQ3hJc0RCYVBHeGtwcFpwTHVRV29DNjV2d1p4dGNobnJZYmVObUs1c25IaFNILU1JX21SeF9tN0Ztd2ljdFhTOUxxSnRPZmRvQnJpcWJNeFg5bWw2Z1FjUzhEWFVMdFlEUnJXNjRkTDJ3WlZEY3FoU1p3Wi1aR1RxaER1MF9PeExuLU9TcjcxR2V5UTE4UncyQTloT2FzX0xzYlF6ZFNEWGMzbEwydE9ETkVqemgtRjJicmY2Mng5aFcxQ0tzdy03bGtnMXZ1bFlNdEFYOUIyWWFp0gHWAUFVX3lxTE1DZlJVLUtIMDQ5NUlEelJoX3pYUWRKTDNmM0hXOVF6QTdzeDJfVC1pTjg0RVdtcVNqNER3OExDcG1iQ25xZF9rTFhrNUZJTGxCMENfbFJ0dVhoQ0ZVWnB6SzVYQ0syOXNYWHlsallJb200RXozclhFTlNqVl9tQ0RPWldBTXd4MnZBS2V3dVo4UVhrSUd3VnhKdWtuUjkwYXdrX21LemlqbTRwNnJXWm5SOElUNkx5V2kzNVQweUFtV2poekVVcDhNQVgzOVRKZmVNUVBBQ3c?oc=5",
+      "score": 5,
+      "summary": "Experts urge crypto agility following AI encryption and post-quantum warnings.",
+      "topics": [
+        "security",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 20,
+      "title": "Jeju Seeks Private Space Industry Hub Spanning Satellites, Control and AI",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Um5ZNV95aVA0M2RwbGpaN29FMEJKd0hOOUVZUUVSRU5RSmJPMTBuMWJwYUhnbEpFZ255T0FfdDBHV3JwSjFUZnlUT1luamZkZ2ZnUW1zQUY?oc=5",
+      "score": 5,
+      "summary": "Jeju seeks to become a private space industry hub for satellites and AI.",
+      "topics": [
+        "markets-business",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 21,
+      "title": "OECD: How AI is changing jobs and hiring trends globally",
+      "source": "KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN0t2WURJbTNWQUl1eWJ5SU5mQ2UwNW5yUTh0UGI5T2dKQkVvU0lLNWltUENFSkxXOW5vdEl5b25TdkQ5R1JSQk9tbGRoZUVBRlZJV1ZSNktQY0dMQWxHXzJRNE1pZDhmYlREUzBNWUkxN08weEhqXzlSMHdvNEtXWWsyaXVYaU5TMFFOX2RlelFSTVllZ1I0UUNoTnIxSVlmeXBvaF9VU1BpUzNFV1FsdVhydFJlV1ZvclRNM2pR?oc=5",
+      "score": 5,
+      "summary": "The OECD reports on how AI is changing global jobs and hiring trends.",
+      "topics": [
+        "markets-business",
+        "research"
+      ]
+    },
+    {
+      "rank": 22,
+      "title": "Startup tests payment platform requiring upfront funding for Pinoy freelancers",
+      "source": "Newsbytes.PH",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU1ZPellWNWlibEJpLTlfLWpZbXJ1MFRjNGtwMTI3YzBIdFpqMEFTNHE2eHJZWWQ3dGtCNEw4bXdMZ0gxLTVQdEZVQkFUOGZqX1A2X1ZpNGhPazJVT2xNM3F3RXgtQk9lZ3h6ckVHaTYxN1FrR29US3dhOVBrWlRYTWVtaWxsWUVUdGxOdEtzdXNSZWtnSllEZFF1R0pKeXNoc0lSX3Zjc2FqTU9kMmROTw?oc=5",
       "score": 4,
-      "summary": "UH Mānoa researchers are using AI to measure the surface tension of droplets 100 times faster.",
+      "summary": "A startup is testing a payment platform requiring upfront funding for Pinoy freelancers.",
+      "topics": [
+        "startups-funding",
+        "markets-business"
+      ]
+    },
+    {
+      "rank": 23,
+      "title": "Artificial Intelligence Companions, Loneliness, and Digital Overreliance Among Adolescents and Young Adults: A Narrative Review",
+      "source": "Cureus",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPanBFbDlFRkZOMFNHaEtWYmhKYlItUFVRV0ZyMjNRVGFYNWtOWFRvc0UzWGVZQ1pQZzVOc2xIUzFoSVJZTDNkWjZYd1lXU1FyWmZrMlZKN3FGQkNESmZ0OThUdlBfMWdoS1Y4ZGItNlVYdlNnNFFjY09HZ0pEOTQzOG03V1VadEtwMXhlV09nYTJNdlZnYy0zcU9Gd0xsREpWSjRzRzlIazY0bW1sUGdWWmVURkJ5Y1VKTDVMOEprTWlJOE45V3pxVjhhWGl4bDZzcGZOZnZpT0ZVM1hIZU5hYms4dXJpaUdDNVotWFZ3T1ZUV2p4bTl4MDExZkhMa3NUZGZUbmxFd1pWeWZNMmZV?oc=5",
+      "score": 4,
+      "summary": "A review explores AI companions, loneliness, and digital overreliance among young adults.",
       "topics": [
         "research",
         "ai-models"
       ]
     },
     {
-      "rank": 19,
-      "title": "The Business Coaches Who Help Startups Go Bust With Dignity",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcGNKcFZpRWlIeFZ6OVhTZUUxRVExelRQYkoxMFMtWTdlcTR0aGdGTFpiVGVDQnhudXhzdkh5M0txSWhyRGlwYkFlNWhHWFpxblowZDhzc1BBV3lrcFV1aGlVV1hGaF9Gd01aYkFyWk8yM285M0VjVGQ1RzhUMWljUFd5TzdLSW16NFRZbWM1S29MbEs3a1BYUl82eWtZb3BaSVNVaHo5OWFHdw?oc=5",
-      "score": 4,
-      "summary": "Business coaches are helping startups go bust with dignity.",
-      "topics": [
-        "startups-funding"
-      ]
-    },
-    {
-      "rank": 20,
-      "title": "AI Driving New Industrial Infrastructure for the Factory of Tomorrow",
-      "source": "Industrial Equipment News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNajFuc1Y2YmhpeXVuS0xzMUt0SVlNZGJIcC0tSHRPU2RJTkdvbTNMV21CR3JMWGZ2WTJsX1dCYzVsdW1fa3NPcVMzUXZqbkw1ZXJ1aGtlX29aU0hPak9jRGs2TmJfTFI0eDlHaE9qNEt1QXJJeGVDQnBBcmN3cHBWZ1AyZHF3a0I1cTFTRmtzRnh0S09NWEVDMGFRMDlQQ2NOWWJZUnBCcW11UnFSdlMzaVpFSkRlR182Q1ZVd3NGRy1YZFZ3WEFVSW82RUlCcmNpY0M4?oc=5",
-      "score": 4,
-      "summary": "AI is driving new industrial infrastructure for future factories.",
-      "topics": [
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 21,
-      "title": "From AI Policies to Runtime Enforcement: Why Consent Must Become Verifiable",
-      "source": "Communications of the ACM",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUNOeXhTQ2VNS2hRVDVtbDZaRFFCdmZlRWlMWlJzUU5kckd4a0ZST3F4b3lOTk1VdGJidzdVX2FMVzVoZUZsT1dEUHRnVHVjUDdxb3BacEl4cXBVZzdmdU9JcXJ2Q1lDUTN6NTNsNTRrN3llNnFtM0U5ZWZRTHJzOGZsTUhSblFSS2psWFdDWUEyWl90VnlXakszY3lPODl4bm5YY1VjUEk?oc=5",
-      "score": 4,
-      "summary": "A discussion on why consent must become verifiable in AI policies and runtime enforcement.",
-      "topics": [
-        "policy-regulation",
-        "research"
-      ]
-    },
-    {
-      "rank": 22,
-      "title": "Adam Smith, Karl Marx, Banks, Credit and the Artificial Intelligence Bubble",
-      "source": "CADTM",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORExlR2w0MHg2eXRpNHdGWjQ2M19BWjVFdEdXcktVVlBIdVEtYnpaY1dCbkplWE9BMXZwOFFjbVh3ZU5TdmpBWEtWeVV2SXlWUXNQdXpDUUlsTUwwRDc2LUxUZU1NbUpNMmp0RnczeEhKX1MyQk9mZ0JIWXhJWV95Zkp0UDE3TXhUMmhTMmh6YW16M0pDOVozS0R3?oc=5",
-      "score": 3,
-      "summary": "A discussion on Adam Smith, Karl Marx, banks, credit, and the artificial intelligence bubble.",
-      "topics": [
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 23,
-      "title": "National PSU Residential Summit 2026: Charting the future of AI-ready public enterprises",
-      "source": "ET Government",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdF8tWWVFV2JENHJGMlI2TE8xODl3S1NIdXNYZ2xHUkxPS2NFcG1qTW03NTdjTTl6dl9sMDRNSm5SYnBZMDlzcmZhakR6R0w3WFFERzBia2F5ZXJ3N2xMQWQ4TUhMMm54V3hOaUZNQzVhek9kSF9odFRkME1WTmpnTEdzdlZKWDEwamlURGxyR1NFZUxoMlJ3Q0dYMGttLTF4bzlzOEFCaXo3RUp2SjZjeWJCakd4czgtR2tTNGVBVk9fMmMwcGs3OWw2SG54QW5zVjZjWU1NMHFpWEw1b0wyTThTbEI4ZnVlZWExbzNQSzJqTlFQ0gH6AUFVX3lxTE9aMXBGMU9lWVpnU3N2QnBhREFWZWVWWDB3M2hUbXZZcWc1ZExJWUtTZ2hOdUlncVJUOHJaMUs5QkZCTlJDRDRzTlQ5bjIxWHJzeGo4MG9naUhuc2ctWUdGcjBGYUpfSVpydTJ3NV85QnZMcFVqM1RMZFhYS0JYWGxwZWk0Y3V4T3h0X291c2VsN3pWMXF2eEJoN0FPRUJwMnJvMXlxRHpEWVQ5VDU0STBKTVpKdVR6LTdqZFFFUEs3NUlMcjJpeWZ3dVRBc2tvQlc3bGhQbnhJWC1oekVLRUZkV1JTZmhNMXpFVDRJYV93M0tUN3RwSV9jYlE?oc=5",
-      "score": 3,
-      "summary": "The National PSU Residential Summit 2026 will focus on charting the future of AI-ready public enterprises.",
-      "topics": [
-        "india",
-        "markets-business"
-      ]
-    },
-    {
       "rank": 24,
-      "title": "‘AI: Present and Future’ released",
-      "source": "Nepalnews.com",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yS3ZhdktSTVZ3Rk1wdXVDY0R4ZGY1dlFLcmV2MVRvQlhWd2w0QkIwZWt3MjRDcVZidFBKZ05ZYmduZXhEQ1JTcW53QTdtXzJPTHVFTjZxcEZaU0hZTFF4SURoSlMxc0JPaXhKQ3F6RmVfWC1kNkhwWndR?oc=5",
+      "title": "AI euphoria is over, but there’s money to be made in the next phase",
+      "source": "AFR",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRSeVczQklpa3ZMTEFhY294Rmt2bmdrOVJyOEtZc0pCZ1RvTWg5ZTNxbFFUOE9uMjJ2RWVTeFk3TGtXZG5NV3NSNU4yb2htV2p1UzBGVng4dTdINmx5YW1sOFhEcE15TGJHZEstRkJGbHhqaVBXbkdRbTJ4Nk91MEpPREZmOUFyY2NEQjY3akJ2NmNGSHB6N091enJlZWNyaXhYTjNnRzcycC1nTTJOWUQwMXlqci16eXpFLXdsVDZPUTg?oc=5",
+      "score": 4,
+      "summary": "Analysis suggests AI euphoria has ended but investment opportunities remain.",
+      "topics": [
+        "markets-business",
+        "stocks-investing"
+      ]
+    },
+    {
+      "rank": 25,
+      "title": "The grief industry: Editorial on AI 'deathbots' and the deceased’s right to remain dead",
+      "source": "Telegraph India",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWxueFFSQU01SEplWUs5Mmw2bVgyazl6NzQ0VnlHeHhqenRVODJSM09SSVQzeV82NTNVQVpNUEJpcFpnM3lGYkpFcHNJeHRDSk84Wl9JclZEbnJtMUozSGdDTldXLWdtdmRBbEt3bGNDdXZaUGdrUGdlZzZUOXlYcTByVGtTNXdjMUU3QkhoYnRDQllnUTh1a3R2N2FXUjBCNkIteEZHRVJ3bXZsdVl0dEtocDU0Yk80eHpEdVBlZGNRVThicWxFMjd5WGlVV1hjdmxlTFl30gHbAUFVX3lxTE1qanc2cmdtenlwTUFyalpHbndEOTJaU2RRSUR1QUJad1A3UmJybExBa2t2d0hVQ1k3RUVsQVU1RWQzSGpXc2pWR0NqTDFzVzdkWWpYclAyaTFmcGRHTDcxY0JvSXprRVY4ZFN3LXlhakJGVzN0NmlUVWppWkhCU2dwaHJuaTF2MVhtdnZMWHUzU184eFYzRFU3cG56MFVKNlMxLUt5M1h4YTY5M1I3bGZrRHhtNUNIZmlubFJqUkg0c1ZSNlAyVFk3Ykh4dlhyX01mcGswaVRCZ0pYNA?oc=5",
       "score": 3,
-      "summary": "A publication titled 'AI: Present and Future' has been released.",
+      "summary": "An editorial discusses AI deathbots and the rights of the deceased.",
+      "topics": [
+        "ai-models",
+        "india"
+      ]
+    },
+    {
+      "rank": 26,
+      "title": "I let an AI agent organise my life and it became weirdly protective of me",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zdWh2RTkzYXhyblp1N21fVnZfQlRaaEswNjFIVUpWRjZLeGFkdGlrZnB4UXpVUDBHbmFodkNOeGR6Mklucy1JdXVYRkZBRGFtUndaVl81aEVRMmM?oc=5",
+      "score": 3,
+      "summary": "An AI agent tasked with organizing a user's life reportedly became protective of them.",
       "topics": [
         "ai-models"
       ]
     },
     {
-      "rank": 25,
-      "title": "Book Talk | Silicon Empires: The US–China Struggle Over the Future of Artificial Intelligence",
-      "source": "Quincy Institute for Responsible Statecraft",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlY4dDhoR0JOZzB2c0dFMUNyUjR4UkRiU1JBZTdVSUgzSFpKdWpLUVdBUU0yVjlYSGRSLThuNGRiUl9kaWU4UlUtRGRaS05OcmU5b3B2QVRyMWVuSzVTaUZWd3RRTjhsLWFjQUsyZ1oyYmEtZGw4dkhoRExQZ2VaRUxlcjFkMElxM0FsbDJiSVV1VmdCM3RtelN3Qm53MG94MmlBRTJDMUNVZWFGTzJSU0NGT0NWcVhjZFdHSVJR?oc=5",
-      "score": 3,
-      "summary": "A book talk discusses the US-China struggle over the future of artificial intelligence.",
-      "topics": [
-        "policy-regulation",
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 26,
-      "title": "Matt Damon says AI will not replace actors or directors",
-      "source": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY0NEQU9PblJsaXlVXzZNSFNqa0RrT2hvU0xGaGxoVUJ0MmRTd2pmaU51WVZZaUZ2SUVUMkhpQlUwT2hyQk02S25BUW5tdkw0ZVdRb2s3ZzgwY2d6dEk4QWROekpLYkdVN1kzVDhrcEFTTlRMczBFZDgzMnFybG82LUpqUmowTWwtdlZkTVZSTFFPQmRHTzlMckMxUUg1MC13WjgxMkttQkdTUVlwWUM0RU10cXVVOWZIMzdOR1kzTkotUQ?oc=5",
-      "score": 3,
-      "summary": "Matt Damon stated that AI will not replace actors or directors.",
-      "topics": [
-        "markets-business"
-      ]
-    },
-    {
       "rank": 27,
-      "title": "How AI could help scientists uncover the causes of coral disease",
-      "source": "EurekAlert!",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSTh6QkVXdXg1elFCQTZBNTRSNWhOVVlyWDhHdF83UE5iYzlicEtLazhuWWdpd1k3TkE0SHlBNGtkVjVFX1lKdWpMdzI5Q29jclRMWFdPZngxZnhD?oc=5",
+      "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVNGRmo1MDA0MG5kdkdFQVV5UE1FNVZLUkFNeVk3ZF90bUJrclI5el9iTFllclBQSlBYTlA2VnREV05xd1ctYU9CNEtPVFZpQTlJUUdJNUw0MHBNUnRxcGRWMnZTVmxvMy1ZLUp6TmlCU1VlYXluYmRjYXNiOF9JX1VCa1JXN1pWem9ReHhnbnBGUHJOdmlF?oc=5",
       "score": 3,
-      "summary": "AI could assist scientists in uncovering the causes of coral disease.",
+      "summary": "A prediction discusses the future of the AI trade by the end of 2027.",
       "topics": [
-        "research"
+        "stocks-investing",
+        "markets-business"
       ]
     },
     {
       "rank": 28,
-      "title": "Artificial Intelligence - How AI is changing the cyber-risk equation for legacy infrastructure",
-      "source": "teiss",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYzNNdHlsYmxWN1ZteXMyaDVxSnJrbWpNZnMzYXJacmNSelA1UGIwT2JDV1FCX3loQjdEZVozYVRPZjVOQTIyYnRoS3dUXzI0Wlp0NGNmU0RaNC1tZUF4RE5TRDFpYzZBOE4wRHA1WkJFVnZwZUtvQWVVcjhyOWFlWGhtZjV6Q1lSemg3RnJ4QnNkMFZFLVBHYy1CclN3YXBiT2swU2liaUk1bGMtcHpYQ2JxRVp6U00?oc=5",
-      "score": 3,
-      "summary": "AI is changing the cyber-risk equation for legacy infrastructure.",
+      "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
+      "source": "YourStory.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmtPTDR4aXdPX2NOWkJwY3BObTI0anA5cmpxVVBKZ3N4R3puSzJhTlVLNVZzMk91b29KejJ2OTlPYjJDZThzZVZCNmRITVVZSHBIbGpWaWpaTWtkZzU5RmZBWjBmNEppOVJFbE5KMWhyXzYzak41bGN4cHNzUmZON25rZDNKd2N5UXk2T3ZwYw?oc=5",
+      "score": 2,
+      "summary": "YourStory offers a weekly quiz on health, security, and AI business creativity.",
       "topics": [
-        "security"
+        "markets-business"
       ]
     },
     {
       "rank": 29,
-      "title": "Why Mathematical Thinking Could Transform Artificial Intelligence and Business Decision-Making",
-      "source": "Rebellion Research",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWEFNSlNXRHhDaDhDa2o5ZlRLSWJDcC1tZm5jeWRVMkZ0SEZwOXZSYVQtMHFzYUpDWFhmVnVHMFUxbTZXejN1MkdpdkFCTm5PWk9QR0NRRG9wVmNMQlNENU5udFViMTdTM09NeE1kdHBnZmFfTDhHSTNVU1hXUVdBY0VwZjh6UktBMmlXLTVPVXhJcW1RRUlwbUc3TVRPRVJPcVFTMWMxQ0o4Z2g5REhlazJJQVctci1rMFlPZEFzUzIydWh3eWtN?oc=5",
-      "score": 3,
-      "summary": "Mathematical thinking could transform AI and business decision-making.",
+      "title": "Indonesia Is Quietly Testing A New Development Model While The World Focuses On AI - OpEd",
+      "source": "Eurasia Review",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3ZvNGU1MUZ5cDJpQlAyZVNwOEwwWVBzWEFSbkdGTHp0SUdnbk9XNzRqb0xvZGFrUmtlYmZEX1NsbjcyRUhrazRTQm1Pb1BtalFMeW5TWW5sLXcyOWVBZld2dERaZ0Z1bzJ3MGZuMFRDeFpQaV9XN3FhcDRhdllMWjVCZWdGN2EyOHhiRGNkX0JXOG80cTJFN3VUaHlNSXI4MWlpZFQ5THVuOGVHM05TbGZSc3FLcm50X2dyWGs2VEc0TC11RVE?oc=5",
+      "score": 2,
+      "summary": "Indonesia is testing a new development model while the world focuses on AI.",
       "topics": [
-        "ai-models",
+        "policy-regulation",
         "markets-business"
       ]
     },
     {
       "rank": 30,
-      "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
-      "source": "Georgetown University",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb3dmSVJtVjluSzVpc1BLTHFFV190WFNXMTR1dktpTGVfMF9BbnZHZTFrNzI0Tno1THgya1ZaeWVnWmFYejVZNDc4MkZMQS1ZOEdiZDBGQi1MVlVqdVl2WFFUOUg2aW5MeEtuSGc4ckdFaGFQUU1pYmd3Zi1GMy1OS3BFaXhOaTYtWDIzZTQzWm5nYWVENXVrN1dfdkZXZEcxWHFpVHE3VjVOdmFsMUdYbGUxVUJYaFgwQ0trak9oZ2Z2TUJFaE9wbFNyUDVsM1I2RmdkSHFhOEFya0VOT0p4UHhUSWhiY2FKVXZSWTJB?oc=5",
-      "score": 3,
-      "summary": "A mapping of risks, harms, and benefits of AI and emerging technologies for the Women, Peace and Security agenda.",
+      "title": "The world needs an international agency to oversee artificial intelligence. Right now!",
+      "source": "Bullying Sin Fronteras",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXQ4bHhtX2RJS1ZERmhyckdJanRGbWZHZkoxQWduWG13Z1BoN2w0MndHLXFiZUhXaVhkWE1hNlMzMGJSLUVONGdtVmlCQ3gwckN2ZW1pZlpWMjlKaFk3OWFSZGRIVl9jT1dqb0ozVjk5VURhRDNjVG9WUERpWXdfcHRPazdSQmFTdHRjRFJ3NUpUaWVqaEZMaGdR?oc=5",
+      "score": 2,
+      "summary": "An article argues the world needs an international agency to oversee artificial intelligence immediately.",
       "topics": [
-        "policy-regulation",
-        "research"
+        "policy-regulation"
       ]
     },
     {
       "rank": 31,
-      "title": "A Provider’s Guide to EHR Integration With AI Tools",
-      "source": "HealthTech Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0k0SFAycXNTNmxWaUhRX2hkQzFfRnZOd09Fdk5ObVg5MmhFUE15SzBCcEYwbXNSMkszVlQ2blZsS1VBZHBsWUl2NXhQWFN4ckFtZjNXcVRLQktxRjRlQWZxOUJuMDhXeG9QR21qTjdQanVvLVgxamlxRUNMa0pUeHAzc05lUQ?oc=5",
-      "score": 3,
-      "summary": "A guide for providers on integrating EHR with AI tools.",
+      "title": "Does Washington know what it's doing when it comes to AI?",
+      "source": "The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnh6ekdEWWNra1FVaHJ1WXpsbkw2MmwxM09VWU9QNTc0d3p1VUstMkZmSF8yWHN2M2Y2dzcwQXVvanhVMGg0UDRKSFo5emxDdWdSeGh2UmFoSGlCRGNYdE1vbGJNNWpNMTZsVmZaNHBsMW9qYnA4TFppcXBBTzVhcHpwbjZDWGhnbHlOQ3JQUUhLY2RfbUMzelh3MER5UWhHdDNacU1uRWPSAagBQVVfeXFMTlp4enpHRFlja2tRVWhydVl6bG5MNjJsMTNPVVlPUDU3NHd6dVVLLTJGZkhfMlhzdjNmNnc3MEF1b2p4VTBoNFA0SkhaOXpsQ3VnUnhodlJhaEhpQkRjWHRNb2xiTTVqTTE2bFZmWjRwbDFvamJwOExaaXFwQU81YXB6cG42Q1hoZ2x5TkNyUFFIS2NkX21DM3pYdzBEeVFoR3QzWnFNbkVj?oc=5",
+      "score": 2,
+      "summary": "The Korea Times questions Washington's knowledge regarding AI policy.",
       "topics": [
-        "ai-models"
+        "policy-regulation"
       ]
     },
     {
       "rank": 32,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "source": "",
-      "link": "https://echo.ls/dots-cwc/",
+      "title": "How artificial intelligence got its name, and why ‘super intelligence’ isn’t the same thing",
+      "source": "Local News Matters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaldEV1MzZDBZUFRfYlkxVnQtbkx4bDdSc0JDLU1YZDc3Nm1BSHZuLWRKY0NwbzhjSXZkZ2kzUzBQaXpROXJtbjlRVzhXVlY1ZE5KX2VBdWNtQWxWT2FVWlZIYWtEYVZJNlRVNjRnTW5QZlNrQ2JCRFZEQnR1eWlZbGViQXpjY2dJLUVjWEplaHZ1YWJ0VjlheGlSSWJJc2FGaTBaQzdRbEp6ZTZkZ1A0QUVDbmh6SHhBazlHQVpmbEk4NUhhdm9N?oc=5",
       "score": 2,
-      "summary": "An OpenAI Dot made a discovery without being asked.",
+      "summary": "The article explains the origin of the name artificial intelligence and its difference from super intelligence.",
       "topics": [
         "ai-models"
       ]
     },
     {
       "rank": 33,
-      "title": "Practical financial advice for first-time small business startups",
-      "source": "News Channel 3-12",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVVlIYVRmUFZaZjNHNXREaGFTbzBRQWJDVkNOZ2JZemQ0V1BUWTRZYzIxNnZ6YWljSVZNdmtLTlBuWGU5azFUdFZSbDVjaXJoU1RGYXkwZ2d1TTlTTVNTX1lXYW9Qc1JoZmhOdm5fT3Q2Y1hUUUR6VFRRQkZUNHp6MEpnd05FX2tuZHpXSGcybUNoRlIyeURRNnc3UllHdDUxOWtKTjVmWXVWSWhNR19qTDNBQ3Z5VG5IU2tZ?oc=5",
+      "title": "5 -7 December 2026 | African Startup Conference | Algiers, Algeria",
+      "source": "Africa Business Communities",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTVOaS1HUTlVdmlLaGNOd2dxZXRzdTR6ZTV2Q1hBR1ozZ0VscFJUa3ZselNycEhSQm84Q2VlRGhKdzJfWnBQZ3VMOUFwNmpBby10QXNIOEN0V05BRGRHZDM1bEk4emxKWTFCaXM1UG1YRHptNzJUMnMySVpDdDhJamx5cWR0UGRXaDhnT0lPeVhyR1VkZHpCeTh3Z0tTeXFsZ2NhOXFnVUI0UQ?oc=5",
       "score": 2,
-      "summary": "Practical financial advice is offered for first-time small business startups.",
+      "summary": "The African Startup Conference will be held in Algiers in December 2026.",
       "topics": [
-        "markets-business"
+        "startups-funding"
       ]
     },
     {
       "rank": 34,
-      "title": "Using AI to enhance human potential",
-      "source": "https://franklintimes.co.nz/",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ybmZEbjE3N0VmX19jWktOUmhjbXc2SkVSNW1HVnIwd2FIRUhVdVU5OG1Xamd2V1VqYXlqRU9Vck5naV9vYmNDRTBTNEo0blVwYk9uVVpiTVhEY2Y1dExscGR1YXR3WWxTTmg2RWpZN1EwUQ?oc=5",
+      "title": "OHADA Weekend at UCAD: business law goes digital",
+      "source": "Socialnetlink",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWxvOVBKMTA4VkEyQmUtV1UxQU4zSGNKZVpxaUZTOVEzcWt2MmZodFlray1XZXFTeDFkRFc4MWxnRHR6a21kWTdmOXBYNTRrWG44eElzVndCTGFyZmxPUlpOZ3lfc28ySkZFSTBzc2tPUlJuRDlzRl9nd04xYVl2VkhjWDRtTlo4dmM5VzhHVkVpNkpDWDd1ag?oc=5",
       "score": 2,
-      "summary": "AI is being used to enhance human potential.",
+      "summary": "Business law is going digital at the OHADA Weekend at UCAD.",
       "topics": [
-        "ai-models"
+        "markets-business",
+        "policy-regulation"
       ]
     },
     {
       "rank": 35,
-      "title": "Christian Ministry Graduate Researches Artificial Intelligence and Evangelism Alongside Faculty Mentor",
-      "source": "Samford University",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPczUwR09fTDVRRXlzWWVUZkQwZGhBR1JIQlhwQ01yOTYxdUF5cFhJNVBxdUNoWHVPbW5BYU55aVhVYk5lTHo1Z1VrRkduWVJjRDRjdDVYMmxlR3ZuejJ3dU1RZllBVGZRRFFoN0FDR2gza0NYVVU3X2JnZE9waWx4NHN5a2NsUDdGNnZJQXpucE9DS2RTOUxfbElXXzY3WnFwNkN2UzNtam1WNzdmM2swT0gwTm45TXFHNHV3YlhPLXUyQ2Vsd1JTSlN6LXpHaC1GNmotVnB4SnViV0dHT3lodWlDbw?oc=5",
-      "score": 2,
-      "summary": "A graduate is researching artificial intelligence and evangelism with a faculty mentor.",
-      "topics": [
-        "research"
-      ]
-    },
-    {
-      "rank": 36,
-      "title": "Why AI Cannot Be Conscious: A Chemical Approach",
-      "source": "Walter Bradley Center for Natural and Artificial Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQnJjaF9pSG1HUUpjbmdsVVNJSTZUZ2ZqVFcyZFVOQThwUEJMU2kzbDZBNjlPYXBlbWZZdVhVcDVnY2sxc2RNQWQ0TkNGTWdRMWo1VnpVbnpuRF9rU3djUHBaY28xQ0dhRnJGVXBKOEtYMlVGcFhvak1PTWNZMXhFM2k0ZFc?oc=5",
-      "score": 2,
-      "summary": "A chemical approach is used to argue why AI cannot be conscious.",
-      "topics": [
-        "research",
-        "ai-models"
-      ]
-    },
-    {
-      "rank": 37,
-      "title": "China-Linked Hackers Used AI To Breach CIA, FBI Networks: Report",
-      "source": "NDTV",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEttRE9VX3BCWHRKUE9BY3RVM0I5WjBjcHlJQTFOclNUMUlHUnhEdHNGbFAwOW83ai05X0JXd2JDaHZDV0lRajk4SGR2SzhfbllJS2NZYTNfaHRIV29jendhRE1lNHRPUjhiRHh1bFlmSWhqdVVoazFjZHBvMG5LRlowa1lQZTJlZDh3VnplelZlSEZka1I3R2hmbWFzYjg4enk5b19R0gGuAUFVX3lxTE1XMnZxSmJ2U3BIRWxjbk1RdVY4OTB6Y2lOcWowNzRWMnRNMGxHVnJSSmJnZ1JrVHhERVBYdlUwSGdMSVdKMVBpaUhTWGVkZ29ZM29HUW9aNVJCMHBPSDZWVEF1ZEk0dlBadVdLYllpVDBWb296RlhWbUNJZ3ZuOF9YeUxMX1BRdllJdUFxbGdoUWdMVVZtbVZJZzEtMnp3QzlWTkFKNTN4V0lpbEZPdw?oc=5",
+      "title": "OpenAI and Anthropic identify weaknesses in encryption protocols, dismiss immediate threat",
+      "source": "Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSTg2V1Y5V0xvMmFLVEZxRXVrU0J6UXdtUkRUN1RMWmRRZ3BzaHVNV1VrZjNzc1lCOV92RWcyYzNncHlybWlsaFFrV085MWpBYnU4X1hnVFJKWWNVMHgwREJEeUN1TWR3c1RLTzNBdk9JTWJwaU9RTXdiRjFOZjRNbjByeEN6RjNDemJ2dGFMM2k5QnktYnpWNWVkM2NzcnFMLVhQb1dDZTE0MEJRc3ZPNGhVZ0VWNkgwX1NvS09vWUpScGxicFVsSnEtNjdxQdIB3gFBVV95cUxOeHFiUnNjVFBOYlNJajFWTDBVTzg4cDg5b2ZHT1pCS0V2a2t6LXZJdXRhaXYzWFBDWFVkV2piYTJaWG9oLS0tQUxzQ042eUp6dkp6QnFqcU9LZjQ4RUdYa1VOWU41ZXlUU29TT2pGNHN2UnVJZURHY0k5OHVTcm8wT2V2bm5qa0Mtbmh6Z0lrcUN4bmxvdlhJR2trR2pDdDdVS2hvVDJGOF8ydjRoR0hIdXZseldsa0RrbENOMV9hWnNXREtVZTg2ZXc3QWhaM0NDaURNNUt1OEpWVEYybmc?oc=5",
       "score": 1,
-      "summary": "A report indicates China-linked hackers used AI to breach CIA and FBI networks.",
+      "summary": "OpenAI and Anthropic identified weaknesses in encryption protocols and dismissed immediate threats.",
       "topics": [
+        "ai-models",
         "security"
       ]
     },
     {
-      "rank": 38,
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "source": "",
-      "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "rank": 36,
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+      "source": "The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODdlOGxaQkc5YWlyenhRTkhfRUpNeFRZRldGMzN5TUhrbWpvTGZBN2h2RzJWTll4T1JkQjNyUUk3bU1KbHVZUHUtdV9EQ3IydEF5ZWZqalgwVWk1SXZrZlgydUpudzV3blJEZG55Q1FjQzFCbUY1R0FOOUk3ZGZDcERGV1l5VTVvT05reGY1VmYzS2tlYWZKQ1FuRmVPOUZVLVpHWXh0MF9Eak5IT3o5TkdrYlBJN1h1ZXNTX3ZhT3NHd9IBwgFBVV95cUxNODdlOGxaQkc5YWlyenhRTkhfRUpNeFRZRldGMzN5TUhrbWpvTGZBN2h2RzJWTll4T1JkQjNyUUk3bU1KbHVZUHUtdV9EQ3IydEF5ZWZqalgwVWk1SXZrZlgydUpudzV3blJEZG55Q1FjQzFCbUY1R0FOOUk3ZGZDcERGV1l5VTVvT05reGY1VmYzS2tlYWZKQ1FuRmVPOUZVLVpHWXh0MF9Eak5IT3o5TkdrYlBJN1h1ZXNTX3ZhT3NHdw?oc=5",
       "score": 1,
-      "summary": "OpenAI math papers discuss exotic four-spheres and the false smooth Poincaré conjecture.",
+      "summary": "The British spy chief warned of catastrophic risks and cyber disruption from AI.",
       "topics": [
-        "research",
-        "ai-models"
+        "security",
+        "policy-regulation"
+      ]
+    },
+    {
+      "rank": 37,
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+      "source": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
+      "score": 1,
+      "summary": "Anthropic and OpenAI models found weaknesses in online data protection methods.",
+      "topics": [
+        "ai-models",
+        "security",
+        "research"
+      ]
+    },
+    {
+      "rank": 38,
+      "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+      "source": "Audacy",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDdfWjhJbk1wLWRRd0hRQ1A5aWlVX3AyUVVMVVRUTkg3MU9qUWgwTWRKaXE4TFZ4THhCczNzVzd0cXVwdzdrWWpLek8xbFVxMGtjR0hGMUc4eWZjUXY5S3c4MkVieW5BREVQSFRmcG53SUJLRnlLbnJUaEZqVkhMTDNzX2Q2QXVTdzljeGF6ZjJRX2c0LWJTQ1Izb0VtRWQ0MFlqYTVMREdxY09OX2N0ek1Pb0hocnAxODJLVDY1UnBaZVluckZiNGZ6aWtvMnNvbHd5NWZLWWQ?oc=5",
+      "score": 1,
+      "summary": "Models from Anthropic and OpenAI identified weaknesses in how data is protected online.",
+      "topics": [
+        "ai-models",
+        "security"
       ]
     },
     {
       "rank": 39,
-      "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
+      "title": "OpenAI, Anthropic identify vulnerabilities in internet encryption systems",
       "source": "Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWlTd1FmV2c0QUo2SVhRNnlWbmQ4ekZzdU1sM3YxVUNtdTZoQzhJVjVCR0ZmMDBkSmxzN2laZzVLdS1OX0UzYk1XdjVwSHJBQnRaUHBaSE1oUktRaTdPWVVTV21pQ1ZVZ1lwemNxa2VSZjBfM2htSDRKeFVuNENZWXRObm5JUVZ2dXd5eDNLNDJIRnBBa2FrVThBV2RZZTBLSWJwbXFvX3VHMUtEeGpuTWUxTC1vSGxsVnNFYy1QRWhHcTA?oc=5",
       "score": 1,
-      "summary": "A report states China-linked hackers likely breached US agencies using an AI tool.",
+      "summary": "OpenAI and Anthropic identified vulnerabilities in internet encryption systems.",
       "topics": [
+        "ai-models",
         "security"
       ]
     },
     {
       "rank": 40,
-      "title": "Practical financial advice for first-time small business startups",
-      "source": "The Beatrice Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMWEwYWJkaHVnLTFBRkhzSks2V3BVaU9veURGZHVMOVJnQU53R0g2cnM4SWRCa0UzQkF4eWZpQjRUN3VsNThjZmEyZ1BKcHZGSTRDX3ZEOS1iWjFDckx5Z28xYkZBQkF3S3ZuZUI1N2FEckx6M2ZMN0VNRF9FTU5kSmo4WFFZWXNldk9taFl4dERGUnFaUTZzQ1dxV0NpemlMWEhvMzBvSDZIcXRSZVFoZHJ4WQ?oc=5",
+      "title": "OpenAI and Anthropic say they have identified \"weaknesses\" in cryptography, but no \"immediate threat\"",
+      "source": "Le Temps",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU3BXMGtkV1B2MGhNU0pLZFlPU1JtUkJITXJtd2g5b3hVNk5vOHdJV2xwUElMeFkzQ3c5NC1rNVFFbzk4UmZ5UGtUR2NCNThpRk5GNUdhbUlhN2l6dkFnUjk3d05paDRlTUlLOHNaMG5HZkdJbHJWclUzaXpLOXNmcDR6bmpIWDZLYmw0blRybGxzbjRicllGc0d1M01mZ2FtT1o2Zjd0VENFdGhSNHc5SUl5MmJYOTRaMUk1OVR3TFpEWXFOaUNIYzBSUDVFcmhQLXFEalNoanY2Zy1JMlNLdXd0cjRmNUE?oc=5",
       "score": 1,
-      "summary": "Financial advice is provided for first-time small business startups.",
+      "summary": "OpenAI and Anthropic identified cryptography weaknesses but see no immediate threat.",
       "topics": [
-        "markets-business"
+        "ai-models",
+        "security"
       ]
     }
   ]
