@@ -6,12 +6,37 @@
   <meta name="color-scheme" content="light dark">
   <title>Daily AI and Business Headlines</title>
   <meta name="description" content="AI and business stories picked and ranked automatically, with a view that adapts to your interests.">
+  <link rel="preload" as="font" type="font/woff2" href="barlow-condensed-latin-800-normal.woff2" crossorigin>
+  <link rel="preload" as="image" href="sky.webp">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hero.css">
 </head>
 <body>
-  <header class="top">
-    <p class="site">Daily AI and Business Headlines</p>
-    <h1 id="page-date">Loading today's stories</h1>
+<div class="scroller" id="hx-scroller">
+<section class="hero" id="hx-hero" aria-label="Daily AI and Business Headlines">
+  <div class="sky z1" data-depth="sky"><img src="sky.webp" alt="" fetchpriority="high"></div>
+
+  <div class="copy" id="hx-copy">
+    <div class="eyebrow" id="hx-eyebrow">Updated every morning</div>
+    <h1 id="hx-title" aria-label="Daily AI &amp; Business Headlines">Daily AI &amp; Business Headlines</h1>
+  </div>
+
+  <div class="layer far z3" data-depth="far"><img src="far.webp" alt=""></div>
+  <div class="haze"></div>
+  <div class="layer mid z5" data-depth="mid"><img src="mid.webp" alt=""></div>
+  <div class="layer road z6" data-depth="road"><img src="road.webp" alt="A city skyline seen from a park above a curving road" fetchpriority="high"></div>
+  <div class="layer wist z7" data-depth="wist"><img src="wisteria.webp" alt=""></div>
+  <div class="grade"></div>
+
+  <div class="endfade" id="hx-endfade"></div>
+  <a class="cta" id="hx-cta" href="#today">Read today’s headlines ↓</a>
+</section>
+</div>
+
+  <div class="page">
+  <header class="top" id="today">
+    <p class="site">Today's headlines</p>
+    <h2 class="date" id="page-date">Loading today's stories</h2>
     <p class="updated" id="updated"></p>
   </header>
 
@@ -46,7 +71,9 @@
     <p>Stories are collected from public news feeds, scored by an AI model, and refreshed every day.</p>
     <p>Your interests are saved only in this browser. <button type="button" class="link" id="reset">Reset my interests</button></p>
   </footer>
+  </div>
 
   <script src="script.js"></script>
+  <script src="hero.js"></script>
 </body>
 </html>

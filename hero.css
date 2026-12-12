@@ -1,0 +1,57 @@
+/* Layered city hero. Scoped to the hero only; the headlines section keeps style.css. */
+@font-face{font-family:'Barlow Condensed';font-weight:800;font-style:normal;font-display:swap;src:url(barlow-condensed-latin-800-normal.woff2) format('woff2')}
+/* ---------- HERO ---------- */
+.hero{
+  --hh:max(100svh,560px);
+  --w:max(100vw,calc(var(--hh) * 1.7778));   /* layers always cover the hero, 16:9 art */
+  --focus:.5;                                 /* which part of the art stays centred on narrow screens */
+  position:relative;height:var(--hh);overflow:hidden;background:#cdd6e4;isolation:isolate;
+}
+@media (max-aspect-ratio:1/1){.hero{--focus:.43}}
+
+.layer{position:absolute;bottom:calc(var(--sink,0px) * -1);left:calc((100vw - var(--w)) * var(--focus));
+  width:var(--w);height:calc(var(--w) * .5625);transform-origin:50% 100%;will-change:transform;pointer-events:none}
+.layer img{display:block;width:100%;height:100%;transform-origin:50% 100%;
+  animation:rise 1.5s cubic-bezier(.2,.7,.2,1) backwards}
+.sky{position:absolute;left:-5%;right:-5%;top:-50%;bottom:0;will-change:transform;pointer-events:none}
+.sky img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;
+  animation:skyin 2s ease-out backwards,drift 80s ease-in-out 2s infinite alternate}
+
+.z1{z-index:1}.z2{z-index:2}.z3{z-index:3}.z4{z-index:4}.z5{z-index:5}.z6{z-index:6}.z7{z-index:7}
+.far img{animation-delay:.15s;filter:saturate(.9) brightness(1.04)}
+.mid img{animation-delay:.3s}
+.road img{animation-delay:.45s}
+.wist img{animation:rise 1.7s cubic-bezier(.2,.7,.2,1) .6s backwards,sway 9s ease-in-out 2.3s infinite alternate;transform-origin:0 100%}
+
+/* warm haze to push distant layers back */
+.haze{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:3.5;pointer-events:none;
+  background:linear-gradient(to top,rgba(238,212,178,.0),rgba(238,212,178,.16) 55%,rgba(238,212,178,0));}
+.haze{z-index:4}
+.grade{position:absolute;inset:0;z-index:8;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 40%,transparent 60%,rgba(20,32,47,.28));}
+
+@keyframes rise{from{opacity:0;transform:translateY(28px) scale(1.03)}to{opacity:1;transform:none}}
+@keyframes skyin{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:translateX(-1.6%)}to{transform:translateX(1.6%)}}
+@keyframes sway{from{transform:rotate(-.35deg) translateX(-3px)}to{transform:rotate(.45deg) translateX(4px)}}
+
+/* title sits BETWEEN sky and skyline: towers rise in front of it */
+.scroller{position:relative;height:300vh}
+.hero{position:sticky;top:0}
+.copy{position:absolute;z-index:2;left:0;right:0;top:calc(var(--hh) * .075);text-align:center;padding:0 4vw;will-change:transform,opacity}
+.eyebrow{font:500 .75rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#2c2850}
+.copy h1{font-family:'Barlow Condensed','Oswald','Arial Narrow',Impact,sans-serif;font-weight:800;font-size:clamp(3rem,9.4vw,10.4rem);line-height:.88;text-transform:uppercase;letter-spacing:-.005em;margin:.7rem auto 0;color:#2c2850;mix-blend-mode:multiply}
+.w{display:inline-block;white-space:nowrap}
+.ch{display:inline-block;will-change:transform;animation:lt 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards}
+@keyframes lt{from{opacity:0;transform:translateY(.4em)}to{opacity:1;transform:none}}
+@media (max-aspect-ratio:1/1){.scroller{height:240vh}.copy h1{font-size:20vw;line-height:.88}.lb{display:none}}
+.endfade{position:absolute;inset:0;z-index:10;background:var(--bg);opacity:0;pointer-events:none}
+.cta{position:absolute;z-index:9;left:0;right:0;margin:0 auto;width:max-content;white-space:nowrap;bottom:max(28px,4svh);
+  background:#fff;color:#111;text-decoration:none;font:500 .9rem var(--sans);
+  padding:.85rem 1.4rem;border-radius:99px;
+  animation:rise 1s ease-out 1.4s backwards;transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.cta:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+
+@media (prefers-reduced-motion:reduce){.layer img,.sky img,.cta,.ch{animation:none!important}.scroller{height:auto}}
