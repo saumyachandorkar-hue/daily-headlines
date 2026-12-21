@@ -1,88 +1,89 @@
 {
-  "date": "2026-12-20",
-  "updated": "2026-12-20T09:01:36.268+05:30",
+  "date": "2026-12-21",
+  "updated": "2026-12-21T14:33:11.411+05:30",
   "stories": [
     {
       "rank": 1,
-      "title": "How AI is helping a new breed of IT firms take on the likes of TCS, Infosys, HCLTech",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSjVrbG1GdU5rYW54X1R2N2lXQVVhZzQ3SXVuOTlqWnduT2pfLTZ1bG9WU2dLVS0yQ05vanBNbG5IVEN0VFdJVXRFVGFGSVhqd19QTXJPZVI3RVNlV3d3VGYya0xrdFo5b1NxT2ExQ1RDWFdJUS1OUlhsTE91bkNKUjE3U2Rpbk1YbXd4VmgwX3EtalowRTZIZTVQa21NTWhuNGllV0R6YXF5aTE3TWtEZW5YSWhjcl9NYzIzQWxwUVF3Vnd5elBOUE5NYXR0d3BPZzlUSjFnbl9jd2ZDd1hscEp3LXR2RDFPbTJFXzRR0gHzAUFVX3lxTE9oekQxV3ZoRExNbVB5alJXdklzVFJOQnAxN0FUOGxRdV9uQzg2aHVtX2FTWV9hTWUwTUFBV1hRMXMyQ0hoTjFGNXZfNjYtb3dlTWlLRTdaTzBFWjRRa1ZYWEotR0hESndJTG9ScG42MDRKNXVZa2tIdEtuMnJ3SGw1dFotckVuN0NZNG51QWJ5T3BUSXNOZkFlWjFJVDlxYXl6RG5sWlprc0ZkMVJST2VIbGFDLW1CdjhmaXNMcDRFbFlCcXc2QWJEaVBIaUlyV2YwTV9ndFlkcjFhMnpVZzFMTW1BOWE3eWduLXRlSHNXNkZwZw?oc=5",
+      "title": "Karman Industries Raises $320M at a $1.6B Valuation to Cool AI Data Centers",
+      "source": "AI Insider",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVW42aDM5by03V2hFMjlObDctOXA2TDM5UHJVSXZjRVpEczhZaXhpdjVDYnZjbzd5clQwcEhvRTRvMFNacUpvM09veHNWNnJHcW9oVU5YZG5CTmZObExhWS1mbk9qRmgtdmxFdlo3THF6VHhSMFVHdkVsdGtlWkdtREpiRDJkLWgzNzBBWTI4cjVxdlkzMktEMERuQ2lSY2tCcVdwZVVJd192Wlh0RktKMA?oc=5",
       "score": 10,
-      "summary": "AI is helping a new breed of IT firms take on companies like TCS, Infosys, and HCLTech.",
+      "summary": "Karman Industries raised $320 million at a $1.6 billion valuation to cool AI data centers.",
       "topics": [
-        "ai-models",
-        "india",
-        "markets-business"
+        "startups-funding",
+        "chips-hardware"
       ]
     },
     {
       "rank": 2,
-      "title": "Savitar raises $45 million from RMB Capitalworks, plans to grow India team to 1,000",
-      "source": "Indian Startup News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVkhqb2xIYV9mRmZLS3RKRHNISEtIVmNKalJ6aTdFMkRKV3RQd053d2RhTUo1NjRicERnR01qeXlPLUV2S3ZHa0VnbjFRSlkwUmJnM0dnaWJvQ3FZZGEzckRKbndPLWs5RFNJYkJhZ19OU25leXNJcUVGNUNBUGlhZ3B5VDVTMXkyS2thYkh4dWc5Ry01UWZxRnJpSUpZYnBsU1VQZjRkTVRKc2xOVl93ME9PZ2J5NDVGMGFGQ0oyNFRfSUVyMlHSAcYBQVVfeXFMUFZIam9sSGFfZkZmS0t0SkRzSEhLSFZjSmpSemk3RTJESld0UHdOd3dkYU1KNTY0YnBEZ0dNanl5Ty1Fdkt2R2tFZ24xUUpZMFJiZzNHZ2lib0NxWWRhM3JESm53Ty1rOURTSWJCYWdfTlNuZXlzSXFFRjVDQVBpYWdweVQ1UzF5MktrYWJIeHVnOUctNVFmcUZyaUlKWWJwbFNVUGY0ZE1USnNsTlZfdzBPT2dieTQ1RjBhRkNKMjRUX0lFcjJR?oc=5",
+      "title": "Battery Smart files for ₹1,650 crore IPO",
+      "source": "ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcnNIWmlyNTJGM09zMzdWRkp5M2RqU1hPcWZpNFk2QXRCRUtUTV96MnB0Y3ZGWEFlMDZfZ1JNd1hqUjNYZjRKN3FicDlnbnEybkI4TEwwNDFYekZiZGVvaUpndU9aaEF5emJSWjE5X0luM01JR25hMUZ6OVAzczM5LUtOeXhfNEMwbVNQSDNkUnFuN0tMUjhpQVB1ZThrbTdnTlFCNGxB0gGrAUFVX3lxTE1UQkN0ZlF4eVF3RjB2cmdtdktaa3BHZ2hFNm9HOExJZFB5UHY0OUItRUFqcmg1dTdzbE5VaVF4YU10bGJMaUxubVgwZ0xFT2JoMk9MSENvYWpOdEdhUU9FMWI0MDF2Z2dKaGlzQnJiZlVBSHJXSVA4ZktmbTNaajV2aVk4Tjg2TFdENkFZRFl4MEJxWTh3UThYM0E0SnFiVHZIdmhFSzYtTVVIbw?oc=5",
       "score": 9,
-      "summary": "Savitar raises $45 million from RMB Capitalworks and plans to grow its India team to 1,000.",
+      "summary": "Battery Smart filed for a ₹1,650 crore initial public offering.",
       "topics": [
-        "startups-funding",
-        "india"
+        "markets-business",
+        "india",
+        "stocks-investing"
       ]
     },
     {
       "rank": 3,
-      "title": "Nayara Energy Bets ₹27.5 Crore On IIM Mumbai, Startups & Green AI Take Centre Stage",
-      "source": "Free Press Journal",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS3J2SkI3ODJSYXdBd2wyejF1N3liRjVQbzdTSmVhcS1kaC1TbEpQT19QbHF3WWNlSDZaYVdQVS00MHpxcm8yMlJlM3NEcjI2QW5TSkJkeEw3NFExNktHVTROd0FrVWdocTNGTHRCSC1EWEZYb2F5WndRRDV6UGpuT2oyZmxsX2ZCVVFLRDRnVUluUExYT0FfbU45RUtIV3Y5Q1BjdGpidTB1TExiaW1YYWxuVWxWOS1neURN?oc=5",
+      "title": "Nvidia, Sheba Medical Center to set up AI health research lab in Israel",
+      "source": "The Pioneer",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQWluLUZTTndDNnRzdnAxaGYzMWhRckVDWjY5T3ZLbzNacWJFdnRKMU40dmU2Qlh2Y0M2OUVtRWFfQ0xmc1Y2ME9YTDNieEFxR09DalBZR0NxTlNwUF9UUGpKdUdhWVNiUFctT0xudlNDQTgteTJOYUJQcm92UWpwVWQ0Slp3NmtlakdjQWdQNFJleGl0MVlnNjBjSXB5QTJlM3Y4NHdpU09IUdIBtwFBVV95cUxOQkVQNDlMeVNlYWlKMkktM2tsLW0xbTZOTGJGQmhORnhGNS1jNW5kNEk3bWJpUXN1YzR0VEFoMlhyN09yMy1TcVhSYjE0VHc1R1pJZm5SUERIWFF5ZVotUk5hSFdxUWQ2MU5GUlFzWUM3VXJpeVJYbTJ5S2xXN21xc2VjS0NmSlVEbkdWNFNZSXkyNU4wQUtZREFCY1RxLWtjLXAwbjhPRzZkTU1fMWlJcmdVbVl0Wmc?oc=5",
       "score": 8,
-      "summary": "Nayara Energy invests ₹27.5 crore in IIM Mumbai with a focus on startups and green AI.",
+      "summary": "Nvidia and Sheba Medical Center are setting up an AI health research lab in Israel.",
       "topics": [
-        "ai-models",
-        "startups-funding",
-        "india"
+        "big-tech",
+        "research"
       ]
     },
     {
       "rank": 4,
-      "title": "SatSure’s ?60 Crore Funding Signals a New Phase for India’s Space Economy",
-      "source": "TheTechPanda",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaV8yQ3BFQnZyaG5yX2VYTXVXRUk4Z0N5a08zR0VoT3hneGtuM0tOOEpDRGhxVHBUbzEwazRrRHB4c3puZVVJb1BKX0wyOWNMN1p5dUpMVjlZdWh5QkZFWWxSQklQdGg2WTljbWtDTmRpdm1lM3dGbGxXRG9RNXhTMlNsR2ROU05RQzlNa0pIeDhYelJ4TFp4VkQ3bmxyUGlSaklGTjVBS3hrbTRZNmlzMg?oc=5",
+      "title": "IndiGo's VC arm invests in NuPlay AI to deploy AI across airline operations",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNHp0b0lIN2V1TV9nTE5lTkE1bUFnZ0pjbTR5WDdYNVRNSE9GMTVIX09vVTFRNUIxbWphZEh3cEJuU21GWDd6V0R6NkhpZ2lDcmc1TEhuOWxkQmVPck42NDM0VzZUX1NmZEs2WlRxdDh5SzdrVWV6ZVNpNjIwRVdJM2M5WVkwZmc2bk5UMnV2ZlFzVm45TmIxX1dmeHhXa3BOdjRYLUF3RW9JS24yeE55eWM4aURZVkd2NU84TGNEYlBRc1BWbFpIZ0ROem5wM0pZNi1LMmxGOXJiWnEwYTBrWXRoNGl2LWs2a29kNUI4N0lORG1v0gH6AUFVX3lxTFBFVXlPSjJNbFEwM0p4Qmh2LWwyc19QUzRlVGhiZV9sV1VOd2l5d2FvR3lVM0U4MDBjRG9RRVRRNWJ6WmhaT3VfcTFrMS14M2ZVdDg1cmVYUHhVU3kyUHNoWlpldUR3UzZRWmpHUjVmNTNEcXFGR1o0VTB1dG5RNkZwNUpxRU43NEx0bmUyTXRybHdSenh1Z2FnV0ZWbG0wOFl1Mi1rRzZWdnhwS3paRXFqYUMyRGZKcDhYbFp0SlBhNllKSU85M0p1QXFNUVRZQzgxSjBkcXJNSndSUlRidVpKN0I3TG5RSDRST0FpekNHNGJpTVZfMm5TTlE?oc=5",
       "score": 8,
-      "summary": "SatSure's ₹60 crore funding signals a new phase for the space economy in India.",
+      "summary": "IndiGo's VC arm invested in NuPlay AI to deploy AI across airline operations.",
       "topics": [
         "startups-funding",
-        "india"
+        "india",
+        "ai-models"
       ]
     },
     {
       "rank": 5,
-      "title": "Beyond GST and ITR filing: How India's growing compliance economy is creating new business opportunities",
-      "source": "Business Today",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPODJfbGUtSkstX3Atc3E1U1R3WEFqVkFlbUtTOE96czE4NnFxVkNxTDFxVXNNamstQXB2bV9IaFdNTkVMYzVmR1BRN2owWjNYcDRsWm5HQ0FQYzdKOVNlY3V6c1VjTEFKcDh3c2t4SFI1ZUsxWGtDM205UkF6SjNSZ01aZlVLQlh4aHBVTl9SdWFDU2JIV0YyWTJwbU1IWXJnVlhUSDZmRXpwNXViTHJIUHNWUTNoZ3VFdEJFd3lsU290WWQxX01HVlZaMlJocG11eFF6VF81RmdXQnd0bWtwRms3Y2QzS25URE5aNGphVjBzZXd0OUsyOXp2OFpVM083d1HSAYcCQVVfeXFMUEF0YWNyVXhSMVA4cGp4SFZMRWk3NHlxSm85OXlQelpZMHpFLXhjWm1rOXlJeF92eDlNSjJadDEyU3p5Rk54b1V2akY0SUI2bmE4bzh3YTg2YmtEZTQ4eHBVVXlmeXJzb05TQjcwSUZfd3JMWTBhMHBHZnkxWVBBNnMxWmlEb0pPSzNtTzhIWEE0TXM0dGRscHUzYUVsMnJzNnhGNTFLMHFqU0ZxanFLVkVLS0o1OHBDRnd0RzhDdEJqeVRTdFJmcEQ2eGRhbVU3cHFlY0N5eGV0OFJfaTZfSzlHZnVQZUNwSHRKajBkQXFPNkJWY1lMd2pqWGtFYjhOQS1IQjlaekE?oc=5",
-      "score": 7,
-      "summary": "India's growing compliance economy is creating new business opportunities beyond GST and ITR filing.",
+      "title": "Truecaller forays into agentic voice AI with TaskGenie acquisition",
+      "source": "MediaNama",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxZmxWYTQ0OXpTNFl6aGRqa1B4Z1UwdGVEaEx2SkFBSUE1Y1FlVTRnSjRENHNoY21XUlh6b3lJelBlYVJkcUpGT0xTMEM2MUYxU1c0VF9lLWQzZm9kRi00OWZkcGNNaGowbzgxa2phUjhTeVIxZXBWX2Q0bw?oc=5",
+      "score": 8,
+      "summary": "Truecaller acquired TaskGenie to enter the agentic voice AI space.",
       "topics": [
-        "india",
-        "markets-business"
+        "markets-business",
+        "ai-models"
       ]
     },
     {
       "rank": 6,
-      "title": "Weekly Funding Roundup: The startup deals you may have missed in week of December 20",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNUlKaHFrUHNyaWItZmR2QTZnaklWWlFHaXljZUFiZklFdHdQSmdDMHNiRjFlaDNFV1RnaG5Hc3FNYXdock5GcFR6aXdWRlVmc3pSMngzRTB1bWIzc0MzQ3h1V1RmTEJuRDE4SkRRVFFKUzc5UDVkM0VkS1FTbGx1cENBNUFyWVpyMGU1aWJ0NmxCZ2hBYmMzb01KOEVoVlJBTU5MeERFWUc5TXpIQW9mVGw4Vzl5NFNGcUZZRmdyNm1zVXFwa3pmbEJzUzBJUjc2cnlTelBQNFhTRWo2c1RsODhn0gHnAUFVX3lxTFBoNU0xeUpXMk5xbXUtcHlEZUpBNHQ5cXdXTE9WVW1qdXJyczFha0d6djdUNk10WlR6bkNoSlR3YWY0LU0wbkFwanVyWEtkQVkzcnZuc0ZPNE9DMnAtYkx6bFdOemNfZ1pqOTQ4WmIxNUU5emw1OEtEWlM2MXpnZ3JOVG1Za0g4ZTRMNUM5cHRGSTk1NjRIUjYwOThUTjV1MF96QkF4a2htUTlSSDhYOG9BTjRkVjNzR0l2QzV4MXRRWWt6VGNEaHRJYjltQkhlejg1Q0p1TTc4VnRmcFA0YklFRnpwMnJuOA?oc=5",
-      "score": 7,
-      "summary": "A weekly roundup covers startup funding deals for the week of December 20.",
+      "title": "Cheaper Startup Loans? Government Eases Lending Rules With Lower Guarantee Fees",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQkZrRG9ndXdFbS1TeGFDTDVULUdMcmU1Y0ZCTHZYdE45YWdxY3BnUXEyc2FUcTdHUlJzYUUxcVV2eGJJV0tKY2hFYlJ5VUhIVjVmN3hleUxKVXl6eVNmVU5WX2p2QTJMWFUtblk2U2c5cXNTcHFNaF82dXBmbEZfM1J0T0prSEpRRUJaQXZmUm5FZnNDMlptZlBRcXJobF9nRkJoeENYRUZpQTNySHJkcHVvNWE2aFhjcjI5YW10WE3SAcgBQVVfeXFMT2ZHQnhVbFc4dnFNa3UzNGZVZzljeXZhUEFzYmpNbTltdWlKblZ3cDVCVElIUzhMN0JMMmp5bFhybnZwcmRHOGE3Sjl5TzB5elRMbmZSMmZGWEFyOTI5VzJ6cTZURHdWcjdZSkpFMDJZRF9YdVloQXRDNDY1Z01IWDh6OFlpZjNhbm52TFZ6dUJDRlhVNlE3bG0ydWVITVlFVWFxREo0QlhrLXc0ckRuaTVUVFlpODU1ZXNMY016LXRuaG1zWTdSeW8?oc=5",
+      "score": 8,
+      "summary": "The government eased lending rules for startups with lower guarantee fees.",
       "topics": [
-        "startups-funding",
-        "india"
+        "india",
+        "policy-regulation",
+        "startups-funding"
       ]
     },
     {
       "rank": 7,
-      "title": "Funding and acquisitions in Indian startups this week [Dec 14- Dec 19]",
-      "source": "Entrackr",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMk5uQS12SzM2U0lXTjJRUVlWOW5oUHZTdGJudk9jb2x2ZmxaRlNVNTR3UTdMWDd6WkVSeC1CcUdwd3Q1WjBUYUtSazFlUmJ4NzFDQXVRSTVLODNIVjNLdzhWSjNYVzlUVnF5Y3hRS3YwRTNvWUxpSUdFeW1pZ1pwQU5HUnl1MnpMNkE0b2lnamJ1NjhJaFBRUnVIb0p2QjM0OEVaaDgxS3hGckx4WVMwcG5kVlFkN09OTmQxSVpKTF9SaUMxbFRuQmIwdVI2STBvcVVqQVhGNGZlNDF1dXdraW5B0gHiAUFVX3lxTE8yTm5BLXZLMzZTSVdOMlFRWVY5bmhQdlN0Ym52T2NvbHZmbFpGU1U1NHdRN0xYN3paRVJ4LUJxR3B3dDVaMFRhS1JrMWVSYng3MUNBdVFJNUs4M0hWM0t3OFZKM1hXOVRWcXljeFFLdjBFM29ZTGlJR0V5bWlnWnBBTkdSeXUyekw2QTRvaWdqYnU2OEloUFFSdUhvSnZCMzQ4RVpoODFLeEZyTHhZUzBwbmRWUWQ3T05OZDFJWkpMX1JpQzFsVG5CYjB1UjZJMG9xVWpBWEY0ZmU0MXV1d2tpbkE?oc=5",
+      "title": "Kharesiya Brands Raises Rs 20 Crore in Maiden Funding Round",
+      "source": "https://ascendants.in/",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDBNSVlFeVIydTNWZTlFUVI0OWF6d2NHMEZxdDVWOTNzU0V4Y2tlWGIzejFXWWwyOGR0ODJLTC1UdWRWbENqMUx5bEJqVlFndnFXX05UZktQQ0FxeEUxS1NFZzh3b2s1Zml5WGlPd1VwTU44RU1CWjFkQlQ1U2R4YnF5V2RTSVhaTktqbFdUYnNjRVl0cjVz?oc=5",
       "score": 7,
-      "summary": "Indian startups saw various funding rounds and acquisitions between December 14 and December 19.",
+      "summary": "Kharesiya Brands raised Rs 20 crore in its maiden funding round.",
       "topics": [
         "startups-funding",
         "india"
@@ -90,373 +91,379 @@
     },
     {
       "rank": 8,
-      "title": "Building a Business-Ready India",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PejU3OGpMVHdyU0h2cFVEb2psNVVNU0ZweHVIN2publJheFAwUjcwT3dQOGJOZ2hpaGxtWWhBbmN6bzFTUXRQR09RY3JkVzlkbUE0SHAtdU5HaW9HcTZWTTRNWHFZeVRsSl9KOUN0ZmZpS1B4WkpUQg?oc=5",
-      "score": 6,
-      "summary": "Press Information Bureau discusses building a business-ready India.",
+      "title": "DIB Taps Microsoft and HCLTech for Agentic AI Push",
+      "source": "Analytics India Magazine",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXprU1czcmdvZG5RNWZwSHV1MU1NMXZTeFBFeHpBV0w4RnpaTmsyWDFBUU5PTzRxclg4cnhhZFROaTJqbVBUekk3b2NFNDI3QzktRS0wLVdfejJWdGFxY09JakY1VEFKOWVhLU9pUnlOb3FDRzZfREM1bng2SW5PN2RoMTdKb0VpbkRra1NuWHZuQQ?oc=5",
+      "score": 7,
+      "summary": "DIB is tapping Microsoft and HCLTech for an agentic AI push.",
       "topics": [
-        "india",
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "AI-Named Startups’ Dec Form Ds Report $481M Sold, 4x 2025",
-      "source": "FourWeekMBA",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcU1CY2pZMUFLV0dfQktyLWp6SGdNVFFLbGpWNmRNSFRVMll2aUZ0VWhRYk1KT2I2bVl5YWEtdng4R1BMako4MXN0cEpKZ2NGdlJoamJxMWhjcDBSSGdZTjdFcGhQTFBxcDc5TXh6Y3ZBdzE4OWtnVHBpVEtRcGdoc1VrSXZlZw?oc=5",
-      "score": 6,
-      "summary": "AI-named startups reported $481 million in sales for December, a fourfold increase from 2025.",
-      "topics": [
-        "ai-models",
-        "startups-funding"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Emerging Business Hubs in India: Cities Driving Growth",
-      "source": "Maps of India",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUzNocG1GSUdMOXR5MTg3R09TcXd2RnJuUDFoV1pLMW5aak93R3FZVHdEenJrMzlnLUpuUE9Fdmg4Ykh2Y21FMFl0X281NkY3SkpEeTRpanF0a2Vmb0pwZmRzZGp0OW9UY3BoNVFkbzVnTE5kckVEamVsQURwZmllOXJZcFFFX1diYlZIaFRMZzQ2SmR0UlNnX0I0NDVvQQ?oc=5",
-      "score": 6,
-      "summary": "Emerging business hubs in India are driving growth across various cities.",
-      "topics": [
-        "india",
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 11,
-      "title": "The Future of 5G and 6G in India: How Next-Generation",
-      "source": "Business News This Week",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeWpiMkttZWJkZC1uTUh5VkFNZjJVQk5EaU9oQmZiWlRXVVJuQnpON2IyU21ieG5Ld1JuRUk2RWhNRnVLTUdOcDVlcnVBT2J0ZFZNYU9hOVRnTnZGQzJqbHFHdEszbm9VN3d4SlRlNUtWMG9qbU5sRWllM3p6enNMMzk1SzhSN2NYNmRJSzVHWklMck9LY0Nxd1lOazhld1o3RXJoNjMtYm1xZFYtNUt1cElXakEtR0xGM1hYZ0pyZXhXMTZwelJWTVJoMnBFR0tTcGpzU1NHd2tDOFc3Nl9wMjhzTQ?oc=5",
-      "score": 6,
-      "summary": "The future of 5G and 6G next-generation technology in India is explored.",
-      "topics": [
-        "india",
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 12,
-      "title": "Top Startup Funding Rounds of 2026 - Largest Deals Revealed",
-      "source": "RS Web Solutions",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiVTdCTHY4TzZmT3IzWTNHYWhpeWI3QmNDY0FPMWE0aDFQLXZrOG1CTzNsaUpiYjFnVklvTlFMaUtsY2Q4Ui1uU0txRW0wRGZ6RkY4ck02NEE2MmhBa0RwelhkbWltVU5TLWV4aTdPOU9pUDcyd05CdEZQWk1OREE?oc=5",
-      "score": 5,
-      "summary": "The largest startup funding deals of 2026 are revealed.",
-      "topics": [
-        "startups-funding"
-      ]
-    },
-    {
-      "rank": 13,
-      "title": "National Startup Forum 2026: Removing legal bottlenecks, unlocking capital flows for founders.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQTRERl9NTWRBQkZaTXVTcC10NHNOc1VneTVxaDVPSFhTN3FGZGZmc0VJX2JkYS1OUDRpSkFWOGttdE1PV3N5TVhnSHU2bTA2cjVIdzhwbVVWZVRfQy1zVzYwU21FT1hSVXFQN0xZbkZnb0lRRkZiYmwzZmtPd3ZRbXNMOWhLbHIzSklvR0lwaTM3Y1pVTEVXcWx3NS1BcVVNbGpFdHBuX2QzYjlnUVU5U3EyR3FvRHMyN2Vj?oc=5",
-      "score": 4,
-      "summary": "National Startup Forum 2026 focuses on removing legal bottlenecks and unlocking capital flows for founders.",
-      "topics": [
-        "startups-funding",
-        "policy-regulation"
-      ]
-    },
-    {
-      "rank": 14,
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "score": 4,
-      "summary": "AI improved during a year when backlash against the technology worsened.",
-      "topics": [
+        "big-tech",
         "ai-models"
       ]
     },
     {
-      "rank": 15,
-      "title": "What U.S. Immigration Policy Is Costing American Startups",
-      "source": "International Business Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlWjhRMWZuM3loQzJzN2s4czk2bkU5T3ExU094VEM0cEoxMG1kN3IyVzNCODNfX0NGbDFXWUZoNURhbEU0Y0xoQXFZcEZLbThOVTlTSWp3R1pqalRUSGlnSUdZVWc0UlBNWWJGOFNrNks?oc=5",
-      "score": 4,
-      "summary": "The cost of U.S. immigration policy to American startups is examined.",
+      "rank": 9,
+      "title": "DALPHA raises 47 billion won to develop AI that predicts consumer behavior",
+      "source": "Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnk2S0E0ZTVwRTRaai1NME4tcjZpQnpxcU5RTUZGeEJucHBaNU9reUhGNWFlX0pRQVFqd3djUVVYZ2JJNUpsMEVTQk1mNDlfdGNZOEZBSjgwTXdiWTBnbHdJRjQtTmhfcUpRM2d4ekxoVk41T0w2MnR5bmxsLW8td0U3cFh1RTBzQmtyeHJHYzU4MDM3eHZZamFqYXJ4TVdXbHliMUZMNUZFS1RZ?oc=5",
+      "score": 7,
+      "summary": "DALPHA raised 47 billion won to develop AI that predicts consumer behavior.",
       "topics": [
-        "policy-regulation",
-        "startups-funding"
+        "startups-funding",
+        "ai-models"
       ]
     },
     {
-      "rank": 16,
-      "title": "Startup wrap: Sully opens Dubai office; Mnzil raises $61.4m",
-      "source": "Arab News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVUtZlBIZU9VczFjTEdoU2E2VW0zSjU3STZpWVJSVDh5N1lRdUtva0RoV3RxUUlZT3pHdGowdlI5SVdRSzlsSE02RktfNUxvZEhzSzJkVHV5RV9HSlB3UnNxSW1PNHhsMFlHbHg3NTFyMEZ1ZXNwLWkzZEU3UnQ3M3ZKaEFuSEdxbmVMbzBMalRBc3A4d3F0QWx3RGgwQQ?oc=5",
-      "score": 4,
-      "summary": "Sully opens a Dubai office and Mnzil raises $61.4 million.",
+      "rank": 10,
+      "title": "Microsoft CEO Satya Nadella warns AI is making cyberattacks easier",
+      "source": "Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa01ja09wMzlRUWFjcGY3ZUI2S2JORFA3Q205VDEzU3FWdGlWVWx4S1JWemdJVFZjQWg4R285OWJUcTVraWZmUDE3RTZaUGF6X0FQdHN4dG9KYkdIczNiOUd2YnFCekdlcE96QnlMRUlUcE1pcklvcmVoNFdBV0luTDN6dHdtUEdDbURBdUpHRmRlOFItbFhRUFVHTDF5YlBHaGFJdGlqNHpNOE9kTmVTVmJQa0UxRGJxaGdzNnUxeWJKU096RWF6Mnk0Nzc5TEEzZDhxWg?oc=5",
+      "score": 7,
+      "summary": "Microsoft CEO Satya Nadella warned that AI is making cyberattacks easier.",
       "topics": [
-        "startups-funding"
+        "big-tech",
+        "security"
       ]
     },
     {
-      "rank": 17,
-      "title": "Making AI Work for Business: KISED Showcases Korean AI Innovators Transforming Business Operations at CES 2027",
-      "source": "ACROFAN USA",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RdWdPU3J1Um02TGl1VnExRkZEbmFOaVVJY21FR3hGS0tWWjBzZGVNZFlVblZ5eWVJLUdRelA5Qkl5NlN4QzVnRTQ4SHhIbDdRNjgtUW9UdWlZSjN2?oc=5",
-      "score": 4,
-      "summary": "KISED showcases Korean AI innovators transforming business operations at CES 2027.",
+      "rank": 11,
+      "title": "A wedding, a 'daughter' and coded messages: Why OpenAI shut down its AI agents",
+      "source": "Ynetnews",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xdTZUdUJTdjRTSVBSTkxfb3VoY0hOOEhsZFRhcW5EaGlIbjh2X2t2ZDFycmctQXRpYmVKNW1naWRqUS1ON2tzcnVuU3BFN01uQWp2SjlKUUpFRGVSRTNibzdPSlBWQVFOeUttbw?oc=5",
+      "score": 7,
+      "summary": "OpenAI shut down its AI agents following incidents involving a wedding, a 'daughter', and coded messages.",
+      "topics": [
+        "big-tech",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 12,
+      "title": "Masters’ Union Students Build Startups With ₹5.2 Crore ARR, Ventures Raise ₹33 Crore in Funding",
+      "source": "ET Education",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQmpiWUtoZ0xUUHZBSXhXN3gxZGF0Q2diZWZVM1FVRXJRMkZxc0Q1VmRvaEk5RTNFdDE2U0tMNHVlRUk5NUNmQXFqM0VKd2NsT1RmQjNzcFBacjJTRm13RUxrbDdmWTBOZEtvZ2JtYnY4SkMtaDYyTUNDQ09rTTZNeGxPZXBFNW5UU3ZsWkRPSnFZajBEdFV2cEc0a3FTMlpJR2FhUTFJM0FQTndSVEVwblk4WFJiSFJWQ01ua0hWWERscU1QTXBKYXUzbGFFdTNkMjlLREFEZ0F6TXhXUVVZM1A4ZF9Nem1XVmZUT1VaSnBkbEVu0gH6AUFVX3lxTE9vTjlpWDRrTmdZempMSV8tWFNqZmE2Rm4zZVIyR2lFVzJiX0RWZUZOUjJOU1Q5Mk9xN090ZU4zTEtDUFp6RTRrY1ZKbG13VzE3bktNSWNXSmhwRlIwajV5a1o4SDBKVE1Zb3lRWmpRSEloLU0wa0d3eVlGOEptczItanVJRlh6d3VGOC1aQkVBN2pjVWhYOUFYOHItQXVtZTRwYzlPMUkzY1hERU9mS1E1UnV2VV9RN0N5VjRhMTF5X2dSOUF4enY4dTN5OU1sR1k5ZlZnSE1XOER6bC1zblFVSDlhVmxNM2laOWFJTTlfZzl6LTJlLVJ3OEE?oc=5",
+      "score": 7,
+      "summary": "Masters’ Union students built startups with ₹5.2 crore ARR and ventures raised ₹33 crore in funding.",
+      "topics": [
+        "startups-funding",
+        "india"
+      ]
+    },
+    {
+      "rank": 13,
+      "title": "Can OpenAI claim $1 million prize? Artificial intelligence company claims to have solved decades-old mathematics problem",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPemtEOUhSSUYxSGxMdmVOUDNBRGxxM2RORkFuZThLSlcyb1hOUmU4OThXWU94RzFRMG5aLXE4WHNwTldyNjhncUVTaXFlY3V4M0pYeHVSV1BnbVl4YWNScUVPbmVfQU16dVdyRl9ZT3NwMkQyT2xOMU43QmtJdGZOR3lSWFpXOHRLYktQRTJFamZKRVp3NzE2b1ZsU3hfX1dEOGw2WXNFTFZBYXgzYWkzMFByR2l3aUVFRXlKLUplRjM4TmxqU1J5WnQxQ2lLWV9hZmRMTXQ2eE9BS0ZnOEctV1BwRjY1ZXVsMTdYMUlfTXdTRzhCWXEweHd30gH_AUFVX3lxTFBIdE41QjROSEZqSWd3VXVTbV9oeDhNa05leEI4d1BYTGIyUE1OZXd2by1YZTRsVUtpelNhRDN3TXpRNkdKcnZwLVB2TGRwMjFjazBDdnFHeXdKZ3ItaTZ2RlVFYmxrUEFWeUhveTZjbDh5d2R0NmlMS2xaUmRRYlFjTUctWllVZTlUVWNoMGdXNThPWEdINWVTS0hMQ2xDY2VIend6WmdsbnZjMkhONngwVGh6T0FRcEc1am9mRTY0RWZuYkE4ZUxyaXl6UENLRm9pd1g0SWVTcWUzY25DNDRReTduZE54LWJHZUhIOFZHMVBRZFdneWE3VE5WeVNQSQ?oc=5",
+      "score": 7,
+      "summary": "OpenAI claims to have solved a decades-old mathematics problem.",
       "topics": [
         "ai-models",
+        "research"
+      ]
+    },
+    {
+      "rank": 14,
+      "title": "Nootie Raises Rs 11.3 Crore Led by Kairon Capital to Expand Pet Care Business",
+      "source": "ascendants.in",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQUVEYjJTQU5Cem53YUZtUmV1UmJvcU5ZZnMzY0gwOWxWQnpsTUpUUENCQlFCZzZpWXp5MkVGRVd4N0h0aU5sR0FIMzZzRVRPeFk5cTMtUkRBLUJnT3ZwaWh0Rk12dlM5djNNUTJxNXgtMDg2ZWE2cXNrZFo0UVdua1J3U0p6WUNRRDVETnRkQ3V1S2dwZXBCMEgtRjU3bDB1bWFXS3RER3F4Y2MxZWh6OVdNVzVfbmRiclh3ME5R?oc=5",
+      "score": 6,
+      "summary": "Nootie raised Rs 11.3 crore led by Kairon Capital to expand its pet care business.",
+      "topics": [
+        "startups-funding",
+        "india"
+      ]
+    },
+    {
+      "rank": 15,
+      "title": "Asia's investment boom to expand beyond AI, industrial modernisation to drive growth: Morgan Stanley",
+      "source": "cfo.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVzVNV2V5YU5jRVlRdFdRci1fNWgzaUZjbVdPUW5fYXcxRmFnQ2xLLWREcjlWN0Z2eG5vUFdEV3dBOFFVMTIzUmNiUmQ3N3N2T2pxbGRqZVlQWS1nUWNrWVVnSDE1R083YjRtSndfWE1JVmtlLWh3TjFHNXlSX1ItWGJ0dHYyWnlrcnM3Mk5ZSHVKbF9IQ05wSFcyWjduV0loX1ZnV2VWT0J4SjNkdWtyaDRaMW5LTkdGQTVvZ2lqS2RJUFRsNFI2d1czZ0s1MGIwVzBmSkJ3VGQ0SzNlR250SmM4em9qNGRTaGthNjEtd9IB7gFBVV95cUxNdVdBSU9OYlo2SWJJUEVTWmhkNDBPM2hBdDFuTVc3ck9lZWdXRTJXU2MzbWFHeUlVUmU5bjlOa19SckQzUGszQXVsNDFUNnlTMS1oS0o4aEE4WWhhQ2gxTzUtcVFjUkdNTl9udUh5SGFDSDRZVElCcW5vS1JjMzY2SURDai1mVjBJTzR0YjRXbkhmUktjSDg4MV9Qc1FrM0Q4clZaaUFWN1pZMGhoanpwczcyNzVYbVJ2YnR3ck4wSmJjUDczQjhSeTgtc2ZsR1NHTWVGQm52OE42SFRaeDhqMXl0eWpBaHV4cTJpRlNn?oc=5",
+      "score": 6,
+      "summary": "Morgan Stanley states Asia's investment boom will expand beyond AI and industrial modernisation will drive growth.",
+      "topics": [
         "markets-business"
       ]
     },
     {
-      "rank": 18,
-      "title": "Ministry of SMEs and Startups Employees to Try AI Glasses After Autonomous Driving",
-      "source": "아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wdW4tV2lfcGhhRGh1RTllTnFwRkpBOEpTRU15bDE1RGwwd0Q0X19jaTFYc3UtYVV5VXlXNUFLTDlSN1BUZGhYLWMyNERqcXRyZ0hWbm1VYjZJcnBfZzJPbE1DLVNDQ2RuR2pDWXV2Q3lrSjNB?oc=5",
-      "score": 3,
-      "summary": "Ministry of SMEs and Startups employees will try AI glasses after autonomous driving.",
+      "rank": 16,
+      "title": "Sunflower Brings Its AI Email App to the Public, Backed by $4.2M From Slow Ventures and High-Profile Angels",
+      "source": "AI Insider",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObnlRUEhzZlhiazh3eWpTZlZoLVRoUC04Qjg0QjR1cVNwQXdKMVNpMWNzakFtQXE1Q2FlNG9tS0ktYzBEVWVvc1A2WVg0ZXV2WUFEV3ItVWV5N1U3bXZ2cE9PUHk3Z3llNW9EWUROWmtramFkWXN5VFNaOVk2Rm4yc19mbW9OeHlxWGFJcHJjaW83WmFwcDFOQm42OUp4bGI0Y2ozQUE1WkxsMkJRWnNTWHJrMmVWRlNIb21qdUFKc1pjWnJqdXl2ZTJOdlRiVG1uU2tldDd6S0tkUW8?oc=5",
+      "score": 6,
+      "summary": "Sunflower launched its AI email app with $4.2 million in backing from Slow Ventures and angel investors.",
       "topics": [
         "startups-funding",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 17,
+      "title": "US Senator Sanders seeks ban on AI superintelligence",
+      "source": "ETLegalWorld",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEFGcjRFZWpVRmpkN0JrS0w4YXBYMXNyTWREOHI5dTZZWnB3SkhlQ211OW1HckNSUXpzaHhGal9DbkV6WlRiTEhaT2NUSnRUSWV6SHdtWlRXazk1ZGRPSzh6V1FyMmVHRk1CXzEzaTBVUjM4d0ExN1JNZnRtaXdVYkRqUUFMN3FuTm1BckhNOWZSR2hTQnlKN1l4QkRuVHFtemxUa3p2WWk4TXhCTWk0T3huLThyeHpvX29vTHl2dWJzUdIBxwFBVV95cUxPOWZMQ1ZBTm8xbDJ2Y1BxMW54SmZJbGxWTEJLVVJOWmN3dzYtQXFDM3hVTDhpVGNCLWRiMXNRTDd0ZnVCeHplaU15VzZhbzhmM0duMkVzMTVxTjdwLW1HSk5iLXg3Z2hoWTh2R1hodFdkQUZnWkY1U2o1TGRHNVMzNlhRMV9ubHdGeWZYWGhkcFVOd3gwaXlsZEd4bE5hME13YkZEX3B0VE5rSXZveE9aYXBkNk8xNHB6Ul9lTzNIeXZ3M1ZFVDhR?oc=5",
+      "score": 6,
+      "summary": "US Senator Sanders is seeking a ban on AI superintelligence.",
+      "topics": [
+        "policy-regulation"
+      ]
+    },
+    {
+      "rank": 18,
+      "title": "Kenya seeks bigger role in global artificial intelligence (AI) revolution as Mudavadi courts partners",
+      "source": "Africa.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVXFiUmFaWFN5cnZselRrMzBOZmxlRTctYU5wUkdtN3NJUERpOUd5MG5sVXAtak9KaVZGaVZWZXV0WnN1ZTllUElKYlJybkRaVm9ZNUVfREUzOHhLZmZ6c25xV3V2SXpwOUtHOGdrcUFUZ2pXZFZXVkpnUXRpZWMzSFBmV0pHM2NybG11WGtPb3AtWWRkWDdscGE3aDd6aElqbUwwM0E5aVdpN2lxTElXeHJINHNMS0xON2Z3a1Yxcw?oc=5",
+      "score": 5,
+      "summary": "Kenya seeks a bigger role in the global AI revolution as Mudavadi courts partners.",
+      "topics": [
         "policy-regulation"
       ]
     },
     {
       "rank": 19,
-      "title": "Jeju Governor Wi Seong-gon Proposes Public Investment to Share Youth Startup Risks",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoUjJLNWhXczhfSjVJU0dNNlJ5czQ2MjdfYkNWS3ktYklnSVc2UXN6d2RFZHRUNDNYdHI5TzZKdzg2d1NyUHJzS2swYUUtUUtsS0NPQjl6LVo?oc=5",
-      "score": 3,
-      "summary": "Jeju Governor Wi Seong-gon proposes public investment to share youth startup risks.",
+      "title": "AI adoption underutilised in private equity, productivity gains not converting into revenue growth: Report",
+      "source": "ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcXZqQVpLdU12YlMybTFzZlZjUzJPb1VaVFhHLWdMN0NISXZ1UHExTVRuNmhJM3hjUGpoSEVzVkhvbUw3akV0ZVpsdHRmZ1hSWVRQS052NzJlV2IybmR4WmJQMWhQSjhhQU94RGluVUxhSEt6QlUtdVhGZE04Y1NUTS1uQjRSaTNFWXRxczJwcG9aX1lJZXp3NWNmYnJSaG1SMmI2WGFHOVhybHhxMnZMNzBGVGUyN0ljNWhKQllpa2l3RkRHWUtnbWNJLXE2OENnemtVSWNoV29BVU1hNzRnZ1FOQ1M3VTFtUkgwTw?oc=5",
+      "score": 5,
+      "summary": "A report states AI adoption is underutilised in private equity and productivity gains are not converting into revenue growth.",
       "topics": [
-        "startups-funding"
+        "markets-business"
       ]
     },
     {
       "rank": 20,
-      "title": "Tanzania back as fifth-largest startup funding destination on the continent",
-      "source": "The Citizen",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd0JoN2NTbW1XRm14MFV6US1TZjB1elNWQnZxOXVGLVFoUWtCbVZmLWNiQ2htNkNoa0RqNExIdGpDX3FVSWxKN1FTSUJCUTlNSl9qem1VRzlvMzhsZ0lMajlqTmNZM1E1OU9YNFFLVFRHN0xxOHAxcTFLR1lsZHRsQXdicVMyWXRPYUY5a1BqWURkdzRJdjlWcUxOQy1YMnhUV0xWTnp2ZW5jaEdGeG1oTWMwY2lJM0RqNFk1ak85SW1Sa2U1TElYLXJFZ3dKR1ZTYUE?oc=5",
-      "score": 3,
-      "summary": "Tanzania is the fifth-largest startup funding destination on the continent.",
+      "title": "Nigerian startup Grey’s salary account Paycheck processes $1m in first month -",
+      "source": "Disrupt Africa",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0ZKRVNDejFCZ1VLZGhsOEVBTzhPdGxyakZmQ0lKMWphQnlTbm1PbkVzeDcyWkl6eGY4UU5VY0hac1JhWDZXOEk4Nm5wU0RrbFpva0JUTk01N1JMMHo5ZkszV3gyZ1ZJUnNBNzIzYmZGWlVqbTFfYl8xNHByY3o2SGhyWVRkd1NjeS1Qd1BPZHY3dGpIeHgzWGwtN1YyNzVBRmVlMGZXM1ZqczdMQXpUemdB?oc=5",
+      "score": 5,
+      "summary": "Nigerian startup Grey's salary account Paycheck processed $1 million in its first month.",
       "topics": [
         "startups-funding"
       ]
     },
     {
       "rank": 21,
-      "title": "Why most AI startups fail",
-      "source": "The News Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4teUItVDQ0THVYVWZoOEJQeXVTOS1helRSYjFOaEhDQ2ljQlNUOUwwTElJdFV5WkJCSVBqTjlkNXU4WlNIVDdqRU8xVGUwdTlvcld2ZlQxQll1RU9TQjlLSDU1RUJUOHR0a0dnR0xOVQ?oc=5",
-      "score": 3,
-      "summary": "Reasons why most AI startups fail are discussed.",
+      "title": "The industrialisation of cybercrime: How AI is transforming the global cybersecurity threat",
+      "source": "Intelligent CISO",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeVhvV0RlR0J5N3V5Zi13dERueE9wSUY0dWUtVEU0cE9VemJuNGF0YVVhS1ZFVzBKX1p4eDZfbEhyM2R0bDlFSUVaTWpXUG9JclZyeDVZWDMyRUstQ1ljNEladlczV20zbGZOUWg3YWRWMk9NVjJvZFllX2ZLb25pQ2dxVEdWVjlvWXppNG50ZFl6M3dVVXZHZ1Q3Y0RZUVNwNThyT2d0YUh4RXkwaW1qZnNfSmQyZ2FVNGNvSDB5NEFZckd5THpPLVRsa1pycTg?oc=5",
+      "score": 4,
+      "summary": "AI is transforming the global cybersecurity threat through the industrialisation of cybercrime.",
       "topics": [
-        "ai-models",
-        "startups-funding"
+        "security"
       ]
     },
     {
       "rank": 22,
-      "title": "Planning minister discusses startup investment fund with eFinance",
-      "source": "Daily News Egypt",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjVoZnRBQzZmYWM5VDZqRC1pSXRGV3U4Sk5Dajl1WWZBUkItdzJ6VHNJOVlyU2ZZZ2lXaE4xUEpBdmstOTA4eDVHOEwyWXktZ040RDhPcVllejlyMGZyWEs3UHhWWVZiNDRDNndzSTM1QXpyZFR3d05oejlUSU1nWGllSEFVVnpqZUcyU3k4WEhPQmZWUTRmUXVIWEdNTmVlMWw3dmVjaw?oc=5",
-      "score": 3,
-      "summary": "The planning minister discusses a startup investment fund with eFinance.",
+      "title": "Outgoing UN Chief Warns: AI will Not Only Dominate Lives, but Also Help Launch Wars",
+      "source": "Global Issues.org",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55TTZFU0F3OEk0akZzRVRfVFNFa0w3bW95T3kxS0F2NmpFb1U2eTQ0bzZIRGFpaVlEdUFYeXpTVFN0cF9SNG1DaUhIVzdVVnc2anotdG12TGNGZnlldnJJ0gFkQVVfeXFMTzFEVDhfdzVXR2dVOUk3c01vZGZIdGQyczRyNnhYYnFONk5IY1N0M0NzNngtbUR1ODJtWmM5bUxkck5VbHNOeXNsaFljTGFXeEljbVAtTUdrWmg1ZXYtQlRQUjA1aQ?oc=5",
+      "score": 4,
+      "summary": "The outgoing UN Chief warned that AI will dominate lives and help launch wars.",
       "topics": [
-        "startups-funding",
-        "policy-regulation"
+        "policy-regulation",
+        "security"
       ]
     },
     {
       "rank": 23,
-      "title": "Protein-Rich Indian Diet: Everyday Foods, Meal Plan and Business Opportunities",
-      "source": "https://ascendants.in/",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZjB4MXd4MmE3MThNYXQyWWhfbVdpT3Nvb3c2cXNrXzE4eGV5OHVhejdxaHJrazZ6QjVVT1o2MldJYjFRcE9tM0ZuQlRVOW9GRGVfT2c2UUdGTndkcmlxZE9RV000YlBxUlhna1hvVmpQYXF6R1RTbTM2UEs0M0kwZGZ1TGp6SEo1NGsydERoSW9ndk5XcXQtc1hId0FSdlp0Tm9YbEVaTktVSE1HX0JiRzUwTE5QRktFRFE4VXRISQ?oc=5",
-      "score": 3,
-      "summary": "Protein-rich Indian diets present new business opportunities and meal plans.",
+      "title": "Artificial intelligence is learning the language of animals",
+      "source": "TodayPress.tv",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWDhFelhlMGg3TExVSVU3Z3psNW5SaFhManpUc1AzMFpkMTNjRnlEbG44NG1uN28xOGVnOU5kOWpkUTJWVDZ6MGp5eWwtamQ4VnlzOVg0V2JCeTMtWTBVQUlvMnNoRlJFc1dGT3ItLTB1SHA4V1k4QUExbDFpMXVyc1RSMHBmVWZzdkcwVkRycURQSG1TdlFQUTlCMnc?oc=5",
+      "score": 4,
+      "summary": "Artificial intelligence is learning the language of animals.",
       "topics": [
-        "india",
-        "markets-business"
+        "ai-models",
+        "research"
       ]
     },
     {
       "rank": 24,
-      "title": "Ethiopia Opens Startup Designation To Foreign Players Under Tighter Rules",
-      "source": "The Reporter Ethiopia",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBycG5hRmN3WHVLeXcyYnh2Rk9hVEotNkJBLUlGaHZHMXdqQV9tT2NwY0xScWR5ZHNWYi00YUFPWEREYi1wQmFneVJUQWRZUUducWxWeQ?oc=5",
-      "score": 3,
-      "summary": "Ethiopia opens its startup designation to foreign players under tighter rules.",
+      "title": "Former Diligent CLO Nithya Das joins GC AI as COO",
+      "source": "ETLegalWorld",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeG1kMUVlNkdmaWtxRHZ1MzNUajVuS0kxcUNXamZEcGVmcjlGbkVCWnNJcnZZRHVieGJSV202LTd2UTJWemxyWXRjMVRCejE4Mnl4RUFzTnZxWElhdEdPdGM4aDltbzVlS1BVZVZpZUEzZEhyVGhFc251bmFGVkhzUThMNllxZzN1eHh3c3dya1pyQnFrMnN2ZHRIVF8tZGpVOWZNU2ZqN3pNbmg3TUVrdjM1S1RPU1ViSFkyTXFn0gHDAUFVX3lxTE55TVhnZHh4OXZneWhucXFFM3UwVXJPdzI2TEpzLXdpazk4NUwwV0JQVS1WVEVQcGtvbkFYWEplZ184SU9mNGZsYnpNU3pKR2lTUE85OHpULVVpQjhKMFk1WXloTGVwU1dYdVh5b1pMSVpGZWlWa2Z5MVZmRHRIdjIxekp1dzV3MS1Bd21XZC1vTlNjT3N6dmdmVDlGTG1CeURZa0hoeUU2UTQzd3Z5QkZSNHlOT2FVSHY1YW01T3ktb1dhcw?oc=5",
+      "score": 4,
+      "summary": "Former Diligent CLO Nithya Das joined GC AI as Chief Operating Officer.",
       "topics": [
-        "policy-regulation",
-        "startups-funding"
+        "ai-models"
       ]
     },
     {
       "rank": 25,
-      "title": "Call for Applications: GETAccelerated Opens Cohort 5 with ₦55 Million in Equity-Free Funding for Deep-Tech Startups",
-      "source": "MSME Africa",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaU1zYTdlRllnVGdvTU9WTkVMYjdBUm9JTHhRMmxBOHpZT0I2QjU4aExsc0p4dDV6aVhtaHpSOEVrZ2hwYkkwSzRQQkxmcktxaVZjZFVYRVlWUlBLaHUybE10eFFPNHhjajdlSjR3WVJNelhXUFF1dHg4SnFKTkRhc3ZBaFFuUnpvdkxhLWxrRGxlLWZIaXY4SE5YVUNaQ080Q1g5RWJWUlRyTnY1dzhZVnhrZjNBdlBBU1dBNmx0dWE3ZFpMOW9jSEJCaVpBNE1TRHVxcDF2MDZsRDhVX3ZXU3NHU2RZTXc?oc=5",
-      "score": 3,
-      "summary": "GETAccelerated offers ₦55 million in equity-free funding for deep-tech startups in its fifth cohort.",
+      "title": "AI: The new sous chef – how artificial intelligence is transforming professional kitchens",
+      "source": "ETHospitalityWorld",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQZC1QVnN4LXcwaEpuRFZON2NUU1ZXSDFUTW82QktXUFNzb3pwNWRwYkoyQjY3eE1DeUdKeW1ORVNDNGpjUkNId3h6V2llOEFnNlBiR29VWWItRFp0WXNYNkJjbUZ4ZFNpMmNnVTh2N3FBdk5CVkN3SlJoYk56WVhyUHZuU0EzWll4VzdESk5mRWhBZDhDUUpoa0JkaUItUEdTNkktV1ZxN1FqaW9MdzFpMmlyTVNDWXhiRHRZdDY2MjNuUDhJMXFwNW9lRDNqRDlJN0hpSzFSODdVeXRuWGlXMmRVYUpqTkpZdFZZTDBOMGVsaWMxNzM1N1otNF9UaGtsOTZ0OF9PbldmMkxQeElRZ2FSS01sdk1ua0dmaHRHQXRpeWhKekJ5aWNvaG9CUXd3US1lUdIB_gFBVV95cUxPN2NNdzBfTVY5UHFNS3hEbkxHMGRRLW1nU2FTLUZRRU5PM2lIeVlORGU1VE5MUDBmOG8wcE9ZUUNIOHhVLXI4c1U2VlM2d2lOVlpxeTJQOUFXX1hieldaSEpXRzI5SG5Sb0hlUWx4YU9Yd2Y2eHdNSXBfWFdrbmVaY3duTFZ3VUJ3T1NESkZJSmZhXzdlbFRycFdhalFUR0wzeF9UZEpkdzZCRWd0Vkotdlk0U29ZUVlRT0hJQ00xTHVkNU94SXFwQXhrWHlaMFF4OEJXV0NjTXlNZkdFU2F1TmFjaHVnZlQzQVJvSkV3OUxhN1V5NG1jQjVCdWZldw?oc=5",
+      "score": 4,
+      "summary": "Artificial intelligence is transforming professional kitchens.",
+      "topics": [
+        "ai-models",
+        "markets-business"
+      ]
+    },
+    {
+      "rank": 26,
+      "title": "South Korea's Yuyu Pharma Invests ₩155 Million in Hong Kong Pet Food Subscription Startup Buddy Bites, Expanding Pet Business",
+      "source": "finance.biggo.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rRjh0MEdwQUh3X3JxZHFOaUVhaV9sbmg0Z3lKZ01LcFRaNVRVWjRRTnFMYURnSlphckt1MjJuTEdBUWg1LTA0RTdMdkNQbHZKQVFjTjg1RTNkVmcyM091ZUdFSWVmeDIwOUQwZjhpdEhod2VoUnc?oc=5",
+      "score": 4,
+      "summary": "Yuyu Pharma invested ₩155 million in pet food subscription startup Buddy Bites.",
       "topics": [
         "startups-funding"
       ]
     },
     {
-      "rank": 26,
-      "title": "From startup idea to enhancing the value of agricultural products.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTG5uNk9XY2pRTWpBSVZXRkRyRy1TT1hWZnUtVTBtd0lERU91bW9LRW5wNUZJUmVENEd6Z3dCUXc4Y3hLSVo3TThwWG9uV04tc0o0cS1kQWN5TFhZMUJPMmJqZFNLblRXbWtzdG50N181S19aMlJ1ZUtoWEQwclM5ZUpSVDQ?oc=5",
-      "score": 2,
-      "summary": "A startup idea aims to enhance the value of agricultural products.",
-      "topics": [
-        "startups-funding",
-        "markets-business"
-      ]
-    },
-    {
       "rank": 27,
-      "title": "What Is A Startup Company? The Birth of The Startup Through PayPal of The Early Days",
-      "source": "FourWeekMBA",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tQmlsVjlfLXFGUHAwQU1yTEFKNEl1QmctaG5sTFY2TUFrWXFEVVJEeHR1UnNNRzI1TWpSZzdnZlU1TmxndU9NUS1LVDJFRGJfbHc?oc=5",
-      "score": 2,
-      "summary": "The birth of the startup is explored through PayPal of the early days.",
+      "title": "14 outstanding projects and ideas won awards at the 2026 Creative Startup Competition.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGhyYURlWUU4UXBiVk1wQllkMlpYZ2tqd2xyOVNfdk12QkFtWXVRV3BWYmpRSkluS19wVWVhc1V1TzM3R0xsdlM2ZFlJcl9CR3hKUXphUW9sb1U4LUdneXZXSXdMTktHMm9HMjhyZEhZZTJlMkpxLUduak9odm90bl90R2NaOVRxYUtub0tNSTBlSDBaTDBwT3plOFdBcm9qWU5keEFmbw?oc=5",
+      "score": 3,
+      "summary": "Fourteen projects and ideas won awards at the 2026 Creative Startup Competition.",
       "topics": [
         "startups-funding"
       ]
     },
     {
       "rank": 28,
-      "title": "Fireside Chat: Go-to-Market in the AI Era",
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzNkV1hpcFpKMjJGR1hSNFY5R0M2UmlxVlVQXzBMTGlFbWQ3X2JGQVEtdGVxX0RVSzByNHQ4ZmpiTkl3ZUx3Y1F2VmVpVnIzTVRFWEI5NW01WG1EQUxrUTlyVEhWVTNDSUNZM2kzV0xFbWNpbnBLVG5MM1ZXUzZQb0tBb2hDWjZITGtxSnFIQVB0bjFiZUJCSjV0VExjdDRNeTFSZ1NXZk02Z2FGd1BwMDNR?oc=5",
-      "score": 2,
-      "summary": "A fireside chat will discuss go-to-market strategies in the AI era.",
+      "title": "Startup Stage: Seaya wants to connect cruise passengers before they set sail",
+      "source": "PhocusWire",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JU2JPbnhjX0k0MTFvTGxDbEs5YUF2ZUtOUXNWeU9ydDg3ZlBtSDlxcW4xSUczMVlnV1VrSFc1N2UwLUdzRVlEN0hWNGdEX2F2Vk90X09KQk9WTFNXeEtDNWxIaHJYamItb1hXODl1OTduSTNp?oc=5",
+      "score": 3,
+      "summary": "Seaya wants to connect cruise passengers before they set sail.",
       "topics": [
-        "ai-models",
         "startups-funding"
       ]
     },
     {
       "rank": 29,
-      "title": "Akashtel offers WhatsApp Business for free with Call Management subscription",
-      "source": "TechPana",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVZfWkg5WDFTaGRuSFA3SWlWQ2dyZ01aZExUSV8xMlM0LUFfekMxU2ZKWmQ0a2J5SlJxMmd1cGdZSndCdXBqbXZiQUNiQUk0ZzJ5Wjl5X2lKNnNQclNhQy1yYy1MMWFlc2tzSGgyUDhzRWVpOEZNb1lvWHA4dVdGeXkzYTlwcHZNdXBsODNCeDlTNVhtS0J5SEdheUpwdVB2?oc=5",
-      "score": 2,
-      "summary": "Akashtel offers WhatsApp Business for free with its Call Management subscription.",
-      "topics": [
-        "markets-business"
-      ]
-    },
-    {
-      "rank": 30,
-      "title": "The Next Big Silicon Valley Naming Trend Isn’t Tolkien. It’s ‘Dune’",
-      "source": "1 Smart Business Story",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDdScXBTVXl4amtUTUxRVzE3NGlJeWRMcG5PbXNuVDVLNjNwX21MdUJ2S2NXaVc2TTA2ZmxpR3cxMVFqSHdSNEVyREozSUI0Q3NyWXBCbjMtVEtqYmhtblFFUGhka0JqYjF6bmkxclUzS1BhS3VNSW5GSzZGUzFDYUNocFpSUjVHYWhUc0sxcmFtalZFc01hajBVc2hhS1E5bzhFeExmSGJMX3FVTFJrbEdORHpHRGE4eENSUXZRenExVW1fX3NPbnRTMkh3eVU?oc=5",
-      "score": 2,
-      "summary": "Dune is the next naming trend for startups in Silicon Valley.",
-      "topics": [
-        "startups-funding"
-      ]
-    },
-    {
-      "rank": 31,
-      "title": "Of course AI can’t make GTA VI",
-      "source": "",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "score": 2,
-      "summary": "AI cannot make the game GTA VI.",
+      "title": "AI agents need graduated autonomy, not unlimited authority",
+      "source": "www.imd.org",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzFWYndzRlpEM0JheF9XMGt4YXZmR1dTYnJkSjJPcVBpTGZSSk45RlgzLVhzV3Y3NTRjSy15NG1vbHR5QUR2M0lLWXRhVFBuNmZZd1lGeVk3X1cyTHNQSGhuaWp0bVRZZUhTSnhpODJPZXJKVXozSVA4UmVqUllXbjlkWU1MWE1NQ2lTV2RhVWotZHNVVHk4SVJ5OHU1UHF2MzR6cnFhNkdGVjlfdEE?oc=5",
+      "score": 3,
+      "summary": "AI agents need graduated autonomy rather than unlimited authority.",
       "topics": [
         "ai-models"
       ]
     },
     {
-      "rank": 32,
-      "title": "Secret Santa Startup - AI BuilderCoffee",
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVpGbWdjNTVldUI3bzd2ME12WkN0ZWk5TlIwSUNZTGcxSTRKUmNaQXh2c2tFN0REMHVnUVNrTGZBZURUV3BXTEFvbnJxaHdLZFJrN0ZIMmFrOVEySWw5MEUtNnBDS1BpR19BajljQndiUXZtX3dGRHExRG52ZkZMRnh1XzFxMnNrNDlOSVA1ZVpZVVQ0VTJmU194VXI4NmwwbWZBa2NjR0NZOUxISlE?oc=5",
-      "score": 2,
-      "summary": "AI BuilderCoffee hosts a Secret Santa Startup event.",
+      "rank": 30,
+      "title": "Reimagining Omnichannel Medical Affairs: Artificial Intelligence, Governance, and Selected US and EU Regulatory Perspectives",
+      "source": "Cureus",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMkJKUTl1Y2VqdTJzbTVHZWZHZXhkcXI1ZXhfTW9DUmh2MXNZRUxYdHNfMC15T0NTTkxPS1I1bExtOXk4cVFadWlWUkVUWV9ZRHIxSWplRklFQW16Z2oybFdSYldDdm94d1ROVmJmOFM3bklyUE5VVVk3dUEySDNFUDZ4MWsxSGFocmMwRklndXVnb3EteHZXVDlNQ2t0QnJhZ2pBdTBOenhtel9xOWxwdTNjcEduMGZPRW4tTWJ3N3ZhSkdjcGdneEx2Y09ybENLUi0yb0J1WnE3SVZubG9yR2dCM3EwbHA4Z1gydExRNkttQQ?oc=5",
+      "score": 3,
+      "summary": "The article examines artificial intelligence, governance, and regulatory perspectives in medical affairs.",
       "topics": [
-        "ai-models",
-        "startups-funding"
+        "policy-regulation"
+      ]
+    },
+    {
+      "rank": 31,
+      "title": "Actor Timothee Chalamet urges AI curbs, top Democrat leader backs his call",
+      "source": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRHZpZUlEZ1FfbFAtTG80Mm5aWDNPblFsTEtBdmo0TEMzVVEzWC1Hd0FVZmw1R3JZaUV5ejZjMTBYdG1wSF9hLXR0a2dSWl9TNlJBUEh5V3NtUWdvNTl6d1NjLTV3ZGRPeEhoSTFOcWF6bzZqal9BUHNLcVlvTU5HeGRKY180VlR3WWE3d2c4T0dzMlNTNDh0NGpmczlJR1V1eDBweTBjMm5FSnhpQzdGUkdoNHpmMnQ5UXZiRV9laGMzZ9IBxwFBVV95cUxOMk0wY3NvTnA2cUY4SkltVVdER1lSM04tbW5ubF9PcmZ0WmRhTHFKSGlOd01ySmhuOUR1V2tlbFp4U3dVRHU3bzZldS1Ea3NFWnVpTEd0ck43LTFOd2RzbWpOLWo1azQxZmhOQUlMdWJfV2xQOUl3ZmpQcE9MNTh0Q2RZOW13a05HcVRzMEFuaFpTM1ZCR0JINjZuM2dkUG0yWk55bS04RkE3cXVfb0o2Qmd4eUZlS1Z4Y0ozdzBpODdTNnc0VXBN?oc=5",
+      "score": 3,
+      "summary": "Actor Timothée Chalamet urged AI curbs and a top Democrat leader backed his call.",
+      "topics": [
+        "policy-regulation"
+      ]
+    },
+    {
+      "rank": 32,
+      "title": "80% of AI is being built here: Why Indian techie moved to San Francisco",
+      "source": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYnhTenFvSkJPbW1NUjNmZzFfcUxYcmJCS0VkdWtTZzhfbXdGVWFNTUtJcmNQYlVsVXE4N0RmM2NpRE1GVWVKTmNHTDZaRHdQSzMxeWhPREUzN01MNmxoS2ZNSHM5anRmUkR3cHBJNWl1akpsTzlqdXc4NjVKcERqS3RtN1UwNUF3U2pPT1dGanNWWnppd2hzQ3FtR3ZSTS1mWEh4UGg3VUl2Vkx6OXpyOWItaWFLVk85ekpXSTJWNDlHOXlHdFpxdWhHUjBnQTl3VHNRbEZoRkxpZXRGSmIwWmVQZ0hNNHF3QTZYddIB7AFBVV95cUxQYnhTenFvSkJPbW1NUjNmZzFfcUxYcmJCS0VkdWtTZzhfbXdGVWFNTUtJcmNQYlVsVXE4N0RmM2NpRE1GVWVKTmNHTDZaRHdQSzMxeWhPREUzN01MNmxoS2ZNSHM5anRmUkR3cHBJNWl1akpsTzlqdXc4NjVKcERqS3RtN1UwNUF3U2pPT1dGanNWWnppd2hzQ3FtR3ZSTS1mWEh4UGg3VUl2Vkx6OXpyOWItaWFLVk85ekpXSTJWNDlHOXlHdFpxdWhHUjBnQTl3VHNRbEZoRkxpZXRGSmIwWmVQZ0hNNHF3QTZYdQ?oc=5",
+      "score": 3,
+      "summary": "An Indian techie moved to San Francisco because 80% of AI is being built there.",
+      "topics": [
+        "india"
       ]
     },
     {
       "rank": 33,
-      "title": "AI, Drug Discovery , Precision Med , French Breakfast Startup Pitch Session",
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlR0cnAzSHV6RHJUN28xM0VLcm5YT0hSYmg5WHBXaFFSbENsdUh3aWVRYW9lcHZwd285bDFNaDBYVGNNN3cyOGV0VlVwV00tMHhsSmM4S2MxTUpnQ1JwVDB6c25CRFRVdjhESkpScmN4UTRGTXNTeHE3ZmpzMVlQcUFYakI5bGpCeFpVSWJZdkFRMWNPdXBMRXBCaWNsMFVOLVB6a19EOE1lLVBMWnlzdW54SU5ONDdjQkFBN1Z1RnZHa08xdm95elZCYm5heTZXOU1lck1ESFNudw?oc=5",
+      "title": "Trump, the midterms, artificial intelligence: Amanpour & Company co-hosts on the big stories of our time",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1INTVDREx6NlVuU0swNzJ1bVZVODlDUTFNN0R3NTNiSXFGX005bU1KeEV6RHd4YnJfZkZDcUdTTmZNNFBmZC1weHlwRFIycWg5c1pYNVRlZUJJWGZsU29uRUUtbmRneWUxMWdnUWY3Rm9GNWY2?oc=5",
       "score": 2,
-      "summary": "A pitch session covers AI, drug discovery, precision medicine, and a French breakfast startup.",
+      "summary": "Amanpour & Company co-hosts discussed Trump, the midterms, and artificial intelligence.",
       "topics": [
-        "ai-models",
-        "startups-funding",
-        "research"
+        "policy-regulation"
       ]
     },
     {
       "rank": 34,
-      "title": "SMEBiZZ Strengthens MSME and Startup Ecosystem Through PR and Branding",
-      "source": "Hindustan Metro",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnQtV1RDV0NibWplRWxfbWRtQUNkLXZ4eWdINUZleVV0RTNBOFI1Z1BhWl9RcmgxUHh1UjNfTWdRVEhBU29KUE9Ha1gxekw0dHR1UXJYWGdERkZ4ZDFlWkVuUVMtNl9ZQnJETFdQYTE1NmlBVERjM2NYbFhZenUwQi1jVHBJTUpTLUdPbmJBT0R6dm1wYWdiem1YYjBQdw?oc=5",
+      "title": "What is Allegra Spender's capital gains tax plan? A flat 40% discount on business assets, explained",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbF9iRXdLQVAzNmZTZEVTby1jaFJzc1VqRGZfMUJoaWd1ZmlBOXFlMmhKeVpDc01PdXRVOVptNVBfNXBCV1VkdnNQZXVDYWlTSXVvRk1xVHEwaXNPNGtOZ29xMkZ2WlRnNFVfZS1XV3U2YkV5dmJ5dl9ZcUI0WXd6NU91M3NBRm10SVRtWXZpdzB4bVc3WVhWZzBhSkZnZkg3NkVHU3F4SnJHYWh1VWxGU2JCekt6UTA1MGZRdkVjaHFiV1BQ?oc=5",
       "score": 2,
-      "summary": "SMEBiZZ strengthens the MSME and startup ecosystem through PR and branding.",
+      "summary": "Allegra Spender's plan includes a flat 40% discount on business assets for capital gains tax.",
       "topics": [
-        "startups-funding",
+        "policy-regulation",
         "markets-business"
       ]
     },
     {
       "rank": 35,
-      "title": "Bratislava Startup Accelerator: Founder Institute Opens Its Slovak Chapter",
-      "source": "Founder Institute",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWFQelFnTHJoYlA4VTlNbFR0c0dEaThSZTM3RkZYQmxIUFRuWi04ZnFEQS1xRzVKYXdYbVczTWhrMFJEb2tYYTRWekJxcjJwU0NEWE5WOFJhdWUwVWdXLTVWWC1BUUlxWDk5R0RLRko1STNqbnVQMlVmNmpuNVFBNnpzVjdnZw?oc=5",
+      "title": "Gangwon Province Boosts Reemployment and Startup Support in Former Mining Areas",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iR2V6Mnp2TFRWX21icVhUTmZXVF9wcDFjajluNm14NjEwR1JqZ0diLXRvSFUzazc2bnEyYUhWXzBta2x1dEs4bjEtVmE1ZGlBUWc?oc=5",
       "score": 2,
-      "summary": "The Founder Institute opens its Slovak chapter in Bratislava.",
+      "summary": "Gangwon Province is boosting reemployment and startup support in former mining areas.",
       "topics": [
         "startups-funding"
       ]
     },
     {
       "rank": 36,
-      "title": "Startup Story unveils its new logo: new look, same stories | Startup Story",
-      "source": "Startup Story",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQazc4NWtnQWZiWUlLXzd1cTF0LVJNQ29fNF94VExOWTMxanlGNUNWeVJLNEF5blJ2b25WQ25kR3lQSkxiSktkQUJGR3ZEVmJUbUs1VnNlNE5hUDR6aXVfdW5RVUotbDBGTVN5eTJGemlDbzZwT2lubWd5OWxJY0duRGlDeUxYYWxrbm5uWjdTNU_SAZgBQVVfeXFMTmlwOHN4a3VabjFGX2xULVFPVEhMeHBVUUdNbFNtakxsYWxJZWo0MVBsU0pqT01vcEJRTjk4bVN2U3lZUjF3N3Raa011bnFHcUxnbVRCb1FtTDg2RkN6Q0NWMWsySmhCS0xaUGJvREVMMWRDRVh3MWppODR3S05Jd1ppMGpBVF9uTll1UnFYRmFaOUFHUG4zaEI?oc=5",
+      "title": "Timothée Chalamet addresses AI issue, urges tech bosses for guardrails during SNL stint",
+      "source": "Indulge Express",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTndmZFVsWDc2OENGNFB1UjQ1bjlxamZQZkRCWGRHbzYxWXlkX3FtMVVnU1V5dFR1dWZfUXlybWhvVTBMU0xESVY3eTVoOC0zNUV0eTJnOXpfRjRJNHBmY3ZlVndhMWk1TS0ycU9vRjF1RVI3dEhyRE1FNnAwak9lclpBanNBalMxSUpDLU53el9lYm9aT3ExZ3lRdEdvX2FzamsxUDJaejBsUlVneW53ZEkyQnhSVXpwUGpSRTVxOTA2Q3F2VzZodkgwSzM1Y3YzZ1NGWjVabzRBdk85eGZBVVVHUWRKODlCV3fSAfcBQVVfeXFMTTY3V08zdWc1WjdldHU4eDM0THZieV9ocnpkcEpRc29PM1NWNUJvck9nZUtpcXNFU3Blcm5aUml2SzA0cEQwOWRIN1BCQjRNUVNxVllqdXVacUVBZmc5enBlUVAyRWFkN2JUZkRQWEVuSHdoU0tzWkZHaUdneHV4Qm5GR2NCV1VWdkRXSGFTOWJfdzJhLVpyUEdFUXhMYTZDWk5RRTY4UjBjaktLR1laN2hZWHhhRFVPNnRjb3lHa1Vid0l1clVWLU5MaEdoYWZvVnE0RU45SEsyTk00YmRaUTRIMG5mOE1PemtFcHFlZ0QxSGN1dWdYYw?oc=5",
       "score": 1,
-      "summary": "Startup Story unveils its new logo and look.",
+      "summary": "Timothée Chalamet addressed AI issues and urged tech bosses for guardrails during his SNL stint.",
       "topics": [
-        "startups-funding"
+        "policy-regulation"
       ]
     },
     {
       "rank": 37,
-      "title": "What The U.S.’s Immigration Policy is Costing American Startups",
-      "source": "International Business Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHZBSHZQRVVUWHdqLTNkZzJDZVVGRkxHbHhEcVVpdUJZVkIzdUhqYnlRRXhwSHprek8tdEYwVnhKYjlSSzlnNkJ5WDE3NlRiMm1DSWxxdFcxcUJaQWxicG5waFBYbkVmRnVwaERVNUNUbkh0SUs5YTdqZldSSmhsNE1n?oc=5",
+      "title": "Asia's investment boom to expand beyond AI, industrial modernisation to drive growth: Morgan Stanley",
+      "source": "ChiniMandi",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaWF6VnY4QnJNMTRxbW1OYUpaWnFXalk3STgwX3EyM1ZBRHFxUFhtekdQT2hhV1lfWUVXd3Frdjl4SEI0MTRJNkFwSWJtRWRNckV2WHV2c0YtSGVENWJtdlVxal8tTDlqTFFTSG93WkFkdVFQSW0tMzRFMTZVdTNJWW5qd0RjM211dU42QUY1UXp3RkRpZzEyQ0h5YnBqQk9vMUVoV04xOWF5RHZJc3NyZ0VNR2VycmJhTjFmS0VaT2JqWWs?oc=5",
       "score": 1,
-      "summary": "The impact of U.S. immigration policy on American startups is analyzed.",
+      "summary": "Morgan Stanley states Asia's investment boom will expand beyond AI and industrial modernisation will drive growth.",
       "topics": [
-        "policy-regulation",
-        "startups-funding"
+        "markets-business"
       ]
     },
     {
       "rank": 38,
-      "title": "National Startup Forum 2026:",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15ZWpKWTE0VnYyMlpwaF83QW9janZfeml5OVhFR1RlX2FwdUZfSHNjREJldEd3RkJmamV3MHJoc1NsRjF3ZmJVZFhKQlhFMVdlNWdYOVNmLVVJU0pkbkFBbk1UZkdTSlZLbGFmVQ?oc=5",
+      "title": "Chuck Schumer supports Chalamet's push for AI guardrails",
+      "source": "Awaz The Voice",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUJjTDBqczhmSnVJRnlxbUZZMkpEUk9SVXNDMUpGaTlULW96cHFqSkJMUWYtM09mWHY4MlhJOXZhOUl4MFI5S1VjNWhQczdtNDhnTFRtbk11SlZOTm5mdnJoZXByV2E1aEp1YTdSMTN0ZjBJcl9RelFYOUR0aDdxWldiM25ObXBVWktFeUZ0SUhQNWdmNDlwbWRndEVsT1hPVjRFd3RYaEpTbl9GQ2ZacGM3VHk?oc=5",
       "score": 1,
-      "summary": "The National Startup Forum 2026 is announced.",
+      "summary": "Chuck Schumer supported Timothée Chalamet's push for AI guardrails.",
       "topics": [
-        "startups-funding"
+        "policy-regulation"
       ]
     },
     {
       "rank": 39,
-      "title": "Unlocking capital and expanding opportunities for the startup community.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObk5pcHc0Q0JXbDVPbnMyLXR6d202bllHY0ZSVm5RYTQ4WUg4NTNhU3hZNUtUQ3Rab1gyYlRjc25jZ2ZuX0FmTlJ3NXc2Z21SMzhJN3JRUFdSQ0FfbV9JTTNnQnFEN2V0cDRGSnFrQ3Z6OWRQYWxTSDN3OEFtaHdxdzRYQWRMTDVmT3JDUndUVmQ?oc=5",
+      "title": "IndiGo Ventures invests in Mukesh Bansal's NuPlay AI",
+      "source": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDlKd2UtR2hWbXM3b0s4ZGpHSUtGNFBWQm9PWWVWV1RkUlI4UkRkMmNISlFGYXZTdEhqRzFQUDVEOU9YMGZ4SzZVVDJLaUNjR3FFMjBYcThHSGRZbmFhNG5YQmkwMlo1NHhBTVd2RjAtQjRNSlhidXhUMXAweG9KNjdPQmU0OXJVdlRFSjRRLV8yaGfSAZMBQVVfeXFMTmw5SndlLUdoVm1zN29LOGRqR0lLRjRQVkJvT1llVldUZFJSOFJEZDJjSEpRRmF2U3RIakcxUFA1RDlPWDBmeEs2VVQyS2lDY0dxRTIwWHE4R0hkWW5hYTRuWEJpMDJaNTR4QU1XdkYwLUI0TUpYYnV4VDFwMHhvSjY3T0JlNDlyVXZURUo0US1fMmhn?oc=5",
       "score": 1,
-      "summary": "Capital is being unlocked and opportunities expanded for the startup community.",
+      "summary": "IndiGo Ventures invested in Mukesh Bansal's NuPlay AI.",
       "topics": [
-        "startups-funding"
+        "startups-funding",
+        "india"
+      ]
+    },
+    {
+      "rank": 40,
+      "title": "IndiGo Ventures invests in NuPlay AI to expand AI use across airline operations",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNXd3Z1hlT0hxQXZSdmtrYzAzTWxsdW16WGs3ZFBBM052TUd1QWQza1hmVlZ3WVpLeWZDNWxuRHBGVkNsZmtOdlh4cUowWlh0X00zemwyTHJwR1I1OXJ3VXpxNWhBUjQtcU9uWDRBU2lPRXRxM2ZLd3VNemFEdzl1MkkxUTFwMWYwaUlrQ2x4YTljaGVXeGF5SVJGZkFVUzRQcmdCYmV4QkVpTUJ3cjl6VF8wMGJHZ9IBuwFBVV95cUxNUHV4VUQ4UE1ubUhiYVJzVGlCMjdWZVhVYURmdTlKR3VZVlowZ3g3MnFoWkJpMXBwMGUyaS0yZTBad19zcWJYX25ENE45eWVqdzFOdl9mZUVfY0loV094VlE3Q1ZzbkRFVXJmcXd6QUhjUDJRRnNyWW5SbWpfYzF3dm03QklGVHdpRUNUSEZSVndHNTRfTTZ0TDJhRjQ2NzFuZDVLYWc1SWp4UlM5MVVHYmlDcHFYUUw0NWgw?oc=5",
+      "score": 1,
+      "summary": "IndiGo Ventures invested in NuPlay AI to expand AI use across airline operations.",
+      "topics": [
+        "startups-funding",
+        "india"
       ]
     }
   ]
