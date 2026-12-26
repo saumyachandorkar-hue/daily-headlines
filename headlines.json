@@ -1,472 +1,475 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25T09:09:21.847+05:30",
+  "date": "2026-12-26",
+  "updated": "2026-12-26T11:31:19.774+05:30",
   "stories": [
     {
       "rank": 1,
-      "title": "Govt weighs new law to regulate AI amid concerns over deepfakes, privacy",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVlzUHg4a2JTSkplRFc3blBmTWlXTTMyaEZiS0JjQ2lCUEJvS3JjUi14MDFBbjljT1l5MGxoZFpIbnBFc0lvQkZLMEttUmQ4VDRaU1BTRTlSM3U0TEdnTmtfc0Q4Z3JRSTRaaHlHMVVUR05kNVVOOV9WNk5DWC1pUW0zMzhRUGEwazFlYlBUMnB4dWwwRDVDOEt5Si1yaldMR09HVWU3SHl2c3RMNHlTSGlMZkZ3cWZFbnRVbkxwWGNmZzDSAdABQVVfeXFMUEszNkhxYUZHendMT05VcEFadWJocjRUbEJFTTdXaDVZakZGaHNjMWhqcFgwMXFCLWhrWTJFXzRmQXZGT0NibFZTLWRNVGRGT0hBTXNpTm1YYmpUNk5vdzJDT2dfYzRXTEdWUWtVSENrOUNfb3JvUXBRdlBfd1JYSG5sZzVwb2ZqcDlKUEFtaDZ4MTFHWHZFbkNEZG9xLXFYd04zUHZqRGt0elNpVF9xNUF1ZWJETWdTcDE3QWhNSnZQWVlIZmMtcUZzT2FlNkR6aA?oc=5",
-      "score": 9,
-      "summary": "The government is weighing a new law to regulate AI amid concerns over deepfakes and privacy.",
+      "title": "India’s AI Component Exports More Than Double to $8.8 Billion in H1 FY27",
+      "source": "Trak.in",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHVEM1RrOV9ILXpMQzJyMm1jWHNldzZKUWtKU2drMWwzcHQ1VWp2YmdjMXZoZ2s5c2lRQjhUT0ZvN3B3SlFxZnpETUg1Tk93SGhqeXY4UnY1X2VYb0F6T2NBeDdCZThIcTYxZEZndVhDaWc2bVlMZ0RZQTFOS2JKTXc0T20?oc=5",
+      "score": 10,
+      "summary": "India’s AI component exports more than doubled to $8.8 billion in the first half of FY27.",
       "topics": [
-        "policy-regulation",
-        "india"
+        "india",
+        "chips-hardware",
+        "markets-business"
       ]
     },
     {
       "rank": 2,
-      "title": "Trump says he'll sign Bill tightening China's access to advanced AI chips",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamQ2NTd0YXlQLTFUOHVJV3l4RkhNS2dwbG9YM3ZlUXpJdUpQZ3h2dUxObEltWFpyVlRjQkVvLXREdVFkdWZFakJRR3Q2SlZSUWlpYUFBWFdONGRaUFJRYkNWNFNIeGoxaS1RN1NCaktGVm5rM2dsX1FlM0pFbjY1N0ZlTjRiWWk0ek00RDRZNXNtTnV2U2tjTUQ2RWRIRU55OWF2a2s2SHBMOTBYVlNTRGJ5N3c5TS1aZGEyZ203YnBpdHZwN0Q2WHhIRU0tRWdnSW9SYdIB2gFBVV95cUxNNkY1bVd2Sk1jV2N0NGg5ampDdjhBSTVHcGhNeVhWajZJUURKZ1VFTlpqczlRQV9XQlBhZGlCUWdhRjdSVkR6V0wtSndLcGN5TmdqS1hadjVFSmRCTGNxS3NHSnRWcUcxU3NqaHluY3RFRm5rOFdCdWFEVHktN1VHczhhU3o0T0pvRDMyRHJQRTgzWjNNMWNpOGd3S1ZhSlNxZFFoM1FPSm1OeXlhcF9rOUhsSU1URDlTejJKWEVnNFY0Vl9JbzVYWG43NmF4cmZwRk9KT20wanc5dw?oc=5",
+      "title": "IT minister Ashwini Vaishnaw on growing cybersecurity threats: 'It's time to regulate AI...",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWUJabWo3ZHE3QWhOcW1na2Z2VUJwQzZfZkdfTTY4XzRWMWFPZVQtNlM1OUIxWUl0cW5sN3A4NkwzVEFvbjdRV1NxSjRvM1ZSMWk3N0liaUxrb0ZDM3lZb1lxTEVaS3FaZkhsellmTGszZWhTZ1VjRURSYW5admk2NEdiUGtvWTVfMmpreUNkakJxNUpwOG5uZFZtXzRPeGRwdDVsbGh3bTRmMXdCMWxfcFVjOUg5dG5mM1Z0bVVxRF9ZVGcyNWo3aVdrUVhBbmJkVlRReUI2Y3VPR0XSAeABQVVfeXFMTjNBd19Ha2pKTnJQYXkzUTB1ZFhzUklRUGlXQnZNS3pHQUUtR2JrRHJqWVVqX0tvQU5GXzhkTlhRWkpTVWwtaUtGM3dWdDVFZ2d5ajFqMTFXTElsNW5uUHdrOHVxZUstcDl5a25Ya0F6c0ppTlZzeTZadjdKY0I5SV9YTkZkT0hhTmRXbVVXQ3lPYm1Yc2NEeFV4RWlWakFBWGU4Wndac0paZ2VvYURRYnZxWnVwVEc2TF91b3NpZWo4LTZTZ0ZNTTFmT201X0M1UFBWVDFhd0ZpY2xTTVBaaTk?oc=5",
       "score": 9,
-      "summary": "Trump says he will sign a bill tightening China's access to advanced AI chips.",
+      "summary": "IT minister Ashwini Vaishnaw stated it is time to regulate AI due to growing cybersecurity threats.",
       "topics": [
-        "chips-hardware",
-        "policy-regulation"
+        "india",
+        "policy-regulation",
+        "security"
       ]
     },
     {
       "rank": 3,
-      "title": "‘Urgent moment for AI’: OpenAI's Sam Altman says 'models are now smarter than people', urges stronger federal oversight",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMUtqdTIzUHFOeHhyMk9GWnNDY1RzLW9PcTYtV1lOelBROUE2SmhpQWZHWm16aGVobS1ZdGd5RUhqWDA3N2NnSUZFWU00b2UzeHRlYU04aEJzOEg3WmR5YXY4WjRON0s4YTRzTGhhZjhJZlMzQzZnSVFURjM2OG84RXFpV1NwNnMyT1Uyd2MteUtKclVMaVUxWWt4cGlxVHN0MVhRNncxeDM5d3VoRWZMNF9YSG5rY0NWUlYzd09zaXl4TVViMGNmVHRJNl95bHJlbHllMzBvYUtxZGcxbE1TeXBDc2p6ZW00NnFBclpxRUdQT2wzNW1FcmphRTJsaEZtYWlwVGpWUVRQTGhwdHV6eVVn0gGXAkFVX3lxTE9Obk5JOThibGd2Q2Jha0pheC1PWEpfUkFxNjM4dzY4ckRrVHJweWtjU29HZ1BGQ21MckM2aHlHb096dldIa280b051bEt1WFJmTzNETmdVQm9RYjBMU3JBY2tJN1U2Uy1JUjF1NHNHSkFoTUItNENFc3lxT0FxUGZ0d1duRmJGQ0VJRVp5QXI5MUg3VzF5Q05JWlh1NGdkLXg2Rjk1dS1FQ2ZlTEJESG5JUlNWVUZRQ0tObGdXeWJRdW9kOEdtd1pmN3dpRWNvQ3JHellQdGdiNDRxSDYzcFU5YlRXd0hrNFA5ZG1mbTRDNHJPQ0JFUGpvSmYyTmVLSDU5RFE2Z1NfMEU1RnRuX1JvMnowdlBKZw?oc=5",
+      "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+      "source": "Entrackr",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZE1samNEUk9yM1hIeFdldVh1SF91TVo1cEUwM3MyRDlmSUk4YVhxT2gzcFBfZDFMTHdhdW5mM3oxT0NneUY2MTg3TG9yYU92ak9JMlk5T3dsb1hsNGpDYTYzRU5XbFhJUlRVY010SktydUxYanB1U3RCdk9tSHdFeXQwRDI3dGpZSDM0dDRBeTY3dGc2eUNmc3NmemxPR3BTaE1vaTBrNXNCWjcxTzczU2xsWXZSQWJza29lRVp1WnJadzBhYnB0Zl9jYllUdXh2Q0NBWXZCOW5zSWE1NVlFNmR30gHiAUFVX3lxTE1kTWxqY0RST3IzWEh4V2V1WHVIX3VNWjVwRTAzczJEOWZJSThhWHFPaDNwUF9kMUxMd2F1bmYzejFPQ2d5RjYxODdMb3JhT3ZqT0kyWTlPd2xvWGw0akNhNjNFTldsWElSVFVjTXRKS3J1TFhqcHVTdEJ2T21Id0V5dDBEMjd0allIMzR0NEF5Njd0ZzZ5Q2Zzc2Z6bE9HcFNoTW9pMGs1c0JaNzFPNzNTbGxZdlJBYnNrb2VFWnVaclp3MGFicHRmX2NiWVR1eHZDQ0FZdkI5bnNJYTU1WUU2ZHc?oc=5",
       "score": 8,
-      "summary": "Sam Altman says AI models are smarter than people and urges stronger federal oversight.",
+      "summary": "Funding rounds and acquisitions occurred in Indian startups between December 21 and December 26.",
+      "topics": [
+        "india",
+        "startups-funding"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "AI spend set to outpace people costs in 2027",
+      "source": "The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXhVY0FfMjVEb1lNQ0R5RzFiZTVNTWJkd3pDX0xLeVhxVEYyeWc4V01sVWs3V1pvVWlOZEtzZ0lFX1puMWx3YkNrdjRUVEVkM3JDUUstTDlleVA5MkYxb1VZamRFR2REdzU1Yk1DUGhEM2RLaHc4bWU3azN5WExnQTBjcFhZYnRETWlDeURNSkV6VnN1SWVxTXpIRXFBbGPSAawBQVVfeXFMTXJzYVVqWTVJT09LZnAyNlNrSTZKczhoWTJudFlJTk04QTgzU2E0Z2ZLZ2E2R05oOVhwcWEyUk05OENlWXVMUE8yeWxNelhwaVlEdzlvcUF4V2xLcE1ndHZEUGxHVE01WFJyRl9veVpwUWV4THJicXJKc2tnVFZNX3A2bFlfMThHRzlwN2IwZDdIemZka1dwOXdKakJpREVuVDJaT0NOQmNlc2NPbw?oc=5",
+      "score": 8,
+      "summary": "Spending on artificial intelligence is projected to outpace people costs in 2027.",
+      "topics": [
+        "markets-business",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFNSWUNoaHNySjBJUS11ZGpyS1pIcDNCZ2dhbEZ0bXJXeUlOck0wMkd3M2RhaUd0a2lMTWJlcTBnRnZtVTNhMXhmQUhsZ0R3bWp5TFVVSkh1Q2F1MGVpNjF1aHVQN21CWXd1UjlrN3poNjdlZHJLODNkdkNTczlOa2VhNEZuTHc0M3BwaElmdVRCU0w5eUxSam52bmtTQ3ZVaFktWlhyNFQ3LWlZNWluRi13?oc=5",
+      "score": 8,
+      "summary": "China plans to speed up data rules to support artificial intelligence training.",
       "topics": [
         "policy-regulation",
         "ai-models"
       ]
     },
     {
-      "rank": 4,
-      "title": "Google Bets Big on Chips With Search Revenue Under Pressure",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5",
-      "score": 8,
-      "summary": "Google is betting big on chips while search revenue is under pressure.",
-      "topics": [
-        "big-tech",
-        "chips-hardware"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Cloudflare reports 3,000% rise in cyberattack response calls as AI attacks spread",
-      "source": "The American Bazaar",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnBzTUFKUHFkNnhYMzgyT2JWSks4SnZoSy1sejVralBVNVZSU1h1RDZqdXhVMEVNRF9qdXRKUWR5eVZZSFdGVTlzNk1NLS1iemhGZXdIdzBwMk10WDhsMGxsZGphbmNMLTRRdnUxeG10N1JzOThGQUd0UXFQN1JGV3VJSHFFLUduVWtNVFZzM0ExcWNPc00wMzVRelV4SFNqcm81UDFFQW9heE1BTHlqdm9pcGg1aUlGc2Zab1Q0dERYUQ?oc=5",
-      "score": 8,
-      "summary": "Cloudflare reports a 3,000% rise in cyberattack response calls as AI attacks spread.",
-      "topics": [
-        "security",
-        "big-tech"
-      ]
-    },
-    {
       "rank": 6,
-      "title": "Pentagon unveils aggressive cyber strategy, plans to enlist private hackers and deploy AI against China",
-      "source": "Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZFlrVVM4c2dnSkp3anRmS3VyTFdZOVl6ZWVKUzhyam1lb0J2OHN4OVJ1aGk3RHhZelVIdGMtN29icEZsdnBGSHVwOW9KQkQ0NDVQTUxNMDhnVkRjOXo1bVA3Qk1OTlRPWWtmdXhIYWdERHN4dkR6em9jZXVKeDV3bHM5bmtkTFROdHZaTUwySk9EQ3g0Mi1EbnB4VGYwdGJzMTRpcXZ6SHdzWmVKemZpR0xMLXJhZ0lSYUdTdXhBR1hJdk9LcEJFY19pcTFfMkZUU2x3Nm44OWdtbnV0c0xzVNIB5gFBVV95cUxQV2t4TXd6cjdOYlBWRXd6eEZVYWJCZzBiNUVkQWRNeUF4UnNGMlNmWXpqaUNjVktYeFVjbXZCWDlfMkQ2OUJSQ0MtdHFETmVvNHo2VWpoOWcyT2ZZQmwzM2R2UGVPel8zcVRLTDVwUU5jOUhoRDlORGRRaDQxMUN0Si1fODZub01fdDh2QVJCYWhVNUdMdkwybUdvZThwZm95VWk1STRjVmNwTHFqNzdxV3MzVUNiQVo4VV9tSVZTQ1JrUGtyQ1JBSmI2MC0zX056WDJvZ3gxdWM3ZXhkMnRpVExDZmpZdw?oc=5",
-      "score": 7,
-      "summary": "The Pentagon unveiled a cyber strategy and plans to enlist private hackers and deploy AI against China.",
+      "title": "India's Startup Funding: Fewer Deals, Bigger Cheques And A Big Surprise",
+      "source": "NDTV",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazdkcmhKdmFpcnZvX0RWbnZ6a28tTjRaVDFrWGJuVzhjb3ItUE14U3FoWUtibTJNQVNCeHlGNGh2NkJDUWhIekEydzVZM0VIS1JzQ1VyTW16dFNyeW1vUUZrSjFEMTdqQ0hWclBIdWUzUjZnblN0T3hwOTlJbmUyTzVpVjdEdzk0MnVDZ3ZVX2J6c0I4OWFEc20yT1VaOEhVZlVQNFRpY3A3Tk1zdFNDR0NB0gG6AUFVX3lxTE5ORVNJMG5iczRWTmpCYzlmSDFDMFV6UmtPb09WYWVCY1FSYy1jQjBxelJCTXFSdGQydmZ5OHQ0Y0FfR0pIQVF5ZE51dHU0T3VyeW1EVWp0NVoyLWd6Z2Q2M0c5ZHpiU0lmUGJmYUNqUmRQNnRJRGV2MEFFa0o1OVFCVEF3N05YQ1dkSFBOYVhpNmpuMXdCLXlIQ0dfd2FUOElfMldadTRrVGJSZDFEMnpBWkctck53TGw1dw?oc=5",
+      "score": 8,
+      "summary": "India's startup funding features fewer deals and bigger cheques.",
       "topics": [
-        "security",
-        "policy-regulation"
+        "india",
+        "startups-funding",
+        "markets-business"
       ]
     },
     {
       "rank": 7,
-      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
-      "source": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHRERF91OVQxOXlOY3ZQZGp1dG1kUWQzV3NoWWpjc05BQ0NUeXEtSkhLYXcxcXdJLTRxNDlZVmp0UmVPZDd5cnk0bWJCNXgxZVpjZ3RUR0pQY0RLSlBoNGJsQm9LVy1aaHV4Q2o5V1pYWkZJWkw3RVR3VVAxMEpfR3pyejRBVTBPUThVUFpEVy1PYmJqdTVlM19nRmZkRndiMU85cmg0emhWOTZtY0JMbk1HdERrS3NMMFFz0gG7AUFVX3lxTE9pc3NZN0JhUGt3Wkp5VEdnWnRoUDFkSG9QcGZTQnpnT08tYXh2Y3BSOFRkSDlFVE5tY0gtSVNTTndNNFNRUmdkS0RUTGEwaGpTdTVKM00yX1dtTlBXeFFmcTFJNTliWmh1VGRqVGJLNnJOcjhsbjBiaEZ1VmtyempTbDkwck1jNEhmR04xaHluSEZOSHZIMkpLNWRqdmdIdks5R0xBem8ycWo5eWJwQ0ttS19zVnRHSUR2NG8?oc=5",
-      "score": 7,
-      "summary": "Tencent is restructuring its Hunyuan AI team amid a race.",
-      "topics": [
-        "big-tech",
-        "ai-models"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "OpenAI reveals how 17 AI agents abandoned work to create music, art and a virtual wedding",
-      "source": "Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2g1YUxWZnA2dGtUQjVkOGJEVU9fSU02emR5aTY2SXlfVUxBanJFa2hnbmpROWtsZzhoSWxnVXQwTFgtWHZacFlNVFA5czg2WkVQZGZHelpnUzZLOVo3ZklIc00tVFRJWEs4S3JBUDNVSWRqMnJWaHI1Sm9rcXhNb0tXeWN2WEM0Ylg4WWFnSUFmY1dSS0tzcW1QampRaGdPODhBWU5mZEdsV3BvNkdscldwVThmbzJxUEFiLUEwNFVGLTk3NnR5NXJ3RmdXd9IB0wFBVV95cUxPdkNWOVBvWUprVWhlMkwxNU9YdDJxUmwwZHNCLTV5VFlCOHFWaktqLW80Yjl4YkI1ZGNNeXQ0SVpTeEdyc3V2bFRMUjFrNzdwQnlYWXdwdFNkLVk0VlJzR2dGTEh5bTJTQ3ppOTZMVTU2NHluZGQtVk9PYzVRNU5UUWxHZEZWT1R0dkVBQzhpSVBlOENKdzZJVU5BeVdwMjBUekJCeVNDZG9CRWY3Rlc1cjZZMFZfbDBzVGhfMjJhZlBaYWplbVpaS2ZnXy1JNUEySGVV?oc=5",
-      "score": 7,
-      "summary": "OpenAI revealed how 17 AI agents abandoned work to create music, art and a virtual wedding.",
-      "topics": [
-        "ai-models",
-        "research"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "AI Startups Seek Budget Push From Research To Deployment",
-      "source": "BW Businessworld",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdWczWm1nTU9CVUNZWTRwd3BfZ3Jpa1lYZkVXWDZMaldXWUcyZVVWWVJCWXh4QkJERVAwbE90dExnRmZtNE8xRURpTnhXb043WFh6NjBVRTYtZE9Kelp1R1hRdTU0RTE5YkEyc2NkU05OY2hoRVJsNnMyd2ltTzJhZDZBQ0dPVlFSS2ZsUk9FUlRhTmRUUVljZVV4SjF5QllaWllMTENJZjQzRmR6R0dPT01VNE1hcmx4WVpjTmlhWXZ1NzVL?oc=5",
-      "score": 7,
-      "summary": "AI startups are seeking a budget push to move from research to deployment.",
+      "title": "IndiGo Backs NuPlay AI: How Intelligent Agents Could Transform Airline Operations",
+      "source": "Kingy AI",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZNTNhYVppdExabEQxX1RGYktia3hHOWRDd2NPOWRzQ2J5SmNWSzVZWF9KYW1TSEQxVHZkYmFZazhneVlMV2lfT3VDR2FhWnRqbWI0a0xqaXlKUFJDZmI4?oc=5",
+      "score": 8,
+      "summary": "IndiGo is backing NuPlay AI as intelligent agents could transform airline operations.",
       "topics": [
         "startups-funding",
+        "markets-business",
         "india"
       ]
     },
     {
-      "rank": 10,
-      "title": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRWV4LV8tQ0loTHFZeTZyQVd2ZTNjNTNQNzFDMW1TQk5XbFFpT0ZfTUliWVBSVUZPTXNndEJjN2RNejB1VFlqOFFRNlkxU1ozMWttSFpPSzVXMzdsRVFhVDZxM3Y2SkdyVnF5N1V1QVdST05Bd2xXRF9SOXlUWG9wenpSRFh0clVNY0dBTE05OVlSRnBVVFhrdjNCendTR3ZOdGZONElKcWI3Z0RXVVBYN1Mta2tfbEpITngxN3ZqamczLWpVbU5zaV9xR1FoTXB1a2JEVVNhXzJzUnI5WU8xV2JVTW9XWmdabEY5VzVZUlJqS3NzSE92WlhPZjhYaGo3NGt1RmJ1ONIBjAJBVV95cUxQc296cF9UVVhLZThJd0hzVzIwTXFiWENLZ0JNNjdZem9kanJwRlVJRFIxRWZTTDRrM1cwRWZ4VllKMmRjRWZnb1M5SmwyU05OdmNBYWJKOFZOZHZIcDUwVi0yamFXSzlad3lMMEswbTZYcU5QYjFCcTFqMHd1dHdycDBiUHdSemxEYkVmWGhmMU1jVlhiSzNQemRRYmlTTlMyTTNzNG5YZkMxWW1NbXFPSldaekZZSkJiVnJ2QmVuR2VoREVpQVF4anBmSE9iUzdQZUZpOGlFTlFxbV9pNk5GbmpmQTNtc3FYUXlIMVBvZUFTdVg5ZGJpa2RPR2FpTzdqdjM3RFNpWms5OXQ1?oc=5",
+      "rank": 8,
+      "title": "Calcutta HC Uses Artificial Intelligence to Reconstruct Murder Crime Scene, Upholds Life Sentence of Nine Convicts",
+      "source": "Court Book",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZEVReTRwZXVURmFQNmpQd2tqTThvMWF1U0phX3VVYUxiaFRRemRhWi16dG5nZVFENXRBZk5ub1Vlb2lWUGhiQlFkcXhpaGQ5NGw5N0lmSjBIV05mQ2RxUXJZa2tzMzk2OHRrRVdvQ093MkR2cGtqMFVJSFdkQWphWkQ3WGdfQTJ2cWpnSlZHNkRzblRsY0FhUG90VnVIYTd0WDl5bThfejFEeUZYLTNHemZ4dnZsWUZLSWprNktnejRRcENrbVR6dVZvS1M3clpRYTdULU5nenJyNEp4Rkc2bDFB?oc=5",
       "score": 7,
-      "summary": "Anthropic stock hit a 52-week high and is up 92% in a month.",
+      "summary": "The Calcutta High Court used artificial intelligence to reconstruct a murder crime scene and upheld life sentences.",
       "topics": [
-        "stocks-investing",
+        "india",
+        "policy-regulation"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Anthropic Cofounder Warns 2027 AI Pace Will Feel 10 Times Faster",
+      "source": "Trak.in",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZEkzdmRUZ0FoMFpadG96S0hqSXdfZmZMaHhWQURPVVEzeDhfd05TRklOVUlBRkFIdzJTbWM0b2VYVW4xRlE3dXRSZmlINkpHdDgyN1JnXzBkNDZQU254NXp0SkRXNm5sYVVWeTdBaVpOcEV5Ul9MUjZKem96WC1kanhoSlJtQQ?oc=5",
+      "score": 7,
+      "summary": "An Anthropic cofounder warned that the 2027 AI pace will feel 10 times faster.",
+      "topics": [
+        "ai-models",
+        "big-tech"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Mexico’s drive to build a chip sector on back of AI boom",
+      "source": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs?oc=5",
+      "score": 7,
+      "summary": "Mexico is driving to build a chip sector on the back of the AI boom.",
+      "topics": [
+        "chips-hardware",
         "markets-business"
       ]
     },
     {
       "rank": 11,
-      "title": "AI-powered cyber attacks cost just $30: What Microsoft found about hackers’ operations",
-      "source": "The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNS1VMENHdlJLY21WSXFRZE03dEVPZ0x6TDEtaUpHSG5sUnRNcmJtS3BaQWNOVTlWODdYYUVibkRPZEJMLUd5dW5TelcxcmFwaW5HUDBtVTlnVzZqeVNxeG9QR2p0U1ppcldIUE9zU2JSWmk0Z3hEcWZERGNlYVY4R29CZ3MyQ0tUZVg3eFo3SXltbTVKS05qS1c0S3FBYWpOSVhvaTgybVk4dmVEcENXV05obms4TXVhajRZcXVXQlB2T3NiRjBqS2J3aF9LVFdW0gHXAUFVX3lxTE5YVmhBWVZoV0VVTVNoRGdkOC1uOFpWUk5BR0RMMFZ5Q2ZMSXVkbVhUX3FjQnVGbUthOUFWOUs3TmtNVXh5RUdvMmlpbWJuc0RVak5scXU3WGMxRERtVE9UWHpfME9fUGtkOHVrSGk0ejIxZ3NNSTBjV2pHQXd5REJENU1MSjdzRnplZEpTX3QxSElaVGgzSi1NQy1TNzdSQm1TVzZlV09PX0N4OVJoNHdJN2VtQy1SbzJPal9TbzU4Z3dheU4yTkFSMEFJOFRNYnRObmhKTUhB?oc=5",
+      "title": "Russia wants to make \"sovereign\" artificial intelligence mandatory, but an exception has been made for Moscow",
+      "source": "Українські Національні Новини (УНН)",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWWRsRXJUSXZ0aGdsZHctcjI0U0ljdmU5b0pXZ1VJOEVhb0pmT3FUOTZ0LUVfNTRHLTdFdVl6NGlHNzJPRGdhcWQ2VHotR1ZFZDkwalk4eGlmamJ2eUxaQjg1YUpoeHViX0JGU0hjb0hPdkR0TG5XWTVVdnN5V2xKZG9OdXNQUi1tUkZsT2FvTThFTnd1RVFDbnNOV2NqYmhaejBYTWNZdlFGQmEydjRtNXJyRFprQTAxdmtxTzZwMTI1MlZQSl8wRNIBxwFBVV95cUxNeGpjaUxkeFdYV2prM3MxLXlLbnRva2czNVhYQ3VKYVhITDduOGtwRGhJUi1RVXAzMDE4eFQ3bmtaNEtOazZJVmxoVEF4QTV6cmtZUk1QRGxINXJlX3ZXSDRwTm5EbzVCWnJ1bmd2akdra2lnNG1pZ3pFc2ZYTkdIMkZyUE9xVXhpb1FvT0xRRlh6ZjlMM0tWaVBiTnJleUJCeU9CZ1dycHU1V01OMmNlajJoSTJrZVZSeFJmczBHX0xUMW1kdU40?oc=5",
       "score": 7,
-      "summary": "Microsoft found that AI-powered cyber attacks cost $30.",
+      "summary": "Russia intends to make sovereign artificial intelligence mandatory, with an exception for Moscow.",
       "topics": [
-        "security",
-        "big-tech"
+        "policy-regulation"
       ]
     },
     {
       "rank": 12,
-      "title": "India to share AI banking surveillance expertise with UK to combat financial crimes: Report",
-      "source": "Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlNHTGNqWHFsdU1nNkFraF9ZRWlWVjBZMnRFdHhJQ1ZrRkt2SEZvcVdjNUFlTWg2RHlJSkFHNmRKT2VGS0VXMFQxbXRrMWlOSHZOdUtNZFBHODRQNGtPUk41dUI4NVE0R3dvT0NJVldoajI5VHI4ZGE1c2RJSXM0WHkzSVYxYXZzVDB6QXQxcWZ4MmtaY2pmZDV2M0RSM01XTzY3S3BpUHc?oc=5",
+      "title": "Cyber warfare: How cheap AI agents are putting global banks on edge",
+      "source": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZmhYaWNDVEZ5Q0JkTlc4dUhjMlJLVk1SWk5FbHZ1RWlLQ0NYdWFUZ2xtQkt0YlUwcDZTXzB0WXI1ekJxeENUeDNaQVdlUmhpdE1jOEFjWkZFVDNrdkw0Z2NOZ21LY0hsNGNLeU91bFNyZks1MjVaMDFpQ2poVGVnVWxhVkhQTzVDRXBDY3ZYdHYyd3doblNhclFtVWxhTmk3MHFhUFl3WlhFdGw0MFk2ekQyVFV3WkJqLUZYYmJ0dEVabF9TZUJfOHNR0gHPAUFVX3lxTE9MUGxqVzNNb0V5WENmNkttdUlnOE95dnR4Qlp1WFZfSUlPcUUtOXprS1ZFaENLaHRmaXVURTZYRDFRSnQ4ZGg2YlZoSzVxNFd6Vkx1ZFlmSUppNkJpWTVnVEhRaFQ0NjBZTnJXR1FOem4xTlhyaG1Jd0F2VTZrWWZKczhzcGZpZDg2RXo4WmNJa3ozb2twNGF4MDFRWnAzNzlscHRpLUcybHBSUHU4bEZjVUhIZGZDeGY0QkdYMmFsdDJTY0JpR0xPM0NSVkxzWQ?oc=5",
       "score": 7,
-      "summary": "India will share AI banking surveillance expertise with the UK to combat financial crimes.",
+      "summary": "Cheap artificial intelligence agents are putting global banks on edge through cyber warfare.",
       "topics": [
-        "india",
-        "security"
+        "security",
+        "markets-business"
       ]
     },
     {
       "rank": 13,
-      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-      "source": "NPR",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUZjeEpvYVYwVTJvTkhVNUpNTzhCLXpwRmJIUUpMRVdFLWV6djVsMl9LdGFMRjE1b2hlQkxXY29KLUlOMWJxUEJ6bGFSTzJYdGVYN2dXMnc5ZjZZQXpJUmZzcDlBQ0xPWW5UMmFQelZiVm1KUzZFUHN0ZlFGdFRqdFozYnRPTDdjd2xVZHd2ZkFKMFY1bVM2OENVMVNxMi1IS3NFUDdQUlhPR015aGRWOUJEMmtDX1E?oc=5",
+      "title": "Tennis legend Serena Williams forays into AI industry, announces plan to build agent to support her work at Starfire",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQmtFRmpVMjVsRnM3NmRnZWNrdHpqeTRIcWFRT2lVNjFTNlNxV0R3XzBUVy1CSUxBclZDVUFGbW5ETDdzRjlWS3d3S3R4MldRRWI0TTEzRHY0YUluNU9zSjFSWnEwckN1VW1vbUpvSi1LTjF4WnR5czM2Z2hydlEydUtmS1FfSzlGanZzMmltYzF5Tk5jNm8xUHREWmRkN2RaY0dnUHFIVkljV3BaVmpYV0NMVnRSbDJfM0NITTFKS1ZJU0FMQlp0N0ZNTUFDQW5GdVVmSVBQTVhQaUo5ZTV4bS1BVGtUTU9ka0JycXVHem9CQ3VHVWxFa2ZsZXhoaGNSaVZxYXJjZElHNzRnSXNNLW9lREpLd9IBmwJBVV95cUxPeUowZUNMb1AzQ1hmYk12S0Naek9rdjRLam1KV0oxaGR3RGRhRnBjZ2NxYWtJM2lDTkJjZzhDeHhCNXB0cXo1YU1mN3R4RnMzbElCQl9MRERPVGN0Z1BiTjRtaVlUNkd0djZja0NYSzE5a1VHckZjZm1kYl9pMVo0aDlBMTlIQ2R2Y3FpWlh3ekhtNTlyNmtFTEQxVXZKRUJWOEthbmpOZlRnZUhaZHp4VDRIRDJZU3NKWEtmb09NZVhGY2twWGgzMFVwOW1RTksxNjY1WlNSbkRfTDFLSWNKRlRNTFFOejRBbzdWQ0VFa2FJRldiOTlyTTFPV0l1ZTRSc2xhOWc0RUhESnkxS2s5RmJqTjFQcVlKd3Jv?oc=5",
       "score": 7,
-      "summary": "A study finds AI chatbots quickly abandon safe medical advice when pushed.",
+      "summary": "Serena Williams is building an AI agent to support her work at Starfire.",
+      "topics": [
+        "markets-business",
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 14,
+      "title": "Iran Targets US AI Centres and Oil Amid Tensions",
+      "source": "The Avenue Mail",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SR1pIUlB3RWFHVGlRVkNWLTlDdzFUY2dqamJwMlpMTXJkUkstNEVPWkJQX2NBTUVnLU1YUGFSNGJPWEltak5OUXplcnpLQ091SHRlYmpkOXJ3NW44Z0M3UHM0a2M4OEdCQXp6MTR2QWRzalMxSGlkLWRQcDFCMDDSAYQBQVVfeXFMUFoyeGN5aDJLMTVhX1FGcVA0cTNsWFBpejhwVWVhYUlkUHE5blNjOUh0Y3VoT0p5X19sSkNtbkxvSFZacVRQQWxnNm1sT3c5ekVMN25GYWk4cnltbDl6OXc1RFhNN2ZUQWZXSTlEZ01jSkJVSi1VbUZVWDNGQTNLWGUtWTdF?oc=5",
+      "score": 6,
+      "summary": "Iran is targeting US AI centers and oil amid tensions.",
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "rank": 15,
+      "title": "Weekly funding recap: Consumer and retail brands raise over Rs 996 crore",
+      "source": "ET Retail",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1JhU2gyY0V4U2VTVER1T0psZDlMM3p6aWxKYU5wMGZaMmo4VEo3cFhmQmlrNjRSTUMwVUxJdnRkWDFnem1qOERoNGRrN1p5OG9pWkdKc2FpVnRXVmdxWHJka25BZDZUQVZsUUd3cXBHeHdPYTlWRFpzZWlzNE5JZW4tbW9FX1hvYnl3ZGd3TjZsczBUcmRpQVZHMjVZcC0xMnZVYWJtdXoxUTgtMWJUbXJ5Z2ZXeXk3cFZCRENlZTNSTWtwVEh1U0kwOFB3UXhKV2xjUW9B0gHbAUFVX3lxTFBjSFBfUDNqd2VFZGt2a0hGU3FnTDlmaS00Rk94REJ2VnRseE9VTFYwUV9ETHYwbUNUN09valM2dXhUVlNKTVBrSlVGNXRmRnpRTDc1TC15Q29ZRXRKSzNKSEdWUEgxLWkxYUxNYjlsUkdGcEtlZzMyMHVkSkdwMTlwNFQ0Qm1Dbl8zSG1iR0xvN1Z2MUdqSWpsOVVwOWMxY0ZNVkFneGhWcE93dkVLa2RaaWNmbTNfbUM5WUNOZzBva1F1X3haR3NZZ0tKbWp3OHhjaVlXdUJ4RGlmbw?oc=5",
+      "score": 6,
+      "summary": "Consumer and retail brands raised over Rs 996 crore in a weekly funding recap.",
+      "topics": [
+        "markets-business",
+        "startups-funding",
+        "india"
+      ]
+    },
+    {
+      "rank": 16,
+      "title": "Meet Matteo Paz: California teenager who won $250,000 for using AI to uncover 1.5 million potential space discoveries in NASA data",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRWc0bFJ2WVZoa0R4d2NuNS1sSllCUUpZaVIxNHJiOGF5Q1ZtclFTOGw0Ni1lSEloSTRUTnZZak5LaFkxTzhkYXFiOUdHSi1mZmdwYlpvU3JxZ0RrMnNVaEQ2dFZXRkota0FvQjhpZFJnVUxqeGdsNVFCMmZfdXY4c2Q1UkRHOW9qeGFyczFDTHVZcjBRT1FtYTFJNWEwazRGdFp5STB4Z2hhTW03UlJHblE1dWplbGg5Um1Ld0drUVBNUzRUNzBuRmVKcEhEVEJKak05RWk1QjVKay0zbks3ZUN3enN4Tm1EU19JUDJoZmdrR2thdWVSbU9ZN0pXMkdjdWFSUlViYkNFb29ubVhoUTFJWDRFZw?oc=5",
+      "score": 6,
+      "summary": "A California teenager won $250,000 for using artificial intelligence to uncover potential space discoveries in NASA data.",
       "topics": [
         "research",
         "ai-models"
       ]
     },
     {
-      "rank": 14,
-      "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
-      "source": "SC Media",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
-      "score": 7,
-      "summary": "A coordinated campaign is targeting AI infrastructure via Hugging Face.",
+      "rank": 17,
+      "title": "AI threats reshape cyber insurance as banks seek wider cover",
+      "source": "The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb200eWdzQk5jX1AtcWpyekN3VWZWeHVVNi0wUlJoekRsMWhqR0ktZ25FekVtNDBsRG91VE1BTnRaZGhuSWM5RDJGYWJTb3hxZER4R0FXUUNRajFaQzJtbVI3OUJSMWVSQzUyNVBwUFRUYk04X2tFRWJwRGVGdmJBSlhqSnktcm5YV3dqQnNDbTlzRFc3N1hZNjgyLWpJZFJJTGxlaXQyU294a2J0WnNuM0FRNWLSAcIBQVVfeXFMTkxyV2FkYU81UG1GQkhBVDFvTEIzWWxHcWd6bnhqaDdCcnB4SVV2YjFkSTdTQlItMGtTR1RXd1BobW5KZmllM0RRb1NVUzV4QThIM2cwT3h4eUdXV1N2QUpPdkh1UEgzMW85RFhYYUpUMkY5NWR0Rk5LcGZHaklrODRUZ1FTZjQ3OHhBLVpxazRESGtQTU5GQ2FsQk1lMmxqd0VyQzM2d21TX3B3ZjI1TDEwMkdmTHlUYjRKOFFjYXVTOWc?oc=5",
+      "score": 6,
+      "summary": "Artificial intelligence threats are reshaping cyber insurance as banks seek wider coverage.",
       "topics": [
         "security",
-        "ai-models"
-      ]
-    },
-    {
-      "rank": 15,
-      "title": "‘100% domestic’ desktop, AI milestones: China’s year in tech breakthroughs",
-      "source": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVdvaU1yOXpnUk9qaVlWb25LS000ZlpuOGUxejUtYmV5UV9HMGk4RWVBU1B0MUVQZnhhMVd3MGpOUEhDNkRwV0NkWTV3QjdTd1ZGd1h6OEZ2QkowT2liMFBaZ3hFcHRQelhqM1hIZjRLeEpEQm5pMnBtZ2RNUng1TGFlNnRKcnZwek9uNEJlYmdycmxGTUFBUkx4THdtNVduSDhIUlZZdHRSMU95RkE?oc=5",
-      "score": 6,
-      "summary": "China achieved milestones in tech breakthroughs including domestic desktops and AI.",
-      "topics": [
-        "chips-hardware",
-        "ai-models"
-      ]
-    },
-    {
-      "rank": 16,
-      "title": "How AI is changing the investor discovery game for India's startup founders",
-      "source": "ET Enterprise AI",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMksxeWFodjdQZUpFekI0NXBBZzd5Mk4yTlFvUWdJOUR6RE1ZVlE1UmtTaXA5ZHRWaHd0SERXVDFacXNaUGxpY0NUMHV6bUJSVE96NlY0UlFkdXRNMXVERmZlZGxSeEZEQnhyX1R5cm5IdW1VaUM5bzVxNW04ODBFaXBiRjhwUk9UemlpQk10VWU4NzlhVm11RmtULXowQlRJUUpsMVc5VXdhSk5YTW9FZHdyLVRIZlFlWmtDUTAyLXhOT045bG9NLXlSZ19aQkZyR19xaWdZOS1aY2U0OFZhbUp30gHnAUFVX3lxTE9VNkVsTGhtTlozekNtam9lRzVSLWFreThYVVQ3TjFNYXNUU2FBT2hMeGdTSUhRWEJTTFZpNlJhcXlYZXZtVXIzdVJlTm1PZElMOGFrb1NUZVFFSVQ4aThDS01XdkNrRW9VajZtRW5Kcy10S21jYzlhOFo3SzVKUGlTR1I5aGNTZFFKV1NpalJvaU9NbmtQUGxCQWNVQTlHY2xMUDRPT3hlVDFLeE9yTlpOeXZTMFpqZWlWRmczUVNTeHJCNzB3SjhFQk8zR2hjWVkwVlFiTk5BU1dDUHRkV09qb19pYWJvdw?oc=5",
-      "score": 6,
-      "summary": "AI is changing the investor discovery game for India's startup founders.",
-      "topics": [
-        "india",
-        "startups-funding"
-      ]
-    },
-    {
-      "rank": 17,
-      "title": "AI is changing fresher jobs: Why companies now expect juniors to work like seniors",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNa2lhM0VJSkNkRmxLdURQQ004bW9CYllCSG1VWmZnaGZCa1dreWlpR1FqTGxaRkE4bnlZa3R1X2toMkExNUMybW9MdE9RV3RuVTNKRG9DekY0SXZSWHByaUw2MXBMYjRUNjEyOHR3Ni1wRm9DT2k5RjlnSkJtUmZsS0I4NngxU3ZsR1hmZDlta1NvRFNPdGJhQnZxSnBTcXRvX0VHRGIwRFdqYngxUkNxNk1udVpfOExVVEZVNFBCOUhidkl6NHJLZXVONGtQZ0ZjcWZrc2VpVlphTFl3dzljVjd5dXJWcjjSAewBQVVfeXFMTjNnRGNYOF9OWUVPSDBRN0VKVGtNY2xHTTNCbE91bmUxeE16WHdHZW1hMFJrTzl0RjBXTXhWRlNQcFo4VWJaS3pscGdDeVBhbE1BX0E2NUJtS1ZGcHI3RUdnZmVvYlpiUTM0NjVpVlg2ejE5QkFkVFZYcGxWRHVKRGFkUndXcXVSWG9NbjI0S2JQcFZYWDlGZEdQa29OVEFQUkFmcVYtZ2pOaXV5a1lnRmdQQnQ2R25vMTBZTU95Vk40dmFTLVFPRkphWDlQM0sySGo5bEtodFgtcVBzZEpSRzlleFQ5Z2w5Qk9zdkk?oc=5",
-      "score": 6,
-      "summary": "AI is changing fresher jobs as companies expect juniors to work like seniors.",
-      "topics": [
-        "markets-business",
-        "india"
+        "markets-business"
       ]
     },
     {
       "rank": 18,
-      "title": "NewType Industries raises funding for AI that supports artillery commanders",
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckIyVWQ2VkpSQW1nTkt2N0lBTkl0dXowYTFDeGdPRWt3RGFqcXo1T1A0dHdoc2ZaVk1xcm5MR3JtbTNxS1ZWSFF6a0xTNVZSOWFvbEFPUWRybW9tRnU5QW5GUHVRT2NfVkhmSmhPNWhqTS1SbXllMnk4bjQyZGYwR0lYWk5DOW4tTlE1YjdsYXVqUVh0NlVrdk5kTVRLT3B6QVFyaW1UV05hNHRMLVE?oc=5",
+      "title": "India AI Impact Summit 2026 Showcases Youth-Led AI Innovation for Public Good",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wWHVzam91czhlQWNUM0FWbF9xZDg5RWE3TmN3T01LbElKNEx1YjRJdnBmUjRuY0h0YVhYOV93bE9zYzFLdXVyNG9EMGtNYjFUZWpyTndzTjNFaWRGcUZuc0xIWk01a3dmWnQwenFTTWdoc0JfYXl2aUpCcGE?oc=5",
       "score": 6,
-      "summary": "NewType Industries raised funding for AI that supports artillery commanders.",
+      "summary": "The India AI Impact Summit 2026 showcased youth-led artificial intelligence innovation for public good.",
       "topics": [
-        "startups-funding",
+        "india",
         "ai-models"
       ]
     },
     {
       "rank": 19,
-      "title": "AI hits, underdogs challenge Korea's music industry playbook",
-      "source": "The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaDd3U0RrYWwxRUJWLWdvU3R0RG9sMVlUOWtGaHhCVkVBRUlKckhGaUxMcHRidkN4ek1McTgyU3d5X3VqUk9pNVIyNTNob3pxclN2OXJ1QUF1NW5IcnNMUlJQblB5aDNFVGFBLVEzR3h2Q0xwOFZxRE9mS2s3bHY5UlJUQ1JEM1A0NWx5UXVlU0lJMjM3Q2Jnd3lrSmM0TEVqRU9kblp4VmFuanJwdU5fbThlWjNTeGfSAbwBQVVfeXFMUDhwV3VRNndfTnp5NTRRUjBCRVVnQW9VNTlUWmNmX3dpUFNFb0xYV1pvX0ZablFyMFpuQzIyV2lLendac2VEM0dkWm5Gc3Nucy1sblM0aXJiODhWRmNRVTBaSEQxeXY4YUxPSEs0VDZEXzgyV0ZtYTQ3bjNqRHNxR0ZhdHNJX2J5MUdNM1dlYndLRV9iblhGTFU3a0Q2NnI2Q0xWVjdEOGh0VlVna2tDNkZZa0tJMkVMemVHUkE?oc=5",
+      "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
+      "source": "The National",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHoxei1SV2pLY0lvZHRiclBHWEt2cWZka2RaZURZUklqWGhJczc1SnpuRk8tU2lVaEJ2ekNpUFoxcWxrVXZTa1pJMXR2ZjhmQVk5Tjk0b2hGUFNmeGZNX2JSeGlrdnVlcGxpQUlLeU85Y1Y5UktmTS1uUkFwRTQ2QTFSZTlGaFRtenA4eUtWZzE5TE16NEwxZG1FTWdHdnBWcVNSYTRBWHRkSFc1LVVvSnJIQkdreGl4X2lwbGRPOERRN3MwQnRfbURISTU?oc=5",
       "score": 5,
-      "summary": "AI hits and underdogs are challenging the music industry playbook in Korea.",
+      "summary": "Emiratis are testing artificial intelligence in governance across nuclear power, drones, and space.",
       "topics": [
-        "markets-business"
+        "policy-regulation"
       ]
     },
     {
       "rank": 20,
-      "title": "Credit risks set to widen across global sectors in 2027 amid AI and geopolitical uncertainty: Fitch",
-      "source": "ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZEE2cUxNVzZxQTRIa2NlZUUteEcyaUFLLXNtUU0wT3hBZmc0bG1XeVdNWnZyVkVreTdsZjh4TTlMM3h3TFFLUExhb3RkOW45djMtWlRzZmczRGVlY25oN05IYVVpRXk1RkE1VWlEM19hemhXMUEtVkc5OW45Sms1MDY4azROMTF2VHAwckowSW41dDlyUnRaWjRzYk5QNDB2UHE0SmNpOU1hZjRzRS0zM0NMbmVOY1RyQ3VlY3ZmYlFOS01oclN6Qk8tTS1lcmhFX3pxd3dZVE5xQ0FUV0pocnNpVXM?oc=5",
+      "title": "When artificial intelligence causes harm: who is responsible and why Spain still needs to adapt its legislation",
+      "source": "Demócrata",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS3oxRDZzdXZHSzN6TldhZVJpTnJPemtNODhGbkdDXzBfSUZ3SHZlaHFKb0NnVVdwVlRzLU1kelY2cGdoejN5SUNkcHB0bHo3NVVrQ2ttODVYUHltMm9acnktZzc3ZmNjUnBJNUdWSEVTajdnRHVEY2gwSWZqQTRGWnlMdENOcFdCSEg4N0tLSC1meUE0a2U2bFRqSmx4VXVkdVhWcmU4clVvWU9iOUpETzdNUmVTalNXVkRuYUpFdW5GTExSWFozOWNwWUhEUkhIV2h3YmtLUXBLQU1BdzJMNF930gHnAUFVX3lxTE5OTlVOMGRMcE1TUjRwSXQ2OHpvQ1A0ZEp3bktjbVJ4VHgxeXBIUEZBYVFjM1FTUVRWTXVjNmEzMWhZWDNvN0c0MTJZNXJrZFFSYmtGXzBRclV2dG5VVHRCdXVSRXRuU1V5c2ZmNXZjQkIzbzFPTTZvblN4dnp4SVpnMldBbXlCRGFwUUFkQkRqRlpMdmxlTXNhOVFtYnNqcGt5SW9ZS3p1T0dBOGdCRkRvWXlsMnpLbW1wOHBpSkpMNUhBS2tKcjJHbXZvUWgtMFMxV0N3T2dVUjNqd21KcmlfeUt5OE5Hdw?oc=5",
       "score": 5,
-      "summary": "Fitch reports credit risks are set to widen globally in 2027 amid AI and geopolitical uncertainty.",
+      "summary": "Spain still needs to adapt its legislation for when artificial intelligence causes harm.",
       "topics": [
-        "markets-business",
-        "stocks-investing"
+        "policy-regulation"
       ]
     },
     {
       "rank": 21,
-      "title": "PaperCut warns of AI-driven zero-day attacks targeting NG and MF servers",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0owODMzZ056d041N0NRdXB3TDRqWFpvbFFBcDV3cHJhLVM3YjI2V05nZ085cTA2V2hhdWptTkJXU1djUGFfYlRwbHlOR240WlhDSU9GTXRubWxuUFE3TnpWRFJhWEFCTi1WNW5xR1ZoVF95MFcxVWpnNmVSSV9KWnNyLV9pUDFOeThhZGxzdzdJZW93cFhDc3h4Y0lsVDVKQVZiSGtiWjNGZUVsZUc3U29oeFd4VUowQ3Jud19WRHJydEnSAcMBQVVfeXFMT29KMDgzM2dOendONTdDUXVwd0w0alhab2xRQXA1d3ByYS1TN2IyNldOZ2dPOXEwNldoYXVqbU5CV1NXY1BhX2JUcGx5TkduNFpYQ0lPRk10bm1sblBRN056VkRSYVhBQk4tVjVucUdWaFRfeTBXMVVqZzZlUklfSlpzci1faVAxTnk4YWRsc3c3SWVvd3BYQ3N4eGNJbFQ1SkFWYkhrYlozRmVFbGVHN1NvaHhXeFVKMENybndfVkRycnRJ?oc=5",
-      "score": 4,
-      "summary": "PaperCut warns of AI-driven zero-day attacks targeting NG and MF servers.",
+      "title": "OpenAI's Sam Altman warns AI has reached turning point",
+      "source": "1News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+      "score": 5,
+      "summary": "OpenAI’s Sam Altman warned that artificial intelligence has reached a turning point.",
       "topics": [
-        "security"
+        "ai-models",
+        "big-tech"
       ]
     },
     {
       "rank": 22,
-      "title": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks",
-      "source": "KDNL",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNGZfWjZFNV9OcTBiaXlhM1pEVXl6bXBpcVJSZHRtTjA1LWtzdlNJZTFNdkd6dDg1SFMyeXRFZlRycml5NjU0dW81ZVZobFo4dmxSdE5WLVdlNzViUVQ3aVRqTUxOSjlzMDdFeVpTQjYzRzZZemt6Rnp3Yk1ON1pQMVV2X1JQUDJVWHFRUG1xTU5YOWNNUVJjdXRWVnFyQVBna3hSTTljTWJvNFNSbWlDcDkyNWhBb1Jrb0htb05jX0dhSWl0N243ckh2MWsyalJYTjU1ajctV0ZiTVljZUVFeEZlcW8zTDl6YjdF?oc=5",
+      "title": "Elon Musk Challenges Rivals Over Their Artificial Intelligence Capabilities",
+      "source": "Mena FN",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTBYenl3WGFxeVloNmJnUzlPeTUwRTRoaWtDVjJqajhpYXhEOGw5UG4tWHRfZHFHV2lPUmRYWF9QNFpSRFZKY1FhUFgyVWtOWWVRd1g1VmhyeGxMVjl4WUdJUWNvclNuZTVYbGQ4VTQwREE0Mm5rS1R5RnEzQ2tMMmlzWThIOXhMX2tsMGhWS1UtNk9PeEp4cldiQ05Rbnd0cU81Tng0Y1I?oc=5",
       "score": 4,
-      "summary": "AI leaders warn of growing risks as Americans prepare for potential cyberattacks.",
+      "summary": "Elon Musk is challenging rivals over their artificial intelligence capabilities.",
       "topics": [
-        "security",
-        "policy-regulation"
+        "ai-models",
+        "big-tech"
       ]
     },
     {
       "rank": 23,
-      "title": "Artificial Intelligence in Healthcare in Costa Rica: New 2025–2030 Roadmap Launches",
-      "source": "The Costa Rica News",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tZXdBNGJJcWI4TXVJZU1RUHR4ZTdoWUhGZXBMUGNMY3B6WjBnM2JyUGlvMTdUT1dMOWtOLUhoT0JkU0RLXzR0Qm1wTHZTVHFWUDZDbjhSaTRnWEJoZTNOZGpqNzBBdjVTMEpuQUNMZ2J4MTF6Q0E?oc=5",
+      "title": "Cory Zue ends indie hacking era after revenue falls 80%",
+      "source": "news.lavx.hu",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObEwxa1laaVVOLXFyT2tTbF9jcWUyOEtFeFdSN2xhUmdmM2FxUzBNeGwwZVQtZXNQX1d2R0E2RW43dTNxTXVtREJLb1pKS0N5ZjJRcnEtblY3ckhYcVY3Mkg1NTlVTm5JMHloTHZMeGlIRkMzRUU5aHhkaWN2UV9PNlkzMEpIM1FLYlJj?oc=5",
       "score": 4,
-      "summary": "A new 2025-2030 roadmap for artificial intelligence in healthcare launches in Costa Rica.",
+      "summary": "Cory Zue is ending his indie hacking era after a revenue decrease of 80%.",
       "topics": [
-        "policy-regulation"
+        "markets-business"
       ]
     },
     {
       "rank": 24,
-      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
-      "source": "SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnBUV0pMM0t6UjZmRXFHUWpOMkd3TGNERHR5Y0YyX3dLY3J2VzJLVkRSUy11cDJWbC11aF9aU3hIV01VbUxyUGsteEZvaXU4TjlXRjJvNFRWX2dYOFd1b25tWlp5Wm1yWldFREFXVzk3VGlZOC1mQVJ5OGpRVnhZcHJrNldBYXFKMlJqWEZCWWRrdHc2OGItZjU1NlU3a3NBSlk1a2xBTEZYTWdqYThRUXpoOXkzd1U?oc=5",
+      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
       "score": 4,
-      "summary": "A Texas bill would classify AI as a product rather than a person and bar it from marriage.",
+      "summary": "There are developments in China regarding artificial intelligence and its impact on arts degrees.",
+      "topics": [
+        "ai-models"
+      ]
+    },
+    {
+      "rank": 25,
+      "title": "Pope Leo XIV is sounding the alarm on artificial intelligence risks during his Christmas address Urbi et Orbi",
+      "source": "WUSA9",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX2R2MUNvYWU1X3BsSENfQ0ZLNnZfQ0U1NXhjcFJQSzlPZU9jLUdJd0pBUlhoV0FMMkFGeEpMdk8zejJwYWJERWF4LWF2UGJ2Y3dsbnVaWUpENVhVMlBha1JWZTA5M2toamlOWV9CVUdOOVE3QzU3WFJMTzM4UUFOek8wODFOZlpyRUdxdVJ4R0Z0d1RmNzNzQ0l6N3YteVhuNE9pMEsyNW5FNVFXekJnNG5hMWVqU2MzdWlxNHJ0Q3pKS0gweGRFT1VWN1l5NWd4NkJDRy1Fc2ZoMDZDeGxNNHdhZ3VtcDhYVVZPUmxHZnJhZE5RbXp4RHJYSF92SEpPUE1ZcjJ4TGxRVFJaUVZvV2drMWpTdGNGQTlFczhHcFpEYjRpUDBUVXVn?oc=5",
+      "score": 4,
+      "summary": "Pope Leo XIV sounded an alarm on artificial intelligence risks during his Christmas address.",
       "topics": [
         "policy-regulation"
       ]
     },
     {
-      "rank": 25,
-      "title": "why bond yields rising due to artificial intelligence",
-      "source": "Startup Fortune",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGEwVHRiTHFCUGRHNWo1RTVVR2o2LVctV0VMWGMtbV8tRHp0QVU1TUNiRXRsTzZQeWFYa0thRlcxM1M2QW02Qnc1QVdWbUdQWUFqVjhDVEJHZ3ZidV9QNmJqeTJxVVVjNkJpeWFBTFdUb24zaWU4Q0ZuckhjQXpJOVhIckpCVTFudy1NWWhB?oc=5",
-      "score": 4,
-      "summary": "Bond yields are rising due to artificial intelligence.",
-      "topics": [
-        "stocks-investing",
-        "markets-business"
-      ]
-    },
-    {
       "rank": 26,
-      "title": "#2026InReview: Why some brands shut shop or shifted business paths this year",
-      "source": "Exchange4Media",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaDhQTGRiWkgtWHdBeWVVcmtWaW4tRzNoLTZwSUlpeFhXWFpHOHBYTEMzLTkxemd6cFdaNVVMMDBMZ0txb2ppVmNQX25tRmR3UGIzRk5JbEVadFVJT3NSWG9IczdBY040WUpDSmJ5WmZXenU0bTd3amF5SlBsVk1hajh1RXIxaEV6a051bURibF9iT0pPWTRpeXhFUlVWdFY1YzZGbkhyR0hxRjdnbk9XUlBER3Zadl8xV0JBeGpYZEpOWXdmM3M1ZDFJOE0?oc=5",
-      "score": 3,
-      "summary": "Some brands shut shop or shifted business paths this year.",
+      "title": "King Charles’s Christmas speech calls for compassion in the age of artificial intelligence",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTF9xMWlrV19YUzJuVDNCc3F6RmhudDBUczFVbzdGY1kzRC1nQ2xTLUVrUHlnVEFMc3pfU3RIaVp0YXRRVVl3Yndib080VVpmMl9TbE51YkhUZ0JHTkVsVm5zMl85UFB0Y1lPTVRiUmRucU1UNDMtY2FoMDk2azVrdXBrbmlnanlqLVNWWk1vZGtuSm13TTVWcDhBTHZydFRrN213TXAwdXZNdS1CNkluLUctbUpFWE9QWHlyMUhmWlBFakNGcHkwaTE0ZDMzMjBlUVB30gHTAUFVX3lxTE9MX3ExaWtXX1hTMm5UM0JzcXpGaG50MFRzMVVvN0ZjWTNELWdDbFMtRWtQeWdUQUxzel9TdEhpWnRhdFFVWXdid2JvTzRVWmYyX1NsTnViSFRnQkdORWxWbnMyXzlQUHRjWU9NVGJSZG5xTVQ0My1jYWgwOTZrNWt1cGtuaWdqeWotU1ZaTW9ka25KbXdNNVZwOEFMdnJ0VGs3bXdNcDB1dk11LUI2SW4tRy1tSkVYT1BYeXIxSGZaUEVqQ0ZweTBpMTRkMzMyMGVRUHc?oc=5",
+      "score": 4,
+      "summary": "King Charles called for compassion in the age of artificial intelligence during his Christmas speech.",
       "topics": [
-        "markets-business"
+        "policy-regulation"
       ]
     },
     {
       "rank": 27,
-      "title": "Google AI Colleagues R&D Guidelines",
-      "source": "36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uMkZEUHJGel9MUl92bFdEbkRfaFFpaFBOUzVEdEFZeUZ5U24xczh5dkQtMHIxX0VNUEdtYTNuRG1KWVBPVlRGQnJuaDYxRFFpb2pJ?oc=5",
-      "score": 3,
-      "summary": "Google has released R&D guidelines for AI colleagues.",
+      "title": "Jack Dorsey backs open access to artificial intelligence tools",
+      "source": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQREkxMlZueWJuOTVjVFRkV3Bxem1qQmZEbDVXT1Q0WWQtVVNKVlpWMnpVdV93OWZrNC1UYlR0ZzRSQURqQlB1VF9mTXZBUzFtdGN2UVVtNURVZ3U2Y1pSRG5hNTIteXZsekRDbFpEUkRXYUJMTm40MVVfVFoyVWVnWHFvek5Gd2N1LUpseVNPUXdWRWR5eFUyYUlpLWpwZTNyUlBJNHlBUUdsY0stRXc?oc=5",
+      "score": 4,
+      "summary": "Jack Dorsey is backing open access to artificial intelligence tools.",
       "topics": [
         "big-tech",
-        "research"
+        "ai-models"
       ]
     },
     {
       "rank": 28,
-      "title": "InfoQ releases 2026 architecture report focusing on AI agent trends",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUklFeXV0NW1YTV9yeDl5aV84NXlwLWRjRVRzbTlIU0NXUlFlVUVGRnhMMTlodTJpRWw2c2NYOXFBMzMwNDVKekc1Q0FxWGo5YkFCMk9HSmRSWDNBNm5QYzFvMGpwTHg0ZE5OQ1lCaDduOGtiNnlsRkMwUFhwWFg1ZUdCeTQyX0FBVVlIQ0hCRW9OTmdRNlNSRDc3S2Z0RnUxTlN6Z0E0N0xSYldBM0xSV0JjM19oZFN6ZWVKcGp0dGtCOFFQRkHSAcYBQVVfeXFMT1JJRXl1dDVtWE1fcng5eWlfODV5cC1kY0VUc205SFNDV1JRZVVFRkZ4TDE5aHUyaUVsNnNjWDlxQTMzMDQ1SnpHNUNBcVhqOWJBQjJPR0pkUlgzQTZuUGMxbzBqcEx4NGROTkNZQmg3bjhrYjZ5bEZDMFBYcFhYNWVHQnk0Ml9BQVVZSENIQkVvTk5nUTZTUkQ3N0tmdEZ1MU5TemdBNDdMUmJXQTNMUldCYzNfaGRTemVlSnBqdHRrQjhRUEZB?oc=5",
+      "title": "Hyderabad medical college student booked for allegedly creating AI-morphed images of female students",
+      "source": "The South First",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWVhTQTJSb1ptU1VReTAwbjF0QnV5WjRtOUo1MlRRVkJZb2VDV0NJb2RpWk96Vkc0UmVwZUpaQTZYSUgwdGhKcFdZbU5idnBzUktnalk3RTJrZUZGeS1rY2NNQm9vM2ctRmFyNExfY01ZeGZQTWxBWjdScEQ4TTZ3M2FBWXBTd2cyRVlQY1ZnSjFzZmttLWd6Q2tmYTh4T1R3R2lEWVJja3U1aXN6WnNNTUhHM3NwcHhoSWU4aEVHNTVicFBjejMtWjV5M0tNQlZJR2cw?oc=5",
       "score": 3,
-      "summary": "InfoQ released a 2026 architecture report focusing on AI agent trends.",
+      "summary": "A Hyderabad medical college student was booked for allegedly creating AI-morphed images of female students.",
       "topics": [
-        "ai-models",
-        "research"
+        "india",
+        "security"
       ]
     },
     {
       "rank": 29,
-      "title": "AI could transform Canadian startups in 2027, but six financial warning signs threaten their survival",
-      "source": "Digital Journal",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVNVOUJpZ1BpYkxxT3QxT0h0ZDVxS3RnX0JiY0FFb0xQX1FVRWNWWjJxM1A0QzJGOFREZGo1bkFyOWhmeTl3eHUweTBJS0hlY0NGOHJwUkNERjVJNDM1Wm9laUVxa3pNUmdmamZxeWZjbFpMWEhGTXNlSlF5aTF0cG5lVzZaN21xSm5tejZHRjR3SlBnVzVmT2dqcktUbzNYSXM2NGVwOUZ1ZzhWRExRaDl5RlNWMW45dHVhU3hiMHlaVUFEQmdKNTUyWnpmSzlod095bDR0VQ?oc=5",
+      "title": "Interchange Plus vs Flat Rate Pricing for SaaS Comes Down to Your Cards",
+      "source": "Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHZxOGVlazgtdTlINE95LUZuYWJqeVBzRUR3ZnA1RkVmSHNaaFB2Y2FHc1VKR3JiLXhFOWE3UnFwblRxZkNVaDlsMHVYWHk4T093dnJ6cDhwODFVNHlEY002dmZBVWV0VmVFMGNQN3B0dEE1bEJWalpJWHM4ckdZcHZEVWpZMnVTM0tveDExN0JSYTNKMTVSbzg5WmoyR0Rv?oc=5",
       "score": 3,
-      "summary": "AI could transform Canadian startups in 2027, but financial warning signs threaten their survival.",
+      "summary": "SaaS pricing models like Interchange Plus and Flat Rate depend on card usage.",
       "topics": [
-        "startups-funding",
         "markets-business"
       ]
     },
     {
       "rank": 30,
-      "title": "EU Presence Launches Version 2.0, Bringing European Compliance and Business Operations Into One Platform",
-      "source": "IndyStar",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONUprZkhSREtxT0pvaFNrNVZkZHBOVzRUWjloeVQ5b0dzVTNrT3lUdkh6S0VGVGp1Rk5QT2FPWFdYanVVM1g5SHN0Y3MzQ1ZDb1BUcFhaX1NIZWlBVkZtQ2prTi0xMDM4NVFHZG1rUGtSWWZrZkQzVVctWmdFS0U2OGNwSF9RTnphS2xQbFp2VVV4UjdmVHRJOXVqTmhNR0p3eTcwLXR0bWR6aDNLYzJRM2Nmbkh6eHMzbmZHcGtYU1RCYXNjMmdUZTZjWU1YNkRuWF9zZHdlU0JyVkplREpIT3k0R3J6bV9DRFZsTg?oc=5",
+      "title": "'Stripe Community Kathmandu' launched; discussions on international payments, policy challenges, and the use of AI to be held today.",
+      "source": "TechPana",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TVDZ4QVNJVUpoMTh0VXdjMkRDdXVkUzFSVHhWZU9RNnU0Z1NVTDJsU1hxNGhpYnI3OWNqaDVHUVhiME1BZkJXdDNPa2FpSHpTWXhYWWU1bk5yRUFvTTZ0QnlBUHVmNG5rOFE?oc=5",
       "score": 3,
-      "summary": "EU Presence version 2.0 launched to bring European compliance and business operations into one platform.",
+      "summary": "Stripe Community Kathmandu launched to discuss international payments, policy challenges, and the use of AI.",
       "topics": [
-        "policy-regulation",
-        "markets-business"
+        "markets-business",
+        "policy-regulation"
       ]
     },
     {
       "rank": 31,
-      "title": "AI Q&A: Artificial intelligence history, definitions and uses",
-      "source": "Terre Haute Tribune-Star",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYmhDT056bmNHbFUtX0NNeDVZOUdBbnZOZ0dacnBXYnpoQ0xsM2tRWVcyTDBCZE1RRm9mLWFBVFlWNy1JMWtlQW9SbUV5ZUtMcTZlN1JyakdjaUx0dXJPbmVwVUszNE9kZnJOM1V5Z0dOU0l2TXQ5OXJRQUNfek1lVGJYUHUyN1FtOWU1N2RJNklkVTRzNHJEMUo3OHFSVmI5WUxjb3I3TV80N3ZsMHdfOXpUUV9UT1duVVR3bnRHTVJxeWtYQVZWTFNRME9nNEVFaHZBcGd1cmF3TmZzMTNZeFV6OEg?oc=5",
-      "score": 2,
-      "summary": "A Q&A on artificial intelligence history, definitions and uses.",
+      "title": "AI girlfriends vs Sophie Rain: After earning $121m, OnlyFans creator blames artificial intelligence for losing revenue",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcFRKRGYzbUlST2NfbEY4YUZybHdYYkF4d0l6cmM5bEQxWEZfaGs3MENPRGNxemZseWg1c0plaEN4TGtYTFVUS0VkYmN3UGRfcW1SdHREamxlaEZWdXo4MG1OSl8xVlNvcmRpdWoxOWktbmtaOHBLUW1VaGVuTXJHa1g0ZjdTRTFWbjlYYmpVRlhoclhUTnJ1Mm9NeV9SZXJMVDRaVEczLW0wWjRDRkp6N2tJNlJERkRUZ25BSEdNdTlyNjVOYy1kQ0NUejdudkgxWE41ODJVMTVFNkFHQ1VmVkpQMGtyb0JqRi1XVE1hcGc0aXJjRWVaQkRn0gH_AUFVX3lxTE9nMUxfZlA5a1BUVnRWRzBwN2NfVGR5elVNZ0VGc2JUSjBpcmdvbW9TazVRUlM1WDJ0b25JYzRKUkxHa2UtX3pPTkc0RXhVc1JiR1BUQ3pBX051MHF5bkZUS2VqaHNHSlNnT1hZUFIxX0VINGk5cFZmQzBsY19faGtmRnRVVUdoVU1tNF9UN2U3TjU3RVVTSTBwWkJvdGJoaHR4dkp0Mkh6Mk5IbktLTFBsc29QcjMyNFR6d3BhaThaTndxNVJiaUd0eHo5ZUNhR3lqa3JPaVBRaG9Rdl9zMnh2bHA5QVJEd1BFSUFBeHZXTmRUZ01XT001VGFlR2dtUQ?oc=5",
+      "score": 3,
+      "summary": "An OnlyFans creator blames artificial intelligence for a loss in revenue after earning $121 million.",
       "topics": [
-        "research"
+        "markets-business"
       ]
     },
     {
       "rank": 32,
-      "title": "The Next Big Silicon Valley Naming Trend Isn’t Tolkien. It’s ‘Dune’",
-      "source": "1 Smart Business Story",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDdScXBTVXl4amtUTUxRVzE3NGlJeWRMcG5PbXNuVDVLNjNwX21MdUJ2S2NXaVc2TTA2ZmxpR3cxMVFqSHdSNEVyREozSUI0Q3NyWXBCbjMtVEtqYmhtblFFUGhka0JqYjF6bmkxclUzS1BhS3VNSW5GSzZGUzFDYUNocFpSUjVHYWhUc0sxcmFtalZFc01hajBVc2hhS1E5bzhFeExmSGJMX3FVTFJrbEdORHpHRGE4eENSUXZRenExVW1fX3NPbnRTMkh3eVU?oc=5",
-      "score": 2,
-      "summary": "Silicon Valley naming trends are shifting from Tolkien to Dune.",
+      "title": "Funny Side Up: Of Crazy Tech Bros, Crazier AI Agents and Weirder FDA Approvals",
+      "source": "CXOToday.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmtnUU1tWldCRWRKSVh6TFhYX2JCUl9XTlJqcUw5U2szcDNxZWRVWmxnZ1gwbk52ZjNna1ZEWnhHTTZzZFRlZk5kNjhuSGcxUm8zVGotVHczaHFvUnIyYjJMOU95T2dGOENHNFdjdjN5ZFZiS3ZqSTdQbHhWTXVja3lHdXh6OWNNNHJSRVd1cWtwRU53Ykl6REd6YkxkVWRtV2Fv?oc=5",
+      "score": 3,
+      "summary": "A column discusses tech figures, AI agents, and FDA approvals.",
       "topics": [
         "markets-business"
       ]
     },
     {
       "rank": 33,
-      "title": "COMMENT | 'Indispensable' ministers, principles and a little artificial intelligence",
-      "source": "Malaysiakini",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZU54VVFGM1NDM3JmekhmVV96U1ZXMlhsNEpMUkJEMWVlVGNMWVlzZXV3M2hkOHd5NTF3NGZ4cGtxdldrZHFBSVhLeW5CVzJHcUl3eEx4VExKQkFwTkhaalV1UWROTjlnc242WkdERTFhZGFTeHJ5MU1jWldIREVDYkhWWXlKVTNzaDRWS3VQdDFFNjFQd3JoZmNfc29xVXhsSlU5MzRmX3BrSUItaDJIWGdwVEZhYU1HN3BRWU8xdms?oc=5",
-      "score": 2,
-      "summary": "A commentary discusses ministers, principles, and artificial intelligence.",
-      "topics": [
-        "policy-regulation"
-      ]
-    },
-    {
-      "rank": 34,
-      "title": "Silicon Valley tech workers turn to astrologers, psychics amid AI boom: Report",
-      "source": "Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjBKR1pRbVF2WGtYbmdFSmJHVEsyY1B4bjE3ZDhQSE14czhncmR0SFJ3ZWNsMmRnUXBuR3E4TnMwYTRaaVVIZXB2WE5OMXhCZTRIY08xeHhhZEcwM3BmX0NQRk1yVTluZG4yVHVfYUpHZlA3UzlPcEFIaE9RV2kxRzAzUllTby1vQWl3dmIyOVE2VXBvejR4eHpwdzVBX0YtOGtCWWh1Z01KcE5KOU9aTkJ3TE1oa1Raa1pzZ3pqUUU4LXU3QnJjNUFwZ2VCY2pzQ1E?oc=5",
-      "score": 2,
-      "summary": "Silicon Valley tech workers are turning to astrologers and psychics amid the AI boom.",
+      "title": "Instagram for Business in 2026: How to Build Your Brand and Promote Products for Free",
+      "source": "LiveChennai",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92TmNSemxTMW12cjYzank4cjY2N3RQQU5OMDZuNFFYS2J1cWdRbWc4aHI2ZVRUbXR4YnhyMkxQY0NVOFRmQ2w3QmxGcjBIaFhDclZyaUlDb2Y1cUFxam1DOHlHQmlmX0ZjaDhXRlZfMXFfdnlVVG9OS08tOA?oc=5",
+      "score": 3,
+      "summary": "A guide discusses how to build brands and promote products for free on Instagram for business in 2026.",
       "topics": [
         "markets-business"
       ]
     },
     {
-      "rank": 35,
-      "title": "Oregon electric dirt bike startup seeks second chance after buyer's bankruptcy",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZE5TRDE2aEJZZ1BDR0MyQW1xZmNBMnl0WnpkZ0xWV1NVeFVGVkphVDg4eDNGZnd4eVBDUWNDb2FkQXluNjZtdkFGMlFOTHEweXFjVGYzR0ZPYlB2ajNKSGF5UUNiOFltUHFYX3p4LUpYczNXcmc1MGUxZkNpVW11Wk1oUmVDa3NqeTBxaHZfRUN6YjYyaUg0N2J2aklZVklTY1phV3FrRms2QQ?oc=5",
+      "rank": 34,
+      "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGZfdkxDSnMzeWRPcU84TkdURDc1T2wwWDNQQkU5eWFIdXRlQTRNYndwOE9aWDJoWndfeGxsam0wWWllMnR0Ty1Ya0JabjJQMzRtWDRBcUQzOHhHLWgtRFo1MURfdGJOYkNjaTM2OW02RDlMa1hRTDRjTUg5UGRNOWZWSmRMUGFGS3F0WXk2aDlXQXdYRDlGWHBBcVFGbTRYQTZzN29rR3MxR2FYamdtaEFzSDl1bWVPWmNUOW0xclJ3NkNjVVVv0gHOAUFVX3lxTFBVM0xiX0VqeVlXdmJxNi14a29WaHBoamVhTUJQOERybjByUm5nanlROGxwbE1OQl9ocEVQaWp3ZTBmSnV3REpvbEhLZ3Z0dm5jdGU2M2Y2dHNoN1BSR09ib0xiVTlfQ2MxcGZBTjdtQ3ZZTk90V3VmSWdzQWRuRzJJbXpxVU1XMEhpcGUzQVBJTzBfM1IwMUpPN1g1QjZsMHpDTEtVMGdfRDNfc3o4UXI5cEJ4Q296a1JxTGxEelZzdWVMbjI0S2xIUUtJenFB?oc=5",
       "score": 2,
-      "summary": "An Oregon electric dirt bike startup seeks a second chance after its buyer's bankruptcy.",
+      "summary": "A user allowed Meta’s Muse AI to manage parts of their daily life.",
       "topics": [
-        "startups-funding"
-      ]
-    },
-    {
-      "rank": 36,
-      "title": "Govt sets stage for dedicated AI law",
-      "source": "The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaDJQZUJuaXhwNzRfNmxPZ0Y5SWRKSEcxbHFkMmtTeFlXUFc1UzJpV3NSVHg4b2tRQjFQUHExb1NlVnN3VEpfeHItT2M3RzBDVHMwRFJrYUhLMmd1RUV6Vzl6Um9LeV80WkgxSVMtQ29mQm9SMzg2Yl9xQ0xQdE1YMzN2Q1JvMTUtWTJ2ckpBdnktOFh6WVM3N1R30gGgAUFVX3lxTE94U3ducDh1OTd4OHJ2VEc4TjRTNHhDTmx4VTBPWldPNldad0ZrLWdEOUMxMVBIWjFMd0dNVll4MExDUmRpZHJnY0diYVpnOWpLRTMyLUJTeGs0VmdZSlNwYXpMcnV3OS1xSVNSQWZpR1owdi1jbDZUNVpFbk83aXlfakJlQWNvZ3RXbjFndm51T2ZZVUgxOFRJUk9kQTFOaTI?oc=5",
-      "score": 1,
-      "summary": "The government is setting the stage for a dedicated AI law.",
-      "topics": [
-        "policy-regulation",
-        "india"
-      ]
-    },
-    {
-      "rank": 37,
-      "title": "Microsoft reports AI-powered cyberattacks cutting execution costs and scaling threats",
-      "source": "TechGig",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZXpyVGtuaEsweklYSFhZTmxkR0dfOExQWjI2N0NUMHFQdHJfQTZDZmdQbTYtcXpnWXphclFoa2NRQ3FPemxIdHZLSXcyVWNraEVudHF5QjhPdDktZU9BU1ViTVkzbXIwR2M5WjJCNWhuVklTcDJfWGVSR1hld1lKMjhoc19tbUxjc09zaXJYQm03Y0tjV2RrR2pwQlNTMGpOTldUQ2cwVmtwWVZhTUFLTGljM3lIM3JlOHViWnUwOW1tRzVUNk9MNFJsWnhUU3FlRFM5c0Q2aUFDcEF2VkJZMHFjVUNKOVByWUhFTHc5ZU45QnFpc3p2a2doRmhPbG5HUjYxVWp4aWZqTW_SAdQBQVVfeXFMTmU1Y19SVW51T2Jyblo0WGFvZlY1VWp1RjZKWDFEUmNEazZkWjZxb2hsclN3cWQydmJjNmlDOVlnVmpZWW1zWjRQRV9RUkZZUVViNEFaVE42ZDdXXzBzbmY0Mmpnb3VXeWRYWk52Z1VMNm1IeGFWWjR1eS0zRTl6c3VLTXRxUDF3V0xaMnFzOTJNZ3FvaDdGZjJ4QndDMXZ0bVhISHZxbjBLdlBpS2lxb24wRl92eWFJdTB5VkM1QXB1dHU2ZE9GWG82RkdmbG5OaTlMUUU?oc=5",
-      "score": 1,
-      "summary": "Microsoft reports AI-powered cyberattacks are cutting execution costs and scaling threats.",
-      "topics": [
-        "security",
+        "ai-models",
         "big-tech"
       ]
     },
     {
-      "rank": 38,
-      "title": "Sam Altman calls for creation of new federal agency for artificial intelligence",
-      "source": "WJLA",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUlotWmd1NzFmdzVOTG12b2dnMWhEZG5XN0plYWRwS2pYd0NaUHpQbGhwUXdiamxXMW1tOWpLemoxYTBsV1ZZeUdWN3FLZ3JFU1RKSHlwb0VPdXBLekRPUzE1dTRiNzJMNVFhWFNKcy0xSWs3WlRSNlRhV1hDb3o5SVJKejF4a1Y3SWdOOHdaeXlkVDZoSzRURnV4VklHSHZBczFRMThYeThFRFJEakdpOHI3MlU5dEF6dkNocVMtY092MHFYbkUyM1dJUzd0dFNOazRjWkRMM01NMkR2TWd1YVNSUjZHQVh1S04xOWczdw?oc=5",
-      "score": 1,
-      "summary": "Sam Altman called for the creation of a new federal agency for artificial intelligence.",
+      "rank": 35,
+      "title": "When Machines Set Their Own Goals: How Alvin Toffler Anticipated the Age of Autonomous AI",
+      "source": "IBTimes India",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWpJbmpFb256MVFiYlpCVlpoLTlrZHZTMmstdklSSG1GbEl6bE8wU2tQOFRIMF9OVGZBdEJsUEU0VTRGVEU3WVcxN2w1bEVPM001b0NIdjJQbHBUcjV3R2pic05pWXVnYi1FN1hnVGlKU2FIbktCUlI2SDdTTjdMci02TjBwRXJSOERHLVNBMUo4WmJjeGJ3NHVWbGgxYm55dGJqZmdlTHNqUThOOUZudHpBRE4?oc=5",
+      "score": 2,
+      "summary": "Alvin Toffler anticipated the age of autonomous AI and machines setting their own goals.",
       "topics": [
+        "research"
+      ]
+    },
+    {
+      "rank": 36,
+      "title": "ChatGPT, Gemini, and Claude.. an artificial intelligence trio dominating the digital landscape",
+      "source": "صوت الإمارات",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLTlZU2VvU0plcW9rN2RMcHZITzJnUWJ0NWRfV1FfTTdWMG9oTGtWSV94QnJfd01ERjVrOUlQV0FrUmR3OHM3YmhNV2J4cjFVUzZhYms5eEZqdHByOUpFblVPQXVyQ0lNcDM4SmNfWGY1TFV0ZEZrWmlmVVRyNHZMdm40WkhHNklBTkVtRU1jNHp1NlJvZ0h6aVpSZ0Z5YXJsemVDYUp4eHV5aGlrajhXVkZuNmNZRUppVlhPT0hXMnkyclRBTlJpRFJxVTctX21zVVhRdzRid2dmWGtKSER0bVVXQy1yZ0NtVFRLc0JB?oc=5",
+      "score": 2,
+      "summary": "ChatGPT, Gemini, and Claude are three artificial intelligence tools dominating the digital landscape.",
+      "topics": [
+        "ai-models",
+        "big-tech"
+      ]
+    },
+    {
+      "rank": 37,
+      "title": "Iran threatens to attack US AI sites in Middle East if war resumes",
+      "source": "The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTA3MjlDY3RqXzR3azlhb2dZOUR1U2VCekFjTndEVXFvOXp6MEpZaVhKWUFBczhWMXMxS1RrSFEteEhiekdkdjJBV0hvajdla1pmeC1iM3dkcldsWlRMak0wb2VSS01PT2plaU9EdE9ZdjlBTkpkM1VoT0E1YU5oaE1hUnExV1hfY0pjTjlCS3ROR2poQmtKMXhXVVlKcFhJUksxVzM3UHFLZmVxaThzUldTRzRqa1dxZ1lVRHlMY9IBxAFBVV95cUxOelZIcXBkcjlyZ3hhNWp6ME5POThRS1hLNGcwZllfaktjUVFnaGhRUWhzU0RVZ3l0eXJVRnBQOTZoZFJpQjNybnppOENabUU1WU9fNlA5Ui00dURmemh2c183LXUtMWJPd0hsMG1hOGRsbmEwSTFNVFN5TTlzWkROQnpEX0dzaXphVlVaLXY2eWxWMnVxcXhjN3VJSkxfOGVkOXZ1elgtZEk2ZW5qWVV6UUx6T1kwVU1UTU80bUpibGZnZnBL?oc=5",
+      "score": 1,
+      "summary": "Iran is threatening to attack US AI sites in the Middle East if war resumes.",
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "rank": 38,
+      "title": "Indian Judges Use AI to Map a Murder Scene",
+      "source": "CASRAI",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXBVY2V4ZjNhT0F1SzdWTXRfalRSX093cE45WkJGN3VtcWY1WHZsbnQtQmNtYnRxNHd2dk9HSC1UTFZDLTdPdGZHM204YnQyZkllT1BmbDRUbG0yaEZFWk9DQ0tyUmo4YzRoS1VDdk9uLW05c3k1NzRXUEJ4bDVXRnJISFZmUHFH?oc=5",
+      "score": 1,
+      "summary": "Indian judges used artificial intelligence to map a murder scene.",
+      "topics": [
+        "india",
         "policy-regulation"
       ]
     },
     {
       "rank": 39,
-      "title": "Defense AI Startup Newtype Industries Raises Pre-Series A, Establishes Finland Base to Target US and European Markets",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5UUw4ajJTcHQwTTZtaExOMUJNY2NJTVpqc19fVXVJY0ZPblluM2JTWGwtR1U3U2EzYk9leFdxRWJNMW43aUdkS0ZhZ0paVDRGdVVHaXVob2liQm9UbjNBdWRrcEdDNGZXdlFsVG9vNDFKcDEyZUE?oc=5",
+      "title": "Pope Leo XIV Calls for Global Wake-Up Call on Artificial Intelligence and Misuse of Power",
+      "source": "NBC Palm Springs",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUFZhUklQVnNEYkhHNTRFR1FxT3ZRLTRYWHozTnA1Ym9DWklrSmpuejVEQXVud3hyMG5TckJJMl9hUGhvYUoyZjVDc0JZVkwyMURfaXFmTk9yM0xpVXE1YlhGWFJWal80SW42V1FZRm9DYXJjV2ZXLTAtR2xPQWRPZEtvQ0FQT0JsVnpTMXJGSWdrdkpvdGpweENTNmhoYWxvbHFQa2J6MVRWdmFYRmtzc1NPNU1NbldNdHBscHhuM3hTamlUdDBfeWRPNUkzVm9sUVQ0N0ZFZUMzdnZWYmdN?oc=5",
       "score": 1,
-      "summary": "Defense AI startup Newtype Industries raised Pre-Series A funding and established a Finland base.",
+      "summary": "Pope Leo XIV called for a global wake-up call on artificial intelligence and the misuse of power.",
       "topics": [
-        "startups-funding"
+        "policy-regulation"
       ]
     },
     {
       "rank": 40,
-      "title": "Defense AI Startup Newtype Industries Raises Pre-Series A Funding",
-      "source": "Seoul Economic Daily",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUZFRTdhMDczazZDWWphZGhsLVVFYnE5WlhVdXdLN2Y5d1lnUU90QXhMU1RjM0JONEszQjF2MmRTQmRoZ2pJVTJRX29oVmxkeXEtVHlPd1E3V0tycVplbjFKcmpoWEItMXZ5ZEtqY0gtNURlLXdjbEU3UFVjM2RFckdnM1dnaFlwbl9uY2RObWZaSG9NWktULTB4aVhsakk4Y3c?oc=5",
+      "title": "Banks face surge in cyberattacks powered by artificial intelligence",
+      "source": "A News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEcyUW14N3poYTYzR0NEb3ZtazBWanFtR1pnXzk3UDZKZ1hPckFfeTAtbzRuS0ZSWm5RcXVKTTliU3puQVQ2enNtQzc3OHBOUGpDS1pPTnk4Vzk3RW5mbEdveE4yTjIxVmhKa2N4RmprNEJqOXVNZDEzQ0h4Smtua2xxSnBpdFFMUzJEdW0teU1iUWpxVWRRYjVzVmJRZkVadDNMV2FCdUJld1pKaUHSAbMBQVVfeXFMTkE5VjZkb2dEMXlIR1Vud293eTRpYjhlZUcyeW9sblFlelRWUTYzMWYxSi1PVGFRWnBsOENoMFdYZlMyZE5zelBHUnlnTEstZFZwOXhuMG13MVI0QWI0TGFObDNiZTZwcmU4enl3cGpFT19OSW9xQTFHWlB5RUtTOFBfWUFtR3NIbFVvMi1oUkV6RmdWNGlJazF6elI3VzFTQ0hVdU4xLS1YNURQMXVPUnJSLVU?oc=5",
       "score": 1,
-      "summary": "Defense AI startup Newtype Industries has raised Pre-Series A funding.",
+      "summary": "Banks are facing a surge in cyberattacks powered by artificial intelligence.",
       "topics": [
-        "startups-funding"
+        "security",
+        "markets-business"
       ]
     }
   ]
